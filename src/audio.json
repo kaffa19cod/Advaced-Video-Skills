@@ -1,0 +1,1513 @@
+{
+  "source": "audio.mp3",
+  "language": "es",
+  "model": "faster-whisper large-v3-turbo",
+  "durationSec": 86.831,
+  "cues": {
+    "seul": 0.0,
+    "demolish": 0.74,
+    "sixLanes": 2.3,
+    "cars160k": 3.98,
+    "resultado": 6.26,
+    "cityTraffic": 8.08,
+    "faster": 9.82,
+    "absurd": 10.78,
+    "buildMore": 11.92,
+    "worsen": 13.34,
+    "cars4000": 15.42,
+    "pointA": 17.28,
+    "pointB": 18.18,
+    "twoRoutes": 18.9,
+    "north": 20.22,
+    "south": 21.38,
+    "twoSegments": 22.94,
+    "avenue": 24.04,
+    "avenue45": 25.62,
+    "bridge": 28.02,
+    "bridgeDepends": 29.64,
+    "rate": 31.7,
+    "split": 33.46,
+    "splitNorth": 34.68,
+    "splitSouth": 35.46,
+    "cars2000": 36.8,
+    "bridge20": 38.82,
+    "sum45": 40.82,
+    "total65": 43.3,
+    "equilibrium": 45.4,
+    "government": 46.32,
+    "shortcut": 48.96,
+    "diagonal": 49.74,
+    "connects": 50.74,
+    "zeroMin": 52.06,
+    "nobodyAvenue": 53.52,
+    "allChoose": 57.3,
+    "firstBridge": 58.82,
+    "takeShortcut": 59.64,
+    "secondBridge": 61.94,
+    "sameBridge": 63.86,
+    "not20": 67.9,
+    "bridge40": 69.34,
+    "sumFirst": 70.18,
+    "sumZero": 72.04,
+    "sumSecond": 73.46,
+    "total80": 75.26,
+    "plus15": 78.52,
+    "braess": 81.06,
+    "selfish": 84.12,
+    "collapse": 85.32,
+    "collapsed": 85.86
+  },
+  "segments": [
+    {
+      "startSec": 0.0,
+      "endSec": 29.64,
+      "text": "En Seúl, demolieron una autopista de seis carriles por donde pasaban 160.000 autos al día. ¿El resultado? El tráfico de toda la ciudad se volvió más rápido. Suena absurdo, pero construir más calles puede empeorar el tráfico. Imagina que 4.000 autos quieren ir del punto A al punto B. Hay dos rutas, una por el norte y otra por el sur. Cada ruta tiene dos tramos, una avenida amplia que siempre toma 45 minutos y un puente estrecho donde el tiempo"
+    },
+    {
+      "startSec": 29.64,
+      "endSec": 59.56,
+      "text": "depende de cuántos autos pasen. Un minuto por cada 100 autos. Si la mitad se va por el norte y la otra mitad por el sur, 2.000 autos cruzan cada puente y les toma 20 minutos. Sumado a los 45 de la avenida, todos llegan en 65 minutos. Es el equilibrio. Entonces el gobierno decide ayudar y construye un superatajo en diagonal que conecta ambos puentes en 0 minutos. Ahora ningún conductor quiere tomar la avenida de 45 minutos. Todos eligen cruzar el primer puente."
+    },
+    {
+      "startSec": 59.64,
+      "endSec": 86.48,
+      "text": "Tomar el atajo gratis y cruzar el segundo puente. Pero como los 4.000 autos ahora se meten al mismo puente, cruzarlo ya no toma 20 minutos, sino 40. 40 del primer puente, más 0 del atajo, más 40 del segundo puente. 80 minutos en total. Una calle nueva le sumó 15 minutos de tráfico a todos. Es la paradoja de Braess. Cuando cada quien busca su propio atajo egoísta, toda la red colapsa."
+    }
+  ],
+  "words": [
+    {
+      "word": "En",
+      "startSec": 0.0,
+      "endSec": 0.18,
+      "confidence": 0.958
+    },
+    {
+      "word": "Seúl,",
+      "startSec": 0.18,
+      "endSec": 0.62,
+      "confidence": 0.995
+    },
+    {
+      "word": "demolieron",
+      "startSec": 0.74,
+      "endSec": 1.32,
+      "confidence": 1.0
+    },
+    {
+      "word": "una",
+      "startSec": 1.32,
+      "endSec": 1.6,
+      "confidence": 0.999
+    },
+    {
+      "word": "autopista",
+      "startSec": 1.6,
+      "endSec": 2.14,
+      "confidence": 1.0
+    },
+    {
+      "word": "de",
+      "startSec": 2.14,
+      "endSec": 2.3,
+      "confidence": 1.0
+    },
+    {
+      "word": "seis",
+      "startSec": 2.3,
+      "endSec": 2.52,
+      "confidence": 0.697
+    },
+    {
+      "word": "carriles",
+      "startSec": 2.52,
+      "endSec": 3.0,
+      "confidence": 1.0
+    },
+    {
+      "word": "por",
+      "startSec": 3.0,
+      "endSec": 3.2,
+      "confidence": 0.993
+    },
+    {
+      "word": "donde",
+      "startSec": 3.2,
+      "endSec": 3.46,
+      "confidence": 1.0
+    },
+    {
+      "word": "pasaban",
+      "startSec": 3.46,
+      "endSec": 3.98,
+      "confidence": 1.0
+    },
+    {
+      "word": "160.000",
+      "startSec": 3.98,
+      "endSec": 5.2,
+      "confidence": 0.89
+    },
+    {
+      "word": "autos",
+      "startSec": 5.2,
+      "endSec": 5.64,
+      "confidence": 0.999
+    },
+    {
+      "word": "al",
+      "startSec": 5.64,
+      "endSec": 5.82,
+      "confidence": 1.0
+    },
+    {
+      "word": "día.",
+      "startSec": 5.82,
+      "endSec": 6.02,
+      "confidence": 1.0
+    },
+    {
+      "word": "¿El",
+      "startSec": 6.26,
+      "endSec": 6.74,
+      "confidence": 0.913
+    },
+    {
+      "word": "resultado?",
+      "startSec": 6.74,
+      "endSec": 7.2,
+      "confidence": 0.999
+    },
+    {
+      "word": "El",
+      "startSec": 7.52,
+      "endSec": 8.08,
+      "confidence": 0.999
+    },
+    {
+      "word": "tráfico",
+      "startSec": 8.08,
+      "endSec": 8.56,
+      "confidence": 1.0
+    },
+    {
+      "word": "de",
+      "startSec": 8.56,
+      "endSec": 8.66,
+      "confidence": 1.0
+    },
+    {
+      "word": "toda",
+      "startSec": 8.66,
+      "endSec": 8.84,
+      "confidence": 0.999
+    },
+    {
+      "word": "la",
+      "startSec": 8.84,
+      "endSec": 9.0,
+      "confidence": 1.0
+    },
+    {
+      "word": "ciudad",
+      "startSec": 9.0,
+      "endSec": 9.24,
+      "confidence": 1.0
+    },
+    {
+      "word": "se",
+      "startSec": 9.24,
+      "endSec": 9.5,
+      "confidence": 1.0
+    },
+    {
+      "word": "volvió",
+      "startSec": 9.5,
+      "endSec": 9.82,
+      "confidence": 1.0
+    },
+    {
+      "word": "más",
+      "startSec": 9.82,
+      "endSec": 10.04,
+      "confidence": 1.0
+    },
+    {
+      "word": "rápido.",
+      "startSec": 10.04,
+      "endSec": 10.46,
+      "confidence": 1.0
+    },
+    {
+      "word": "Suena",
+      "startSec": 10.78,
+      "endSec": 11.12,
+      "confidence": 0.999
+    },
+    {
+      "word": "absurdo,",
+      "startSec": 11.12,
+      "endSec": 11.6,
+      "confidence": 1.0
+    },
+    {
+      "word": "pero",
+      "startSec": 11.76,
+      "endSec": 11.92,
+      "confidence": 1.0
+    },
+    {
+      "word": "construir",
+      "startSec": 11.92,
+      "endSec": 12.4,
+      "confidence": 1.0
+    },
+    {
+      "word": "más",
+      "startSec": 12.4,
+      "endSec": 12.66,
+      "confidence": 1.0
+    },
+    {
+      "word": "calles",
+      "startSec": 12.66,
+      "endSec": 13.04,
+      "confidence": 0.999
+    },
+    {
+      "word": "puede",
+      "startSec": 13.04,
+      "endSec": 13.34,
+      "confidence": 1.0
+    },
+    {
+      "word": "empeorar",
+      "startSec": 13.34,
+      "endSec": 13.72,
+      "confidence": 1.0
+    },
+    {
+      "word": "el",
+      "startSec": 13.72,
+      "endSec": 13.92,
+      "confidence": 1.0
+    },
+    {
+      "word": "tráfico.",
+      "startSec": 13.92,
+      "endSec": 14.46,
+      "confidence": 1.0
+    },
+    {
+      "word": "Imagina",
+      "startSec": 14.72,
+      "endSec": 15.28,
+      "confidence": 0.999
+    },
+    {
+      "word": "que",
+      "startSec": 15.28,
+      "endSec": 15.42,
+      "confidence": 1.0
+    },
+    {
+      "word": "4.000",
+      "startSec": 15.42,
+      "endSec": 15.94,
+      "confidence": 0.986
+    },
+    {
+      "word": "autos",
+      "startSec": 15.94,
+      "endSec": 16.36,
+      "confidence": 1.0
+    },
+    {
+      "word": "quieren",
+      "startSec": 16.36,
+      "endSec": 16.62,
+      "confidence": 1.0
+    },
+    {
+      "word": "ir",
+      "startSec": 16.62,
+      "endSec": 16.82,
+      "confidence": 1.0
+    },
+    {
+      "word": "del",
+      "startSec": 16.82,
+      "endSec": 16.98,
+      "confidence": 1.0
+    },
+    {
+      "word": "punto",
+      "startSec": 16.98,
+      "endSec": 17.28,
+      "confidence": 0.999
+    },
+    {
+      "word": "A",
+      "startSec": 17.28,
+      "endSec": 17.5,
+      "confidence": 1.0
+    },
+    {
+      "word": "al",
+      "startSec": 17.5,
+      "endSec": 17.86,
+      "confidence": 1.0
+    },
+    {
+      "word": "punto",
+      "startSec": 17.86,
+      "endSec": 18.18,
+      "confidence": 1.0
+    },
+    {
+      "word": "B.",
+      "startSec": 18.18,
+      "endSec": 18.38,
+      "confidence": 1.0
+    },
+    {
+      "word": "Hay",
+      "startSec": 18.6,
+      "endSec": 18.9,
+      "confidence": 0.999
+    },
+    {
+      "word": "dos",
+      "startSec": 18.9,
+      "endSec": 19.08,
+      "confidence": 0.999
+    },
+    {
+      "word": "rutas,",
+      "startSec": 19.08,
+      "endSec": 19.54,
+      "confidence": 1.0
+    },
+    {
+      "word": "una",
+      "startSec": 19.72,
+      "endSec": 19.88,
+      "confidence": 1.0
+    },
+    {
+      "word": "por",
+      "startSec": 19.88,
+      "endSec": 20.08,
+      "confidence": 1.0
+    },
+    {
+      "word": "el",
+      "startSec": 20.08,
+      "endSec": 20.22,
+      "confidence": 1.0
+    },
+    {
+      "word": "norte",
+      "startSec": 20.22,
+      "endSec": 20.52,
+      "confidence": 1.0
+    },
+    {
+      "word": "y",
+      "startSec": 20.52,
+      "endSec": 20.82,
+      "confidence": 1.0
+    },
+    {
+      "word": "otra",
+      "startSec": 20.82,
+      "endSec": 21.02,
+      "confidence": 1.0
+    },
+    {
+      "word": "por",
+      "startSec": 21.02,
+      "endSec": 21.24,
+      "confidence": 1.0
+    },
+    {
+      "word": "el",
+      "startSec": 21.24,
+      "endSec": 21.38,
+      "confidence": 1.0
+    },
+    {
+      "word": "sur.",
+      "startSec": 21.38,
+      "endSec": 21.62,
+      "confidence": 1.0
+    },
+    {
+      "word": "Cada",
+      "startSec": 21.88,
+      "endSec": 22.24,
+      "confidence": 1.0
+    },
+    {
+      "word": "ruta",
+      "startSec": 22.24,
+      "endSec": 22.58,
+      "confidence": 1.0
+    },
+    {
+      "word": "tiene",
+      "startSec": 22.58,
+      "endSec": 22.94,
+      "confidence": 1.0
+    },
+    {
+      "word": "dos",
+      "startSec": 22.94,
+      "endSec": 23.16,
+      "confidence": 0.999
+    },
+    {
+      "word": "tramos,",
+      "startSec": 23.16,
+      "endSec": 23.58,
+      "confidence": 1.0
+    },
+    {
+      "word": "una",
+      "startSec": 23.8,
+      "endSec": 24.04,
+      "confidence": 0.999
+    },
+    {
+      "word": "avenida",
+      "startSec": 24.04,
+      "endSec": 24.44,
+      "confidence": 1.0
+    },
+    {
+      "word": "amplia",
+      "startSec": 24.44,
+      "endSec": 24.76,
+      "confidence": 0.999
+    },
+    {
+      "word": "que",
+      "startSec": 24.76,
+      "endSec": 24.9,
+      "confidence": 0.999
+    },
+    {
+      "word": "siempre",
+      "startSec": 24.9,
+      "endSec": 25.2,
+      "confidence": 0.999
+    },
+    {
+      "word": "toma",
+      "startSec": 25.2,
+      "endSec": 25.62,
+      "confidence": 0.999
+    },
+    {
+      "word": "45",
+      "startSec": 25.62,
+      "endSec": 26.72,
+      "confidence": 0.998
+    },
+    {
+      "word": "minutos",
+      "startSec": 26.72,
+      "endSec": 27.38,
+      "confidence": 1.0
+    },
+    {
+      "word": "y",
+      "startSec": 27.38,
+      "endSec": 27.84,
+      "confidence": 0.942
+    },
+    {
+      "word": "un",
+      "startSec": 27.84,
+      "endSec": 28.02,
+      "confidence": 1.0
+    },
+    {
+      "word": "puente",
+      "startSec": 28.02,
+      "endSec": 28.3,
+      "confidence": 1.0
+    },
+    {
+      "word": "estrecho",
+      "startSec": 28.3,
+      "endSec": 28.86,
+      "confidence": 0.999
+    },
+    {
+      "word": "donde",
+      "startSec": 28.86,
+      "endSec": 29.2,
+      "confidence": 0.805
+    },
+    {
+      "word": "el",
+      "startSec": 29.2,
+      "endSec": 29.38,
+      "confidence": 0.999
+    },
+    {
+      "word": "tiempo",
+      "startSec": 29.38,
+      "endSec": 29.64,
+      "confidence": 0.998
+    },
+    {
+      "word": "depende",
+      "startSec": 29.64,
+      "endSec": 30.08,
+      "confidence": 0.993
+    },
+    {
+      "word": "de",
+      "startSec": 30.08,
+      "endSec": 30.36,
+      "confidence": 1.0
+    },
+    {
+      "word": "cuántos",
+      "startSec": 30.36,
+      "endSec": 30.78,
+      "confidence": 0.993
+    },
+    {
+      "word": "autos",
+      "startSec": 30.78,
+      "endSec": 31.08,
+      "confidence": 1.0
+    },
+    {
+      "word": "pasen.",
+      "startSec": 31.08,
+      "endSec": 31.46,
+      "confidence": 0.999
+    },
+    {
+      "word": "Un",
+      "startSec": 31.7,
+      "endSec": 31.84,
+      "confidence": 0.994
+    },
+    {
+      "word": "minuto",
+      "startSec": 31.84,
+      "endSec": 32.22,
+      "confidence": 1.0
+    },
+    {
+      "word": "por",
+      "startSec": 32.22,
+      "endSec": 32.42,
+      "confidence": 1.0
+    },
+    {
+      "word": "cada",
+      "startSec": 32.42,
+      "endSec": 32.66,
+      "confidence": 1.0
+    },
+    {
+      "word": "100",
+      "startSec": 32.66,
+      "endSec": 32.86,
+      "confidence": 0.991
+    },
+    {
+      "word": "autos.",
+      "startSec": 32.86,
+      "endSec": 33.3,
+      "confidence": 1.0
+    },
+    {
+      "word": "Si",
+      "startSec": 33.46,
+      "endSec": 33.74,
+      "confidence": 1.0
+    },
+    {
+      "word": "la",
+      "startSec": 33.74,
+      "endSec": 33.86,
+      "confidence": 1.0
+    },
+    {
+      "word": "mitad",
+      "startSec": 33.86,
+      "endSec": 34.08,
+      "confidence": 1.0
+    },
+    {
+      "word": "se",
+      "startSec": 34.08,
+      "endSec": 34.26,
+      "confidence": 1.0
+    },
+    {
+      "word": "va",
+      "startSec": 34.26,
+      "endSec": 34.38,
+      "confidence": 1.0
+    },
+    {
+      "word": "por",
+      "startSec": 34.38,
+      "endSec": 34.56,
+      "confidence": 1.0
+    },
+    {
+      "word": "el",
+      "startSec": 34.56,
+      "endSec": 34.68,
+      "confidence": 1.0
+    },
+    {
+      "word": "norte",
+      "startSec": 34.68,
+      "endSec": 34.98,
+      "confidence": 1.0
+    },
+    {
+      "word": "y",
+      "startSec": 34.98,
+      "endSec": 35.18,
+      "confidence": 0.999
+    },
+    {
+      "word": "la",
+      "startSec": 35.18,
+      "endSec": 35.28,
+      "confidence": 1.0
+    },
+    {
+      "word": "otra",
+      "startSec": 35.28,
+      "endSec": 35.46,
+      "confidence": 0.999
+    },
+    {
+      "word": "mitad",
+      "startSec": 35.46,
+      "endSec": 35.78,
+      "confidence": 0.999
+    },
+    {
+      "word": "por",
+      "startSec": 35.78,
+      "endSec": 36.0,
+      "confidence": 1.0
+    },
+    {
+      "word": "el",
+      "startSec": 36.0,
+      "endSec": 36.14,
+      "confidence": 1.0
+    },
+    {
+      "word": "sur,",
+      "startSec": 36.14,
+      "endSec": 36.4,
+      "confidence": 1.0
+    },
+    {
+      "word": "2.000",
+      "startSec": 36.8,
+      "endSec": 37.1,
+      "confidence": 0.709
+    },
+    {
+      "word": "autos",
+      "startSec": 37.1,
+      "endSec": 37.42,
+      "confidence": 1.0
+    },
+    {
+      "word": "cruzan",
+      "startSec": 37.42,
+      "endSec": 37.76,
+      "confidence": 1.0
+    },
+    {
+      "word": "cada",
+      "startSec": 37.76,
+      "endSec": 37.98,
+      "confidence": 1.0
+    },
+    {
+      "word": "puente",
+      "startSec": 37.98,
+      "endSec": 38.32,
+      "confidence": 1.0
+    },
+    {
+      "word": "y",
+      "startSec": 38.32,
+      "endSec": 38.44,
+      "confidence": 1.0
+    },
+    {
+      "word": "les",
+      "startSec": 38.44,
+      "endSec": 38.6,
+      "confidence": 1.0
+    },
+    {
+      "word": "toma",
+      "startSec": 38.6,
+      "endSec": 38.82,
+      "confidence": 1.0
+    },
+    {
+      "word": "20",
+      "startSec": 38.82,
+      "endSec": 39.14,
+      "confidence": 1.0
+    },
+    {
+      "word": "minutos.",
+      "startSec": 39.14,
+      "endSec": 39.62,
+      "confidence": 1.0
+    },
+    {
+      "word": "Sumado",
+      "startSec": 40.1,
+      "endSec": 40.58,
+      "confidence": 1.0
+    },
+    {
+      "word": "a",
+      "startSec": 40.58,
+      "endSec": 40.68,
+      "confidence": 1.0
+    },
+    {
+      "word": "los",
+      "startSec": 40.68,
+      "endSec": 40.82,
+      "confidence": 0.999
+    },
+    {
+      "word": "45",
+      "startSec": 40.82,
+      "endSec": 41.4,
+      "confidence": 0.999
+    },
+    {
+      "word": "de",
+      "startSec": 41.4,
+      "endSec": 41.74,
+      "confidence": 0.998
+    },
+    {
+      "word": "la",
+      "startSec": 41.74,
+      "endSec": 41.86,
+      "confidence": 1.0
+    },
+    {
+      "word": "avenida,",
+      "startSec": 41.86,
+      "endSec": 42.3,
+      "confidence": 0.999
+    },
+    {
+      "word": "todos",
+      "startSec": 42.6,
+      "endSec": 42.82,
+      "confidence": 1.0
+    },
+    {
+      "word": "llegan",
+      "startSec": 42.82,
+      "endSec": 43.18,
+      "confidence": 1.0
+    },
+    {
+      "word": "en",
+      "startSec": 43.18,
+      "endSec": 43.3,
+      "confidence": 1.0
+    },
+    {
+      "word": "65",
+      "startSec": 43.3,
+      "endSec": 43.9,
+      "confidence": 1.0
+    },
+    {
+      "word": "minutos.",
+      "startSec": 43.9,
+      "endSec": 44.62,
+      "confidence": 1.0
+    },
+    {
+      "word": "Es",
+      "startSec": 45.04,
+      "endSec": 45.26,
+      "confidence": 1.0
+    },
+    {
+      "word": "el",
+      "startSec": 45.26,
+      "endSec": 45.4,
+      "confidence": 1.0
+    },
+    {
+      "word": "equilibrio.",
+      "startSec": 45.4,
+      "endSec": 46.02,
+      "confidence": 1.0
+    },
+    {
+      "word": "Entonces",
+      "startSec": 46.32,
+      "endSec": 46.76,
+      "confidence": 1.0
+    },
+    {
+      "word": "el",
+      "startSec": 46.76,
+      "endSec": 47.0,
+      "confidence": 0.96
+    },
+    {
+      "word": "gobierno",
+      "startSec": 47.0,
+      "endSec": 47.36,
+      "confidence": 0.999
+    },
+    {
+      "word": "decide",
+      "startSec": 47.36,
+      "endSec": 47.74,
+      "confidence": 1.0
+    },
+    {
+      "word": "ayudar",
+      "startSec": 47.74,
+      "endSec": 48.12,
+      "confidence": 0.999
+    },
+    {
+      "word": "y",
+      "startSec": 48.12,
+      "endSec": 48.38,
+      "confidence": 1.0
+    },
+    {
+      "word": "construye",
+      "startSec": 48.38,
+      "endSec": 48.86,
+      "confidence": 0.998
+    },
+    {
+      "word": "un",
+      "startSec": 48.86,
+      "endSec": 48.96,
+      "confidence": 1.0
+    },
+    {
+      "word": "superatajo",
+      "startSec": 48.96,
+      "endSec": 49.64,
+      "confidence": 0.906
+    },
+    {
+      "word": "en",
+      "startSec": 49.64,
+      "endSec": 49.74,
+      "confidence": 1.0
+    },
+    {
+      "word": "diagonal",
+      "startSec": 49.74,
+      "endSec": 50.14,
+      "confidence": 0.999
+    },
+    {
+      "word": "que",
+      "startSec": 50.14,
+      "endSec": 50.74,
+      "confidence": 0.949
+    },
+    {
+      "word": "conecta",
+      "startSec": 50.74,
+      "endSec": 51.18,
+      "confidence": 1.0
+    },
+    {
+      "word": "ambos",
+      "startSec": 51.18,
+      "endSec": 51.42,
+      "confidence": 0.987
+    },
+    {
+      "word": "puentes",
+      "startSec": 51.42,
+      "endSec": 51.78,
+      "confidence": 1.0
+    },
+    {
+      "word": "en",
+      "startSec": 51.78,
+      "endSec": 52.06,
+      "confidence": 1.0
+    },
+    {
+      "word": "0",
+      "startSec": 52.06,
+      "endSec": 52.28,
+      "confidence": 0.767
+    },
+    {
+      "word": "minutos.",
+      "startSec": 52.28,
+      "endSec": 52.8,
+      "confidence": 1.0
+    },
+    {
+      "word": "Ahora",
+      "startSec": 53.22,
+      "endSec": 53.52,
+      "confidence": 1.0
+    },
+    {
+      "word": "ningún",
+      "startSec": 53.52,
+      "endSec": 53.86,
+      "confidence": 0.997
+    },
+    {
+      "word": "conductor",
+      "startSec": 53.86,
+      "endSec": 54.34,
+      "confidence": 0.999
+    },
+    {
+      "word": "quiere",
+      "startSec": 54.34,
+      "endSec": 54.66,
+      "confidence": 0.999
+    },
+    {
+      "word": "tomar",
+      "startSec": 54.66,
+      "endSec": 54.96,
+      "confidence": 1.0
+    },
+    {
+      "word": "la",
+      "startSec": 54.96,
+      "endSec": 55.12,
+      "confidence": 1.0
+    },
+    {
+      "word": "avenida",
+      "startSec": 55.12,
+      "endSec": 55.52,
+      "confidence": 1.0
+    },
+    {
+      "word": "de",
+      "startSec": 55.52,
+      "endSec": 55.68,
+      "confidence": 1.0
+    },
+    {
+      "word": "45",
+      "startSec": 55.68,
+      "endSec": 56.32,
+      "confidence": 0.999
+    },
+    {
+      "word": "minutos.",
+      "startSec": 56.32,
+      "endSec": 57.02,
+      "confidence": 1.0
+    },
+    {
+      "word": "Todos",
+      "startSec": 57.3,
+      "endSec": 57.88,
+      "confidence": 0.999
+    },
+    {
+      "word": "eligen",
+      "startSec": 57.88,
+      "endSec": 58.26,
+      "confidence": 0.999
+    },
+    {
+      "word": "cruzar",
+      "startSec": 58.26,
+      "endSec": 58.64,
+      "confidence": 1.0
+    },
+    {
+      "word": "el",
+      "startSec": 58.64,
+      "endSec": 58.82,
+      "confidence": 1.0
+    },
+    {
+      "word": "primer",
+      "startSec": 58.82,
+      "endSec": 59.1,
+      "confidence": 1.0
+    },
+    {
+      "word": "puente.",
+      "startSec": 59.1,
+      "endSec": 59.56,
+      "confidence": 1.0
+    },
+    {
+      "word": "Tomar",
+      "startSec": 59.64,
+      "endSec": 60.2,
+      "confidence": 0.511
+    },
+    {
+      "word": "el",
+      "startSec": 60.2,
+      "endSec": 60.32,
+      "confidence": 1.0
+    },
+    {
+      "word": "atajo",
+      "startSec": 60.32,
+      "endSec": 60.68,
+      "confidence": 0.999
+    },
+    {
+      "word": "gratis",
+      "startSec": 60.68,
+      "endSec": 61.24,
+      "confidence": 1.0
+    },
+    {
+      "word": "y",
+      "startSec": 61.24,
+      "endSec": 61.44,
+      "confidence": 0.878
+    },
+    {
+      "word": "cruzar",
+      "startSec": 61.44,
+      "endSec": 61.8,
+      "confidence": 1.0
+    },
+    {
+      "word": "el",
+      "startSec": 61.8,
+      "endSec": 61.94,
+      "confidence": 1.0
+    },
+    {
+      "word": "segundo",
+      "startSec": 61.94,
+      "endSec": 62.28,
+      "confidence": 0.999
+    },
+    {
+      "word": "puente.",
+      "startSec": 62.28,
+      "endSec": 62.76,
+      "confidence": 1.0
+    },
+    {
+      "word": "Pero",
+      "startSec": 62.98,
+      "endSec": 63.4,
+      "confidence": 1.0
+    },
+    {
+      "word": "como",
+      "startSec": 63.4,
+      "endSec": 63.64,
+      "confidence": 1.0
+    },
+    {
+      "word": "los",
+      "startSec": 63.64,
+      "endSec": 63.86,
+      "confidence": 1.0
+    },
+    {
+      "word": "4.000",
+      "startSec": 63.86,
+      "endSec": 64.4,
+      "confidence": 0.689
+    },
+    {
+      "word": "autos",
+      "startSec": 64.4,
+      "endSec": 64.76,
+      "confidence": 1.0
+    },
+    {
+      "word": "ahora",
+      "startSec": 64.76,
+      "endSec": 64.98,
+      "confidence": 1.0
+    },
+    {
+      "word": "se",
+      "startSec": 64.98,
+      "endSec": 65.18,
+      "confidence": 1.0
+    },
+    {
+      "word": "meten",
+      "startSec": 65.18,
+      "endSec": 65.56,
+      "confidence": 1.0
+    },
+    {
+      "word": "al",
+      "startSec": 65.56,
+      "endSec": 65.7,
+      "confidence": 1.0
+    },
+    {
+      "word": "mismo",
+      "startSec": 65.7,
+      "endSec": 65.98,
+      "confidence": 1.0
+    },
+    {
+      "word": "puente,",
+      "startSec": 65.98,
+      "endSec": 66.4,
+      "confidence": 1.0
+    },
+    {
+      "word": "cruzarlo",
+      "startSec": 66.9,
+      "endSec": 67.34,
+      "confidence": 0.996
+    },
+    {
+      "word": "ya",
+      "startSec": 67.34,
+      "endSec": 67.5,
+      "confidence": 1.0
+    },
+    {
+      "word": "no",
+      "startSec": 67.5,
+      "endSec": 67.64,
+      "confidence": 1.0
+    },
+    {
+      "word": "toma",
+      "startSec": 67.64,
+      "endSec": 67.9,
+      "confidence": 1.0
+    },
+    {
+      "word": "20",
+      "startSec": 67.9,
+      "endSec": 68.22,
+      "confidence": 1.0
+    },
+    {
+      "word": "minutos,",
+      "startSec": 68.22,
+      "endSec": 68.8,
+      "confidence": 1.0
+    },
+    {
+      "word": "sino",
+      "startSec": 69.02,
+      "endSec": 69.34,
+      "confidence": 1.0
+    },
+    {
+      "word": "40.",
+      "startSec": 69.34,
+      "endSec": 69.88,
+      "confidence": 1.0
+    },
+    {
+      "word": "40",
+      "startSec": 70.18,
+      "endSec": 70.66,
+      "confidence": 0.999
+    },
+    {
+      "word": "del",
+      "startSec": 70.66,
+      "endSec": 70.88,
+      "confidence": 1.0
+    },
+    {
+      "word": "primer",
+      "startSec": 70.88,
+      "endSec": 71.2,
+      "confidence": 1.0
+    },
+    {
+      "word": "puente,",
+      "startSec": 71.2,
+      "endSec": 71.7,
+      "confidence": 1.0
+    },
+    {
+      "word": "más",
+      "startSec": 71.8,
+      "endSec": 72.04,
+      "confidence": 0.999
+    },
+    {
+      "word": "0",
+      "startSec": 72.04,
+      "endSec": 72.3,
+      "confidence": 0.591
+    },
+    {
+      "word": "del",
+      "startSec": 72.3,
+      "endSec": 72.52,
+      "confidence": 1.0
+    },
+    {
+      "word": "atajo,",
+      "startSec": 72.52,
+      "endSec": 73.0,
+      "confidence": 1.0
+    },
+    {
+      "word": "más",
+      "startSec": 73.2,
+      "endSec": 73.46,
+      "confidence": 1.0
+    },
+    {
+      "word": "40",
+      "startSec": 73.46,
+      "endSec": 73.84,
+      "confidence": 1.0
+    },
+    {
+      "word": "del",
+      "startSec": 73.84,
+      "endSec": 74.08,
+      "confidence": 1.0
+    },
+    {
+      "word": "segundo",
+      "startSec": 74.08,
+      "endSec": 74.44,
+      "confidence": 1.0
+    },
+    {
+      "word": "puente.",
+      "startSec": 74.44,
+      "endSec": 74.9,
+      "confidence": 1.0
+    },
+    {
+      "word": "80",
+      "startSec": 75.26,
+      "endSec": 75.64,
+      "confidence": 0.998
+    },
+    {
+      "word": "minutos",
+      "startSec": 75.64,
+      "endSec": 76.12,
+      "confidence": 1.0
+    },
+    {
+      "word": "en",
+      "startSec": 76.12,
+      "endSec": 76.4,
+      "confidence": 1.0
+    },
+    {
+      "word": "total.",
+      "startSec": 76.4,
+      "endSec": 76.68,
+      "confidence": 1.0
+    },
+    {
+      "word": "Una",
+      "startSec": 77.04,
+      "endSec": 77.42,
+      "confidence": 1.0
+    },
+    {
+      "word": "calle",
+      "startSec": 77.42,
+      "endSec": 77.7,
+      "confidence": 1.0
+    },
+    {
+      "word": "nueva",
+      "startSec": 77.7,
+      "endSec": 78.02,
+      "confidence": 1.0
+    },
+    {
+      "word": "le",
+      "startSec": 78.02,
+      "endSec": 78.2,
+      "confidence": 1.0
+    },
+    {
+      "word": "sumó",
+      "startSec": 78.2,
+      "endSec": 78.52,
+      "confidence": 1.0
+    },
+    {
+      "word": "15",
+      "startSec": 78.52,
+      "endSec": 78.84,
+      "confidence": 1.0
+    },
+    {
+      "word": "minutos",
+      "startSec": 78.84,
+      "endSec": 79.28,
+      "confidence": 1.0
+    },
+    {
+      "word": "de",
+      "startSec": 79.28,
+      "endSec": 79.48,
+      "confidence": 1.0
+    },
+    {
+      "word": "tráfico",
+      "startSec": 79.48,
+      "endSec": 79.94,
+      "confidence": 1.0
+    },
+    {
+      "word": "a",
+      "startSec": 79.94,
+      "endSec": 80.06,
+      "confidence": 1.0
+    },
+    {
+      "word": "todos.",
+      "startSec": 80.06,
+      "endSec": 80.36,
+      "confidence": 1.0
+    },
+    {
+      "word": "Es",
+      "startSec": 80.56,
+      "endSec": 80.92,
+      "confidence": 1.0
+    },
+    {
+      "word": "la",
+      "startSec": 80.92,
+      "endSec": 81.06,
+      "confidence": 1.0
+    },
+    {
+      "word": "paradoja",
+      "startSec": 81.06,
+      "endSec": 81.64,
+      "confidence": 0.999
+    },
+    {
+      "word": "de",
+      "startSec": 81.64,
+      "endSec": 81.78,
+      "confidence": 1.0
+    },
+    {
+      "word": "Braess.",
+      "startSec": 81.78,
+      "endSec": 82.28,
+      "confidence": 0.912
+    },
+    {
+      "word": "Cuando",
+      "startSec": 82.44,
+      "endSec": 82.84,
+      "confidence": 1.0
+    },
+    {
+      "word": "cada",
+      "startSec": 82.84,
+      "endSec": 83.08,
+      "confidence": 1.0
+    },
+    {
+      "word": "quien",
+      "startSec": 83.08,
+      "endSec": 83.32,
+      "confidence": 0.999
+    },
+    {
+      "word": "busca",
+      "startSec": 83.32,
+      "endSec": 83.62,
+      "confidence": 1.0
+    },
+    {
+      "word": "su",
+      "startSec": 83.62,
+      "endSec": 83.82,
+      "confidence": 1.0
+    },
+    {
+      "word": "propio",
+      "startSec": 83.82,
+      "endSec": 84.12,
+      "confidence": 1.0
+    },
+    {
+      "word": "atajo",
+      "startSec": 84.12,
+      "endSec": 84.5,
+      "confidence": 1.0
+    },
+    {
+      "word": "egoísta,",
+      "startSec": 84.5,
+      "endSec": 85.06,
+      "confidence": 1.0
+    },
+    {
+      "word": "toda",
+      "startSec": 85.32,
+      "endSec": 85.46,
+      "confidence": 1.0
+    },
+    {
+      "word": "la",
+      "startSec": 85.46,
+      "endSec": 85.66,
+      "confidence": 1.0
+    },
+    {
+      "word": "red",
+      "startSec": 85.66,
+      "endSec": 85.86,
+      "confidence": 1.0
+    },
+    {
+      "word": "colapsa.",
+      "startSec": 85.86,
+      "endSec": 86.48,
+      "confidence": 1.0
+    }
+  ]
+}
