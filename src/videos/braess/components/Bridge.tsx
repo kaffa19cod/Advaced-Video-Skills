@@ -1,13 +1,20 @@
+import { interpolateColors } from "remotion";
 import {
   besideSegment,
-  bridgeMinutes,
   headingOf,
   pointOn,
   type Segment,
+} from "../../../shared/segment";
+import {
+  bridgeMinutes,
+  TANK_CAPACITY_MIN,
+  TANK_MARKS_MIN,
+  UNITS_PER_MIN,
 } from "../network";
-import { cue, ramp, useSec, windowed } from "../timing";
-import { FluidTank } from "./FluidTank";
-import { PieceRoad } from "./PieceRoad";
+import { ramp, useSec, windowed } from "../../../shared/timing";
+import { cue } from "../timing";
+import { FluidTank } from "../../../shared/components/FluidTank";
+import { PieceRoad } from "../../../shared/components/PieceRoad";
 
 type BridgeProps = {
   segment: Segment;
@@ -26,6 +33,7 @@ export const Bridge: React.FC<BridgeProps> = ({
   highlightAt,
 }) => {
   const sec = useSec();
+  const minutes = bridgeMinutes(sec);
   const [tankX, tankZ] = besideSegment(segment, 0.5, tankOffset);
   const heading = headingOf(segment);
   const piers = ramp(sec, revealAt + 0.3, 0.4);
@@ -68,7 +76,15 @@ export const Bridge: React.FC<BridgeProps> = ({
       <FluidTank
         x={tankX}
         z={tankZ}
-        minutes={bridgeMinutes(sec)}
+        value={minutes}
+        capacity={TANK_CAPACITY_MIN}
+        unitHeight={UNITS_PER_MIN}
+        marks={TANK_MARKS_MIN}
+        color={interpolateColors(
+          minutes,
+          [0, 20, 40],
+          ["#22d3ee", "#22d3ee", "#ff3b30"],
+        )}
         reveal={ramp(sec, cue("bridge"), 0.5)}
       />
     </group>

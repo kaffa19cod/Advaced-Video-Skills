@@ -1,6 +1,7 @@
 import { SHORTCUT } from "../network";
-import { cue, useSec, windowed } from "../timing";
-import { PieceRoad } from "./PieceRoad";
+import { useSec, windowed } from "../../../shared/timing";
+import { cue } from "../timing";
+import { PieceRoad } from "../../../shared/components/PieceRoad";
 
 export const Shortcut: React.FC = () => {
   const sec = useSec();

@@ -1,35 +1,35 @@
-import { interpolateColors } from "remotion";
-import { UNITS_PER_MIN } from "../network";
-
 type FluidTankProps = {
   x: number;
   z: number;
-  minutes: number;
+  value: number;
+  // Valor con el que el tanque queda lleno
+  capacity: number;
+  // Altura 3D de cada unidad de `value`
+  unitHeight: number;
+  color: string;
   // 0-1: entrada del tanque
   reveal: number;
-  fixedColor?: string;
+  marks?: number[];
 };
 
 const RADIUS = 0.52;
-const TANK_MIN = 48;
-const MARKS = [20, 40];
 
-// Tanque de vidrio: la altura del fluido son los minutos que cuesta cruzar el tramo
+// Tanque de vidrio: la altura del fluido representa `value`
 export const FluidTank: React.FC<FluidTankProps> = ({
   x,
   z,
-  minutes,
+  value,
+  capacity,
+  unitHeight,
+  color,
   reveal,
-  fixedColor,
+  marks = [],
 }) => {
   if (reveal <= 0) {
     return null;
   }
-  const tankHeight = TANK_MIN * UNITS_PER_MIN;
-  const level = Math.max(0.001, minutes * UNITS_PER_MIN);
-  const fluidColor =
-    fixedColor ??
-    interpolateColors(minutes, [0, 20, 40], ["#22d3ee", "#22d3ee", "#ff3b30"]);
+  const tankHeight = capacity * unitHeight;
+  const level = Math.max(0.001, value * unitHeight);
 
   return (
     <group position={[x, 0, z]} scale={[reveal, reveal, reveal]}>
@@ -40,8 +40,8 @@ export const FluidTank: React.FC<FluidTankProps> = ({
       <mesh position={[0, 0.12 + level / 2, 0]}>
         <cylinderGeometry args={[RADIUS - 0.04, RADIUS - 0.04, level, 32]} />
         <meshStandardMaterial
-          color={fluidColor}
-          emissive={fluidColor}
+          color={color}
+          emissive={color}
           emissiveIntensity={0.35}
           roughness={0.2}
         />
@@ -56,10 +56,10 @@ export const FluidTank: React.FC<FluidTankProps> = ({
           side={2}
         />
       </mesh>
-      {MARKS.map((mark) => (
+      {marks.map((mark) => (
         <mesh
           key={mark}
-          position={[0, 0.12 + mark * UNITS_PER_MIN, 0]}
+          position={[0, 0.12 + mark * unitHeight, 0]}
           rotation={[Math.PI / 2, 0, 0]}
         >
           <torusGeometry args={[RADIUS + 0.01, 0.018, 8, 40]} />

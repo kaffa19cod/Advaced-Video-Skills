@@ -6,7 +6,8 @@ import {
   NODE_A,
   NODE_B,
 } from "../network";
-import { cue, useSec } from "../timing";
+import { useSec } from "../../../shared/timing";
+import { cue } from "../timing";
 import { Avenue } from "./Avenue";
 import { Bridge } from "./Bridge";
 import { RouteNode } from "./RouteNode";

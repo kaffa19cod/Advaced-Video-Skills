@@ -1,4 +1,4 @@
-import type { Vec3 } from "../network";
+import type { Vec3 } from "../../../shared/segment";
 
 type CarModelProps = {
   position: Vec3;

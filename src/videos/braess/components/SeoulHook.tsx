@@ -1,8 +1,10 @@
 import { interpolateColors, random } from "remotion";
-import { ROAD_Y, SEOUL_Z, type Segment, type Vec3 } from "../network";
-import { cue, ramp, useSec } from "../timing";
+import { ROAD_Y, type Segment, type Vec3 } from "../../../shared/segment";
+import { SEOUL_Z } from "../network";
+import { ramp, useSec } from "../../../shared/timing";
+import { cue } from "../timing";
 import { CarModel } from "./CarModel";
-import { PieceRoad } from "./PieceRoad";
+import { PieceRoad } from "../../../shared/components/PieceRoad";
 
 const HALF_SPAN = 14;
 const DECK_PIECES = 14;
@@ -15,7 +17,8 @@ const NEW_STREET_CARS = 22;
 
 const pieceLength = (HALF_SPAN * 2) / DECK_PIECES;
 const pieceFallsAt = (index: number) =>
-  cue("demolish") + (index / DECK_PIECES) * (cue("resultado") - cue("demolish") - 0.8);
+  cue("demolish") +
+  (index / DECK_PIECES) * (cue("resultado") - cue("demolish") - 0.8);
 
 // Recorrido de un auto de superficie: lento antes de la demolición, rápido después,
 // y atascado cuando se construyen más calles
@@ -29,8 +32,7 @@ const streetDistance = (sec: number): number => {
   );
 };
 
-const wrap = (value: number, size: number) =>
-  ((value % size) + size) % size;
+const wrap = (value: number, size: number) => ((value % size) + size) % size;
 
 type Building = { x: number; z: number; height: number; shade: string };
 
@@ -46,8 +48,15 @@ const buildBlocks = (): Building[] => {
         x: gx,
         z: gz,
         // El lado sur es bajo para no tapar la autopista desde la cámara
-        height: gz > 0 ? 0.6 + random(`h${seed}`) * 1.2 : 1.2 + random(`h${seed}`) * 3.4,
-        shade: interpolateColors(random(`c${seed}`), [0, 1], ["#2a3542", "#46566a"]),
+        height:
+          gz > 0
+            ? 0.6 + random(`h${seed}`) * 1.2
+            : 1.2 + random(`h${seed}`) * 3.4,
+        shade: interpolateColors(
+          random(`c${seed}`),
+          [0, 1],
+          ["#2a3542", "#46566a"],
+        ),
       });
     }
   }
@@ -89,7 +98,9 @@ const Highway: React.FC<{ sec: number }> = ({ sec }) => {
           ))}
         </group>
         <mesh position={[x, ((DECK_Y - 0.1) * (1 - fall)) / 2, 0]} castShadow>
-          <boxGeometry args={[0.35, Math.max(0.001, (DECK_Y - 0.1) * (1 - fall)), 1.6]} />
+          <boxGeometry
+            args={[0.35, Math.max(0.001, (DECK_Y - 0.1) * (1 - fall)), 1.6]}
+          />
           <meshStandardMaterial color="#4a5664" />
         </mesh>
       </group>,
@@ -166,7 +177,13 @@ const StreetCars: React.FC<{ sec: number }> = ({ sec }) => {
   for (let i = 0; i < STREET_CARS; i++) {
     const { position, heading } = streetPosition(i, distance, false);
     cars.push(
-      <CarModel key={i} position={position} heading={heading} color={color} scale={1.1} />,
+      <CarModel
+        key={i}
+        position={position}
+        heading={heading}
+        color={color}
+        scale={1.1}
+      />,
     );
   }
   const appear = ramp(sec, cue("buildMore") + 0.9, 0.5);

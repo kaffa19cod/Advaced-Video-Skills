@@ -1,6 +1,7 @@
 import { Easing } from "remotion";
 import { UNITS_PER_MIN } from "../network";
-import { cue, ramp, useSec, windowed } from "../timing";
+import { ramp, useSec, windowed } from "../../../shared/timing";
+import { cue } from "../timing";
 
 export const TOWER_EQUILIBRIUM_X = 3.6;
 export const TOWER_SHORTCUT_X = 5.6;

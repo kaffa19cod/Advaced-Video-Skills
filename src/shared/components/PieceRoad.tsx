@@ -1,5 +1,5 @@
 import { Easing } from "remotion";
-import { headingOf, pointOn, segmentLength, type Segment } from "../network";
+import { headingOf, pointOn, segmentLength, type Segment } from "../segment";
 import { ramp, useSec } from "../timing";
 
 type PieceRoadProps = {

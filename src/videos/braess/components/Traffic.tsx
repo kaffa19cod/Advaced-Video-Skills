@@ -1,18 +1,21 @@
 import { interpolateColors } from "remotion";
 import {
+  headingOf,
+  pointOn,
+  type Segment,
+  type Vec3,
+} from "../../../shared/segment";
+import {
   AVENUE_NORTH,
   AVENUE_SOUTH,
   BRIDGE_NORTH,
   BRIDGE_SOUTH,
-  headingOf,
   NODE_A,
-  pointOn,
   SHORTCUT,
   trafficClock,
-  type Segment,
-  type Vec3,
 } from "../network";
-import { cue, ramp, useSec } from "../timing";
+import { ramp, useSec } from "../../../shared/timing";
+import { cue } from "../timing";
 import { CarModel } from "./CarModel";
 
 // Cada auto 3D representa 50 de los 4.000
@@ -58,7 +61,10 @@ const carOnRoute = (route: Leg[], u: number, laneOffset: number) => {
   for (let i = 0; i < route.length; i++) {
     const leg = route[i];
     if (elapsed <= leg.minutes || i === route.length - 1) {
-      const [x, y, z] = pointOn(leg.segment, Math.min(1, elapsed / leg.minutes));
+      const [x, y, z] = pointOn(
+        leg.segment,
+        Math.min(1, elapsed / leg.minutes),
+      );
       const [dx, dz] = lateral(leg.segment, laneOffset);
       return {
         position: [x + dx, y, z + dz] as Vec3,

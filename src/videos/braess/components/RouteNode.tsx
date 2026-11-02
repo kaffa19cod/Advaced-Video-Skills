@@ -1,4 +1,4 @@
-import { ramp, useSec } from "../timing";
+import { ramp, useSec } from "../../../shared/timing";
 
 type RouteNodeProps = {
   x: number;

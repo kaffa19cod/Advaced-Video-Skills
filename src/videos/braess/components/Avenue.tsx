@@ -1,8 +1,15 @@
 import { interpolateColors } from "remotion";
-import { AVENUE_MIN, besideSegment, type Segment } from "../network";
-import { cue, ramp, useSec, windowed } from "../timing";
-import { FluidTank } from "./FluidTank";
-import { PieceRoad } from "./PieceRoad";
+import { besideSegment, type Segment } from "../../../shared/segment";
+import {
+  AVENUE_MIN,
+  TANK_CAPACITY_MIN,
+  TANK_MARKS_MIN,
+  UNITS_PER_MIN,
+} from "../network";
+import { ramp, useSec, windowed } from "../../../shared/timing";
+import { cue } from "../timing";
+import { FluidTank } from "../../../shared/components/FluidTank";
+import { PieceRoad } from "../../../shared/components/PieceRoad";
 
 type AvenueProps = {
   segment: Segment;
@@ -39,9 +46,12 @@ export const Avenue: React.FC<AvenueProps> = ({
       <FluidTank
         x={tankX}
         z={tankZ}
-        minutes={AVENUE_MIN}
+        value={AVENUE_MIN}
+        capacity={TANK_CAPACITY_MIN}
+        unitHeight={UNITS_PER_MIN}
+        marks={TANK_MARKS_MIN}
         reveal={ramp(sec, cue("avenue45") - 0.5, 0.5)}
-        fixedColor="#ffb020"
+        color="#ffb020"
       />
     </group>
   );
