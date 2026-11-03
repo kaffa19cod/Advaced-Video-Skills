@@ -5,11 +5,14 @@ type EnvironmentProps = {
   // El sol acompaña a la zona activa para que las sombras caigan dentro de su cámara
   shadowCenterZ?: number;
   groundCenterZ?: number;
+  // Sin suelo cuando la cámara también mira el objeto desde abajo
+  ground?: boolean;
 };
 
 export const Environment: React.FC<EnvironmentProps> = ({
   shadowCenterZ = 0,
   groundCenterZ = 0,
+  ground = true,
 }) => (
   <>
     <color attach="background" args={[BACKGROUND]} />
@@ -29,17 +32,21 @@ export const Environment: React.FC<EnvironmentProps> = ({
     >
       <object3D attach="target" position={[0, 0, shadowCenterZ]} />
     </directionalLight>
-    <mesh
-      rotation={[-Math.PI / 2, 0, 0]}
-      position={[0, 0, groundCenterZ]}
-      receiveShadow
-    >
-      <planeGeometry args={[320, 320]} />
-      <meshStandardMaterial color="#121a23" roughness={1} />
-    </mesh>
-    <gridHelper
-      args={[320, 160, "#1f2c3a", "#18222d"]}
-      position={[0, 0.01, groundCenterZ]}
-    />
+    {ground ? (
+      <>
+        <mesh
+          rotation={[-Math.PI / 2, 0, 0]}
+          position={[0, 0, groundCenterZ]}
+          receiveShadow
+        >
+          <planeGeometry args={[320, 320]} />
+          <meshStandardMaterial color="#121a23" roughness={1} />
+        </mesh>
+        <gridHelper
+          args={[320, 160, "#1f2c3a", "#18222d"]}
+          position={[0, 0.01, groundCenterZ]}
+        />
+      </>
+    ) : null}
   </>
 );
