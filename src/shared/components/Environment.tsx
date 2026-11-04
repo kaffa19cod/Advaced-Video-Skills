@@ -3,6 +3,7 @@ const SHADOW_RANGE = 26;
 
 type EnvironmentProps = {
   // El sol acompaña a la zona activa para que las sombras caigan dentro de su cámara
+  shadowCenterX?: number;
   shadowCenterZ?: number;
   groundCenterZ?: number;
   // Sin suelo cuando la cámara también mira el objeto desde abajo
@@ -10,6 +11,7 @@ type EnvironmentProps = {
 };
 
 export const Environment: React.FC<EnvironmentProps> = ({
+  shadowCenterX = 0,
   shadowCenterZ = 0,
   groundCenterZ = 0,
   ground = true,
@@ -20,7 +22,7 @@ export const Environment: React.FC<EnvironmentProps> = ({
     <ambientLight intensity={0.9} />
     <hemisphereLight args={["#bcd8ff", "#1a2230", 0.7]} />
     <directionalLight
-      position={[-14, 28, shadowCenterZ + 12]}
+      position={[shadowCenterX - 14, 28, shadowCenterZ + 12]}
       intensity={2.4}
       castShadow
       shadow-mapSize={[2048, 2048]}
@@ -30,7 +32,7 @@ export const Environment: React.FC<EnvironmentProps> = ({
       shadow-camera-bottom={-SHADOW_RANGE}
       shadow-camera-far={90}
     >
-      <object3D attach="target" position={[0, 0, shadowCenterZ]} />
+      <object3D attach="target" position={[shadowCenterX, 0, shadowCenterZ]} />
     </directionalLight>
     {ground ? (
       <>

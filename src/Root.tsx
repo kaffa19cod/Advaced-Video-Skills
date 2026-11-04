@@ -4,6 +4,12 @@ import { AUDIO_DURATION_SEC as BRAESS_DURATION_SEC } from "./videos/braess/timin
 import { MainScene as Candado } from "./videos/candado/MainScene";
 import { AUDIO_DURATION_SEC as CANDADO_DURATION_SEC } from "./videos/candado/timing";
 
+import { MainScene as Mochila72 } from "./videos/mochila/MainScene";
+import { AUDIO_DURATION_SEC as MOCHILA72_DURATION_SEC } from "./videos/mochila/timing";
+
+import { MainScene as MochilaIlustrado } from "./videos/mochila-ilustrado/MainScene";
+import { AUDIO_DURATION_SEC as ILUSTRADO_DURATION_SEC } from "./videos/mochila-ilustrado/timing";
+
 const FPS = 30;
 
 export const RemotionRoot: React.FC = () => {
@@ -21,6 +27,22 @@ export const RemotionRoot: React.FC = () => {
         id="AgujeroCandado"
         component={Candado}
         durationInFrames={Math.ceil(CANDADO_DURATION_SEC * FPS)}
+        fps={FPS}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Mochila72Horas"
+        component={Mochila72}
+        durationInFrames={Math.ceil(MOCHILA72_DURATION_SEC * FPS)}
+        fps={FPS}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="MochilaIlustrada"
+        component={MochilaIlustrado}
+        durationInFrames={Math.ceil(ILUSTRADO_DURATION_SEC * FPS)}
         fps={FPS}
         width={1080}
         height={1920}
