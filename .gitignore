@@ -10,5 +10,7 @@ out
 .claude/
 
 # Audios locales de la app; se deciden en la limpieza de datos
+# La app copia cada narración aprobada a public/<tema>/audio.mp3
+public/*/audio.mp3
 public/demo-agujero-candado/
 public/la-mochila-de-72-horas-que-todos-estan-armando-en-secreto-y-por--3/
