@@ -5,3 +5,10 @@ dist
 
 # Ignore the output video from Git but not videos you import into src/.
 out
+
+# Enlace local con ruta absoluta a .agents/skills
+.claude/
+
+# Audios locales de la app; se deciden en la limpieza de datos
+public/demo-agujero-candado/
+public/la-mochila-de-72-horas-que-todos-estan-armando-en-secreto-y-por--3/
