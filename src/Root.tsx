@@ -10,6 +10,9 @@ import { AUDIO_DURATION_SEC as MOCHILA72_DURATION_SEC } from "./videos/mochila/t
 import { MainScene as MochilaIlustrado } from "./videos/mochila-ilustrado/MainScene";
 import { AUDIO_DURATION_SEC as ILUSTRADO_DURATION_SEC } from "./videos/mochila-ilustrado/timing";
 
+import { MainScene as Boiler } from "./videos/boiler/MainScene";
+import { AUDIO_DURATION_SEC as BOILER_DURATION_SEC } from "./videos/boiler/timing";
+
 const FPS = 30;
 
 export const RemotionRoot: React.FC = () => {
@@ -43,6 +46,14 @@ export const RemotionRoot: React.FC = () => {
         id="MochilaIlustrada"
         component={MochilaIlustrado}
         durationInFrames={Math.ceil(ILUSTRADO_DURATION_SEC * FPS)}
+        fps={FPS}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="JarroDeAire"
+        component={Boiler}
+        durationInFrames={Math.ceil(BOILER_DURATION_SEC * FPS)}
         fps={FPS}
         width={1080}
         height={1920}

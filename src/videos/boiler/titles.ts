@@ -1,0 +1,67 @@
+import type { TitleDef } from "../../shared/schematic/KeyTitle";
+import { AUDIO_DURATION_SEC, cue, type CueName } from "./timing";
+
+const title = (
+  text: string,
+  at: CueName,
+  until: CueName | "end",
+  options: Partial<TitleDef> = {},
+): TitleDef => ({
+  text,
+  at: cue(at),
+  until: until === "end" ? AUDIO_DURATION_SEC + 1 : cue(until),
+  ...options,
+});
+
+const HOT = "#ff6a48";
+const BLUE = "#6f83ff";
+
+export const TITLES: TitleDef[] = [
+  title("OLLA SELLADA", "weld", "hotWater"),
+  title("YA TIENES AGUA CALIENTE", "hotWater", "but"),
+  title("UNA BOMBA", "bomb", "heatUp", { color: HOT }),
+  title("OCUPA MÁS ESPACIO", "space", "push"),
+  title("EMPUJA EL METAL", "push", "thousand"),
+  title("MIL PERSONAS EN UN ELEVADOR", "thousand", "connect"),
+  title("EL TINACO", "drum", "enterExit", { outline: true, color: BLUE }),
+  title("ENTRA Y SALE", "enterExit", "thermo"),
+  title("EL TERMOSTATO FALLA", "fail", "boil", { color: HOT }),
+  title("EL AGUA HIERVE", "boil", "steam"),
+  title("EL VAPOR BUSCA SALIR", "steam", "houses"),
+  title("TAPÓN CON RESORTE", "valvePlug", "opens"),
+  title("SE ABRE SOLO", "opens", "reliefName"),
+  title("VÁLVULA DE ALIVIO", "reliefName", "gravity", { outline: true }),
+  title("CAE POR SU PESO", "weight", "simple", { color: BLUE }),
+  title("UN TUBO ABIERTO", "tube", "jarro"),
+  title("EL JARRO DE AIRE", "jarro", "problem", { outline: true, color: HOT }),
+  title("CASI NADIE LO VE", "problem", "why"),
+  title("¿POR QUÉ MÁS ALTO?", "taller", "cap"),
+  title("¿Y SI LO TAPAN?", "cap", "pause", { color: HOT }),
+  title("PAUSA RÁPIDA", "pause", "work"),
+  title("HORAS DE TRABAJO", "work", "like"),
+  title("LIKE + SEGUIR", "like", "nowBack"),
+  title("VOLVAMOS A TU AZOTEA", "nowBack", "equal"),
+  title("LA MISMA ALTURA", "equal", "hose", { outline: true, color: BLUE }),
+  title("COMO UNA MANGUERA", "hose", "chaparro"),
+  title("MÁS CHAPARRO", "chaparro", "spill"),
+  title("TU AGUA A LA CALLE", "spill", "raise", { color: BLUE }),
+  title("MÁS ALTO", "raise", "stops"),
+  title("SE DETIENE SOLA", "stops", "vapor"),
+  title("SOLO PASA EL VAPOR", "vapor", "mortal"),
+  title("EL PELIGRO MORTAL", "mortal", "plumber", { color: HOT }),
+  title("UN PLOMERO NOVATO", "plumber", "plug"),
+  title("LE PONE UN TAPÓN", "plug", "year", { color: HOT }),
+  title("EN 2004", "year", "names"),
+  title("ADAM SAVAGE Y JAMIE HYNEMAN", "names", "california"),
+  title("ingenieros", "names", "california", { small: true, top: 385 }),
+  title("EN CALIFORNIA", "california", "blocks"),
+  title("SIN ESCAPE", "blocks", "bar", { color: HOT }),
+  title("23 BARES", "bar", "speed", { outline: true, color: HOT }),
+  title("560 KM/H", "speed", "roofHit", { color: HOT }),
+  title("ATRAVIESA EL TECHO DE CONCRETO", "roofHit", "meters"),
+  title("150 METROS", "meters", "ifCap", { outline: true }),
+  title("TAPADO O DOBLADO", "ifCap", "missile"),
+  title("UN MISIL", "missile", "final", { color: HOT }),
+  title("JARRO DE AIRE", "ugly", "end", { outline: true }),
+  title("Por él, tu boiler sigue en el piso", "thank", "end", { small: true }),
+];
