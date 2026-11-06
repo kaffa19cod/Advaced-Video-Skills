@@ -4,6 +4,7 @@ Sirve cuando no hay Whisper ni créditos de ElevenLabs (por ejemplo en la nube).
 Uso: python scripts/align_script.py public/tema/audio.mp3 guion.txt src/videos/tema/audio.json [umbral_dB]
 Después hay que añadir los "cues" a mano. Las frases quedan sincronizadas con las pausas; dentro de
 cada frase las palabras se reparten por sílabas, así que pueden desviarse unas décimas.
+"""
 import json, re, subprocess, sys
 import numpy as np
 audio, script, out = sys.argv[1:4]
