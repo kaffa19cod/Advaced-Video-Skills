@@ -10,6 +10,7 @@ import argparse
 import json
 import os
 import subprocess
+import sys
 
 import numpy as np
 from faster_whisper import WhisperModel
@@ -53,6 +54,8 @@ segments, _ = model.transcribe(
 result_segments = []
 words = []
 for segment in segments:
+    # Avance para quien lo ejecute desde Local AI Studio (va a stderr, no ensucia la lista de palabras)
+    print(f"progreso {segment.end:.1f} {duration:.1f}", file=sys.stderr, flush=True)
     result_segments.append(
         {"startSec": round(segment.start, 3), "endSec": round(segment.end, 3), "text": segment.text.strip()}
     )
