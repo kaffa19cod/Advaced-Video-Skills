@@ -10,6 +10,9 @@ import { AUDIO_DURATION_SEC as MOCHILA72_DURATION_SEC } from "./videos/mochila/t
 import { MainScene as MochilaIlustrado } from "./videos/mochila-ilustrado/MainScene";
 import { AUDIO_DURATION_SEC as ILUSTRADO_DURATION_SEC } from "./videos/mochila-ilustrado/timing";
 
+import { MainScene as Microondas } from "./videos/microondas/MainScene";
+import { AUDIO_DURATION_SEC as MICROONDAS_DURATION_SEC } from "./videos/microondas/timing";
+
 import { MainScene as Boiler } from "./videos/boiler/MainScene";
 import { AUDIO_DURATION_SEC as BOILER_DURATION_SEC } from "./videos/boiler/timing";
 
@@ -54,6 +57,14 @@ export const RemotionRoot: React.FC = () => {
         id="JarroDeAire"
         component={Boiler}
         durationInFrames={Math.ceil(BOILER_DURATION_SEC * FPS)}
+        fps={FPS}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="MicroondasNoCalientaAdentro"
+        component={Microondas}
+        durationInFrames={Math.ceil(MICROONDAS_DURATION_SEC * FPS)}
         fps={FPS}
         width={1080}
         height={1920}
