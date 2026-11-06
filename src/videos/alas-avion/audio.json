@@ -1,0 +1,1278 @@
+{
+ "source": "espeak-ng+dtw (alineación forzada con el guion)",
+ "language": "es",
+ "durationSec": 88.843,
+ "cues": {
+  "storm": 2.04,
+  "bend": 3.76,
+  "dont": 5.2,
+  "panic": 5.72,
+  "ifRigid": 6.58,
+  "rigid": 7.5,
+  "falling": 8.68,
+  "ifBuild": 10.12,
+  "steel": 12.58,
+  "tons": 14.12,
+  "first": 15.08,
+  "gust": 15.48,
+  "break": 16.72,
+  "engineers": 18.86,
+  "beam": 20.6,
+  "aluminum": 23.08,
+  "carbon": 24.64,
+  "yield": 25.9,
+  "structure": 26.86,
+  "spar": 28.6,
+  "instead": 29.7,
+  "brute": 31.84,
+  "dissipates": 32.8,
+  "elastic": 35.38,
+  "but": 38.36,
+  "weird": 39.96,
+  "pause": 41.72,
+  "like": 48.08,
+  "back": 51.42,
+  "factories": 52.8,
+  "extreme": 56.08,
+  "cables": 57.44,
+  "burst": 61.26,
+  "tests": 62.2,
+  "bent": 66.92,
+  "seven": 67.8,
+  "surpass": 70.74,
+  "percent": 71.38,
+  "ifNot": 74.94,
+  "dance": 75.74,
+  "energy": 76.98,
+  "split": 79.84,
+  "relax": 82.1,
+  "save": 87.52
+ },
+ "words": [
+  {
+   "word": "Si",
+   "startSec": 0.0,
+   "endSec": 0.22
+  },
+  {
+   "word": "miras",
+   "startSec": 0.22,
+   "endSec": 0.5
+  },
+  {
+   "word": "por",
+   "startSec": 0.5,
+   "endSec": 0.62
+  },
+  {
+   "word": "la",
+   "startSec": 0.64,
+   "endSec": 0.7
+  },
+  {
+   "word": "ventana",
+   "startSec": 0.72,
+   "endSec": 1.1
+  },
+  {
+   "word": "del",
+   "startSec": 1.12,
+   "endSec": 1.22
+  },
+  {
+   "word": "avión",
+   "startSec": 1.24,
+   "endSec": 1.52
+  },
+  {
+   "word": "durante",
+   "startSec": 1.54,
+   "endSec": 1.8
+  },
+  {
+   "word": "una",
+   "startSec": 1.82,
+   "endSec": 2.02
+  },
+  {
+   "word": "tormenta",
+   "startSec": 2.04,
+   "endSec": 2.9
+  },
+  {
+   "word": "y",
+   "startSec": 2.9,
+   "endSec": 2.92
+  },
+  {
+   "word": "ves",
+   "startSec": 2.94,
+   "endSec": 3.18
+  },
+  {
+   "word": "el",
+   "startSec": 3.2,
+   "endSec": 3.44
+  },
+  {
+   "word": "ala",
+   "startSec": 3.46,
+   "endSec": 3.76
+  },
+  {
+   "word": "doblarse",
+   "startSec": 3.76,
+   "endSec": 4.26
+  },
+  {
+   "word": "hacia",
+   "startSec": 4.26,
+   "endSec": 4.36
+  },
+  {
+   "word": "el",
+   "startSec": 4.38,
+   "endSec": 4.54
+  },
+  {
+   "word": "cielo,",
+   "startSec": 4.54,
+   "endSec": 5.04
+  },
+  {
+   "word": "no",
+   "startSec": 5.2,
+   "endSec": 5.34
+  },
+  {
+   "word": "entres",
+   "startSec": 5.36,
+   "endSec": 5.62
+  },
+  {
+   "word": "en",
+   "startSec": 5.64,
+   "endSec": 5.7
+  },
+  {
+   "word": "pánico.",
+   "startSec": 5.72,
+   "endSec": 6.28
+  },
+  {
+   "word": "Si",
+   "startSec": 6.58,
+   "endSec": 6.74
+  },
+  {
+   "word": "esa",
+   "startSec": 6.76,
+   "endSec": 6.98
+  },
+  {
+   "word": "ala",
+   "startSec": 6.98,
+   "endSec": 7.22
+  },
+  {
+   "word": "fuera",
+   "startSec": 7.22,
+   "endSec": 7.48
+  },
+  {
+   "word": "rígida,",
+   "startSec": 7.5,
+   "endSec": 8.1
+  },
+  {
+   "word": "estarías",
+   "startSec": 8.24,
+   "endSec": 8.68
+  },
+  {
+   "word": "cayendo",
+   "startSec": 8.68,
+   "endSec": 9.0
+  },
+  {
+   "word": "al",
+   "startSec": 9.02,
+   "endSec": 9.28
+  },
+  {
+   "word": "vacío.",
+   "startSec": 9.28,
+   "endSec": 9.82
+  },
+  {
+   "word": "Si",
+   "startSec": 10.12,
+   "endSec": 10.3
+  },
+  {
+   "word": "fabricas",
+   "startSec": 10.3,
+   "endSec": 10.78
+  },
+  {
+   "word": "un",
+   "startSec": 10.8,
+   "endSec": 10.94
+  },
+  {
+   "word": "ala",
+   "startSec": 10.96,
+   "endSec": 11.14
+  },
+  {
+   "word": "como",
+   "startSec": 11.16,
+   "endSec": 11.24
+  },
+  {
+   "word": "una",
+   "startSec": 11.26,
+   "endSec": 11.56
+  },
+  {
+   "word": "barra",
+   "startSec": 11.58,
+   "endSec": 12.0
+  },
+  {
+   "word": "sólida",
+   "startSec": 12.02,
+   "endSec": 12.48
+  },
+  {
+   "word": "de",
+   "startSec": 12.48,
+   "endSec": 12.58
+  },
+  {
+   "word": "acero",
+   "startSec": 12.58,
+   "endSec": 13.04
+  },
+  {
+   "word": "para",
+   "startSec": 13.04,
+   "endSec": 13.24
+  },
+  {
+   "word": "soportar",
+   "startSec": 13.24,
+   "endSec": 13.76
+  },
+  {
+   "word": "cien",
+   "startSec": 13.78,
+   "endSec": 14.12
+  },
+  {
+   "word": "toneladas,",
+   "startSec": 14.12,
+   "endSec": 14.94
+  },
+  {
+   "word": "el",
+   "startSec": 15.08,
+   "endSec": 15.32
+  },
+  {
+   "word": "primer",
+   "startSec": 15.32,
+   "endSec": 15.48
+  },
+  {
+   "word": "golpe",
+   "startSec": 15.48,
+   "endSec": 15.88
+  },
+  {
+   "word": "de",
+   "startSec": 15.88,
+   "endSec": 15.88
+  },
+  {
+   "word": "viento",
+   "startSec": 15.88,
+   "endSec": 16.56
+  },
+  {
+   "word": "la",
+   "startSec": 16.58,
+   "endSec": 16.72
+  },
+  {
+   "word": "rompería",
+   "startSec": 16.72,
+   "endSec": 17.36
+  },
+  {
+   "word": "como",
+   "startSec": 17.36,
+   "endSec": 17.4
+  },
+  {
+   "word": "una",
+   "startSec": 17.42,
+   "endSec": 17.7
+  },
+  {
+   "word": "galleta",
+   "startSec": 17.72,
+   "endSec": 18.18
+  },
+  {
+   "word": "seca.",
+   "startSec": 18.18,
+   "endSec": 18.58
+  },
+  {
+   "word": "Los",
+   "startSec": 18.86,
+   "endSec": 19.22
+  },
+  {
+   "word": "ingenieros",
+   "startSec": 19.24,
+   "endSec": 19.82
+  },
+  {
+   "word": "construyen",
+   "startSec": 19.82,
+   "endSec": 20.34
+  },
+  {
+   "word": "una",
+   "startSec": 20.36,
+   "endSec": 20.58
+  },
+  {
+   "word": "viga",
+   "startSec": 20.6,
+   "endSec": 20.94
+  },
+  {
+   "word": "maestra",
+   "startSec": 20.96,
+   "endSec": 21.46
+  },
+  {
+   "word": "interna",
+   "startSec": 21.48,
+   "endSec": 22.04
+  },
+  {
+   "word": "con",
+   "startSec": 22.06,
+   "endSec": 22.26
+  },
+  {
+   "word": "aleaciones",
+   "startSec": 22.28,
+   "endSec": 22.92
+  },
+  {
+   "word": "de",
+   "startSec": 22.92,
+   "endSec": 23.06
+  },
+  {
+   "word": "aluminio",
+   "startSec": 23.08,
+   "endSec": 23.94
+  },
+  {
+   "word": "y",
+   "startSec": 23.96,
+   "endSec": 24.08
+  },
+  {
+   "word": "fibra",
+   "startSec": 24.1,
+   "endSec": 24.56
+  },
+  {
+   "word": "de",
+   "startSec": 24.58,
+   "endSec": 24.64
+  },
+  {
+   "word": "carbono",
+   "startSec": 24.64,
+   "endSec": 25.14
+  },
+  {
+   "word": "diseñada",
+   "startSec": 25.14,
+   "endSec": 25.7
+  },
+  {
+   "word": "para",
+   "startSec": 25.7,
+   "endSec": 25.9
+  },
+  {
+   "word": "ceder.",
+   "startSec": 25.9,
+   "endSec": 26.56
+  },
+  {
+   "word": "Esa",
+   "startSec": 26.86,
+   "endSec": 27.14
+  },
+  {
+   "word": "estructura",
+   "startSec": 27.14,
+   "endSec": 27.8
+  },
+  {
+   "word": "se",
+   "startSec": 27.82,
+   "endSec": 27.96
+  },
+  {
+   "word": "llama",
+   "startSec": 27.96,
+   "endSec": 28.5
+  },
+  {
+   "word": "larguero.",
+   "startSec": 28.6,
+   "endSec": 29.4
+  },
+  {
+   "word": "En",
+   "startSec": 29.7,
+   "endSec": 30.02
+  },
+  {
+   "word": "lugar",
+   "startSec": 30.04,
+   "endSec": 30.36
+  },
+  {
+   "word": "de",
+   "startSec": 30.36,
+   "endSec": 30.5
+  },
+  {
+   "word": "pelear",
+   "startSec": 30.5,
+   "endSec": 30.82
+  },
+  {
+   "word": "contra",
+   "startSec": 30.82,
+   "endSec": 31.18
+  },
+  {
+   "word": "el",
+   "startSec": 31.2,
+   "endSec": 31.26
+  },
+  {
+   "word": "aire",
+   "startSec": 31.26,
+   "endSec": 31.62
+  },
+  {
+   "word": "con",
+   "startSec": 31.62,
+   "endSec": 31.82
+  },
+  {
+   "word": "fuerza",
+   "startSec": 31.84,
+   "endSec": 32.22
+  },
+  {
+   "word": "bruta,",
+   "startSec": 32.24,
+   "endSec": 32.66
+  },
+  {
+   "word": "el",
+   "startSec": 32.8,
+   "endSec": 33.08
+  },
+  {
+   "word": "ala",
+   "startSec": 33.1,
+   "endSec": 33.42
+  },
+  {
+   "word": "disipa",
+   "startSec": 33.44,
+   "endSec": 33.88
+  },
+  {
+   "word": "el",
+   "startSec": 33.9,
+   "endSec": 34.02
+  },
+  {
+   "word": "impacto",
+   "startSec": 34.04,
+   "endSec": 34.58
+  },
+  {
+   "word": "flexionándose",
+   "startSec": 34.58,
+   "endSec": 35.36
+  },
+  {
+   "word": "elásticamente",
+   "startSec": 35.38,
+   "endSec": 36.22
+  },
+  {
+   "word": "como",
+   "startSec": 36.22,
+   "endSec": 36.3
+  },
+  {
+   "word": "una",
+   "startSec": 36.3,
+   "endSec": 36.6
+  },
+  {
+   "word": "caña",
+   "startSec": 36.62,
+   "endSec": 37.12
+  },
+  {
+   "word": "de",
+   "startSec": 37.14,
+   "endSec": 37.26
+  },
+  {
+   "word": "pescar",
+   "startSec": 37.28,
+   "endSec": 37.48
+  },
+  {
+   "word": "gigante.",
+   "startSec": 37.48,
+   "endSec": 38.06
+  },
+  {
+   "word": "Pero",
+   "startSec": 38.36,
+   "endSec": 38.66
+  },
+  {
+   "word": "eso",
+   "startSec": 38.68,
+   "endSec": 39.06
+  },
+  {
+   "word": "no",
+   "startSec": 39.08,
+   "endSec": 39.42
+  },
+  {
+   "word": "es",
+   "startSec": 39.44,
+   "endSec": 39.5
+  },
+  {
+   "word": "lo",
+   "startSec": 39.5,
+   "endSec": 39.78
+  },
+  {
+   "word": "más",
+   "startSec": 39.8,
+   "endSec": 39.94
+  },
+  {
+   "word": "raro",
+   "startSec": 39.96,
+   "endSec": 40.26
+  },
+  {
+   "word": "de",
+   "startSec": 40.26,
+   "endSec": 40.36
+  },
+  {
+   "word": "lo",
+   "startSec": 40.36,
+   "endSec": 40.42
+  },
+  {
+   "word": "que",
+   "startSec": 40.42,
+   "endSec": 40.44
+  },
+  {
+   "word": "ocurre",
+   "startSec": 40.44,
+   "endSec": 40.68
+  },
+  {
+   "word": "allá",
+   "startSec": 40.7,
+   "endSec": 40.98
+  },
+  {
+   "word": "arriba.",
+   "startSec": 40.98,
+   "endSec": 41.42
+  },
+  {
+   "word": "Pausa",
+   "startSec": 41.72,
+   "endSec": 42.12
+  },
+  {
+   "word": "rápida",
+   "startSec": 42.14,
+   "endSec": 42.68
+  },
+  {
+   "word": "antes",
+   "startSec": 42.7,
+   "endSec": 42.98
+  },
+  {
+   "word": "de",
+   "startSec": 42.98,
+   "endSec": 43.08
+  },
+  {
+   "word": "ver",
+   "startSec": 43.08,
+   "endSec": 43.26
+  },
+  {
+   "word": "cuánto",
+   "startSec": 43.26,
+   "endSec": 43.78
+  },
+  {
+   "word": "aguantan.",
+   "startSec": 43.8,
+   "endSec": 44.24
+  },
+  {
+   "word": "Simular",
+   "startSec": 44.54,
+   "endSec": 45.0
+  },
+  {
+   "word": "estas",
+   "startSec": 45.02,
+   "endSec": 45.32
+  },
+  {
+   "word": "turbulencias",
+   "startSec": 45.32,
+   "endSec": 46.1
+  },
+  {
+   "word": "toma",
+   "startSec": 46.1,
+   "endSec": 46.54
+  },
+  {
+   "word": "días",
+   "startSec": 46.56,
+   "endSec": 46.8
+  },
+  {
+   "word": "de",
+   "startSec": 46.8,
+   "endSec": 46.94
+  },
+  {
+   "word": "trabajo,",
+   "startSec": 46.94,
+   "endSec": 47.44
+  },
+  {
+   "word": "así",
+   "startSec": 47.58,
+   "endSec": 47.8
+  },
+  {
+   "word": "que",
+   "startSec": 47.8,
+   "endSec": 47.9
+  },
+  {
+   "word": "un",
+   "startSec": 47.92,
+   "endSec": 48.06
+  },
+  {
+   "word": "like",
+   "startSec": 48.08,
+   "endSec": 48.42
+  },
+  {
+   "word": "y",
+   "startSec": 48.42,
+   "endSec": 48.52
+  },
+  {
+   "word": "seguirme",
+   "startSec": 48.52,
+   "endSec": 49.1
+  },
+  {
+   "word": "ayudan",
+   "startSec": 49.12,
+   "endSec": 49.56
+  },
+  {
+   "word": "muchísimo.",
+   "startSec": 49.56,
+   "endSec": 50.1
+  },
+  {
+   "word": "Ahora",
+   "startSec": 50.4,
+   "endSec": 50.76
+  },
+  {
+   "word": "sí,",
+   "startSec": 50.76,
+   "endSec": 51.26
+  },
+  {
+   "word": "volvamos",
+   "startSec": 51.42,
+   "endSec": 51.76
+  },
+  {
+   "word": "a",
+   "startSec": 51.78,
+   "endSec": 51.82
+  },
+  {
+   "word": "la",
+   "startSec": 51.84,
+   "endSec": 51.96
+  },
+  {
+   "word": "tormenta.",
+   "startSec": 51.98,
+   "endSec": 52.5
+  },
+  {
+   "word": "En",
+   "startSec": 52.8,
+   "endSec": 52.98
+  },
+  {
+   "word": "las",
+   "startSec": 52.98,
+   "endSec": 53.1
+  },
+  {
+   "word": "fábricas",
+   "startSec": 53.1,
+   "endSec": 53.84
+  },
+  {
+   "word": "someten",
+   "startSec": 53.86,
+   "endSec": 54.32
+  },
+  {
+   "word": "a",
+   "startSec": 54.34,
+   "endSec": 54.4
+  },
+  {
+   "word": "los",
+   "startSec": 54.42,
+   "endSec": 54.58
+  },
+  {
+   "word": "aviones",
+   "startSec": 54.6,
+   "endSec": 55.18
+  },
+  {
+   "word": "a",
+   "startSec": 55.2,
+   "endSec": 55.26
+  },
+  {
+   "word": "la",
+   "startSec": 55.28,
+   "endSec": 55.44
+  },
+  {
+   "word": "prueba",
+   "startSec": 55.46,
+   "endSec": 55.9
+  },
+  {
+   "word": "de",
+   "startSec": 55.92,
+   "endSec": 56.08
+  },
+  {
+   "word": "flexión",
+   "startSec": 56.08,
+   "endSec": 56.46
+  },
+  {
+   "word": "extrema.",
+   "startSec": 56.48,
+   "endSec": 57.11
+  },
+  {
+   "word": "Cables",
+   "startSec": 57.44,
+   "endSec": 57.86
+  },
+  {
+   "word": "gigantescos",
+   "startSec": 57.86,
+   "endSec": 58.6
+  },
+  {
+   "word": "jalan",
+   "startSec": 58.62,
+   "endSec": 58.86
+  },
+  {
+   "word": "las",
+   "startSec": 58.88,
+   "endSec": 59.06
+  },
+  {
+   "word": "alas",
+   "startSec": 59.08,
+   "endSec": 59.3
+  },
+  {
+   "word": "hacia",
+   "startSec": 59.32,
+   "endSec": 59.6
+  },
+  {
+   "word": "arriba",
+   "startSec": 59.62,
+   "endSec": 60.16
+  },
+  {
+   "word": "para",
+   "startSec": 60.18,
+   "endSec": 60.36
+  },
+  {
+   "word": "ver",
+   "startSec": 60.38,
+   "endSec": 60.5
+  },
+  {
+   "word": "en",
+   "startSec": 60.5,
+   "endSec": 60.66
+  },
+  {
+   "word": "qué",
+   "startSec": 60.68,
+   "endSec": 60.78
+  },
+  {
+   "word": "momento",
+   "startSec": 60.8,
+   "endSec": 61.24
+  },
+  {
+   "word": "revientan.",
+   "startSec": 61.26,
+   "endSec": 61.9
+  },
+  {
+   "word": "En",
+   "startSec": 62.2,
+   "endSec": 62.3
+  },
+  {
+   "word": "las",
+   "startSec": 62.3,
+   "endSec": 62.54
+  },
+  {
+   "word": "pruebas",
+   "startSec": 62.54,
+   "endSec": 62.82
+  },
+  {
+   "word": "del",
+   "startSec": 62.82,
+   "endSec": 62.98
+  },
+  {
+   "word": "Boeing",
+   "startSec": 62.98,
+   "endSec": 63.4
+  },
+  {
+   "word": "787",
+   "startSec": 63.42,
+   "endSec": 64.9
+  },
+  {
+   "word": "en",
+   "startSec": 64.9,
+   "endSec": 65.1
+  },
+  {
+   "word": "Washington,",
+   "startSec": 65.12,
+   "endSec": 65.86
+  },
+  {
+   "word": "las",
+   "startSec": 66.0,
+   "endSec": 66.22
+  },
+  {
+   "word": "alas",
+   "startSec": 66.24,
+   "endSec": 66.7
+  },
+  {
+   "word": "se",
+   "startSec": 66.72,
+   "endSec": 66.9
+  },
+  {
+   "word": "doblaron",
+   "startSec": 66.92,
+   "endSec": 67.46
+  },
+  {
+   "word": "más",
+   "startSec": 67.46,
+   "endSec": 67.66
+  },
+  {
+   "word": "de",
+   "startSec": 67.66,
+   "endSec": 67.8
+  },
+  {
+   "word": "siete",
+   "startSec": 67.8,
+   "endSec": 68.08
+  },
+  {
+   "word": "metros",
+   "startSec": 68.1,
+   "endSec": 68.5
+  },
+  {
+   "word": "hacia",
+   "startSec": 68.52,
+   "endSec": 68.62
+  },
+  {
+   "word": "el",
+   "startSec": 68.64,
+   "endSec": 68.8
+  },
+  {
+   "word": "cielo",
+   "startSec": 68.8,
+   "endSec": 69.4
+  },
+  {
+   "word": "antes",
+   "startSec": 69.42,
+   "endSec": 69.92
+  },
+  {
+   "word": "de",
+   "startSec": 69.94,
+   "endSec": 70.04
+  },
+  {
+   "word": "fracturarse,",
+   "startSec": 70.04,
+   "endSec": 70.58
+  },
+  {
+   "word": "superando",
+   "startSec": 70.74,
+   "endSec": 71.14
+  },
+  {
+   "word": "el",
+   "startSec": 71.14,
+   "endSec": 71.38
+  },
+  {
+   "word": "ciento",
+   "startSec": 71.38,
+   "endSec": 71.74
+  },
+  {
+   "word": "cincuenta",
+   "startSec": 71.74,
+   "endSec": 72.22
+  },
+  {
+   "word": "por",
+   "startSec": 72.24,
+   "endSec": 72.4
+  },
+  {
+   "word": "ciento",
+   "startSec": 72.42,
+   "endSec": 72.68
+  },
+  {
+   "word": "de",
+   "startSec": 72.68,
+   "endSec": 72.86
+  },
+  {
+   "word": "la",
+   "startSec": 72.86,
+   "endSec": 72.94
+  },
+  {
+   "word": "fuerza",
+   "startSec": 72.96,
+   "endSec": 73.34
+  },
+  {
+   "word": "de",
+   "startSec": 73.34,
+   "endSec": 73.42
+  },
+  {
+   "word": "cualquier",
+   "startSec": 73.42,
+   "endSec": 73.84
+  },
+  {
+   "word": "huracán",
+   "startSec": 73.86,
+   "endSec": 74.26
+  },
+  {
+   "word": "real.",
+   "startSec": 74.28,
+   "endSec": 74.64
+  },
+  {
+   "word": "Si",
+   "startSec": 74.94,
+   "endSec": 75.28
+  },
+  {
+   "word": "el",
+   "startSec": 75.3,
+   "endSec": 75.36
+  },
+  {
+   "word": "ala",
+   "startSec": 75.38,
+   "endSec": 75.62
+  },
+  {
+   "word": "no",
+   "startSec": 75.62,
+   "endSec": 75.74
+  },
+  {
+   "word": "bailara",
+   "startSec": 75.74,
+   "endSec": 76.08
+  },
+  {
+   "word": "con",
+   "startSec": 76.1,
+   "endSec": 76.26
+  },
+  {
+   "word": "el",
+   "startSec": 76.26,
+   "endSec": 76.38
+  },
+  {
+   "word": "viento,",
+   "startSec": 76.38,
+   "endSec": 76.82
+  },
+  {
+   "word": "la",
+   "startSec": 76.98,
+   "endSec": 77.16
+  },
+  {
+   "word": "energía",
+   "startSec": 77.18,
+   "endSec": 77.6
+  },
+  {
+   "word": "del",
+   "startSec": 77.62,
+   "endSec": 77.68
+  },
+  {
+   "word": "choque",
+   "startSec": 77.68,
+   "endSec": 78.02
+  },
+  {
+   "word": "viajaría",
+   "startSec": 78.02,
+   "endSec": 78.56
+  },
+  {
+   "word": "directo",
+   "startSec": 78.56,
+   "endSec": 78.94
+  },
+  {
+   "word": "al",
+   "startSec": 78.96,
+   "endSec": 79.04
+  },
+  {
+   "word": "fuselaje",
+   "startSec": 79.04,
+   "endSec": 79.68
+  },
+  {
+   "word": "y",
+   "startSec": 79.7,
+   "endSec": 79.84
+  },
+  {
+   "word": "partiría",
+   "startSec": 79.84,
+   "endSec": 80.28
+  },
+  {
+   "word": "la",
+   "startSec": 80.28,
+   "endSec": 80.34
+  },
+  {
+   "word": "cabina",
+   "startSec": 80.36,
+   "endSec": 80.66
+  },
+  {
+   "word": "en",
+   "startSec": 80.66,
+   "endSec": 80.82
+  },
+  {
+   "word": "dos",
+   "startSec": 80.84,
+   "endSec": 81.04
+  },
+  {
+   "word": "pedazos.",
+   "startSec": 81.04,
+   "endSec": 81.8
+  },
+  {
+   "word": "Así",
+   "startSec": 82.1,
+   "endSec": 82.34
+  },
+  {
+   "word": "que",
+   "startSec": 82.34,
+   "endSec": 82.44
+  },
+  {
+   "word": "relájate:",
+   "startSec": 82.46,
+   "endSec": 83.02
+  },
+  {
+   "word": "esa",
+   "startSec": 83.32,
+   "endSec": 83.64
+  },
+  {
+   "word": "ala",
+   "startSec": 83.64,
+   "endSec": 84.18
+  },
+  {
+   "word": "no",
+   "startSec": 84.2,
+   "endSec": 84.52
+  },
+  {
+   "word": "se",
+   "startSec": 84.52,
+   "endSec": 84.68
+  },
+  {
+   "word": "está",
+   "startSec": 84.68,
+   "endSec": 84.96
+  },
+  {
+   "word": "doblando",
+   "startSec": 84.98,
+   "endSec": 85.46
+  },
+  {
+   "word": "por",
+   "startSec": 85.46,
+   "endSec": 85.6
+  },
+  {
+   "word": "debilidad,",
+   "startSec": 85.62,
+   "endSec": 86.24
+  },
+  {
+   "word": "se",
+   "startSec": 86.38,
+   "endSec": 86.62
+  },
+  {
+   "word": "está",
+   "startSec": 86.62,
+   "endSec": 86.8
+  },
+  {
+   "word": "doblando",
+   "startSec": 86.82,
+   "endSec": 87.3
+  },
+  {
+   "word": "para",
+   "startSec": 87.3,
+   "endSec": 87.52
+  },
+  {
+   "word": "salvarte",
+   "startSec": 87.52,
+   "endSec": 88.02
+  },
+  {
+   "word": "la",
+   "startSec": 88.04,
+   "endSec": 88.14
+  },
+  {
+   "word": "vida.",
+   "startSec": 88.16,
+   "endSec": 88.54
+  }
+ ]
+}

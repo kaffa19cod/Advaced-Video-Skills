@@ -13,6 +13,9 @@ import { AUDIO_DURATION_SEC as ILUSTRADO_DURATION_SEC } from "./videos/mochila-i
 import { MainScene as Boiler } from "./videos/boiler/MainScene";
 import { AUDIO_DURATION_SEC as BOILER_DURATION_SEC } from "./videos/boiler/timing";
 
+import { MainScene as AlasAvion } from "./videos/alas-avion/MainScene";
+import { AUDIO_DURATION_SEC as ALAS_DURATION_SEC } from "./videos/alas-avion/timing";
+
 const FPS = 30;
 
 export const RemotionRoot: React.FC = () => {
@@ -54,6 +57,14 @@ export const RemotionRoot: React.FC = () => {
         id="JarroDeAire"
         component={Boiler}
         durationInFrames={Math.ceil(BOILER_DURATION_SEC * FPS)}
+        fps={FPS}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="AlasAvion"
+        component={AlasAvion}
+        durationInFrames={Math.ceil(ALAS_DURATION_SEC * FPS)}
         fps={FPS}
         width={1080}
         height={1920}
