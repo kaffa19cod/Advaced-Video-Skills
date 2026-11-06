@@ -13,6 +13,9 @@ import { AUDIO_DURATION_SEC as ILUSTRADO_DURATION_SEC } from "./videos/mochila-i
 import { MainScene as Boiler } from "./videos/boiler/MainScene";
 import { AUDIO_DURATION_SEC as BOILER_DURATION_SEC } from "./videos/boiler/timing";
 
+import { MainScene as Garrafon } from "./videos/garrafon/MainScene";
+import { AUDIO_DURATION_SEC as GARRAFON_DURATION_SEC } from "./videos/garrafon/timing";
+
 const FPS = 30;
 
 export const RemotionRoot: React.FC = () => {
@@ -54,6 +57,14 @@ export const RemotionRoot: React.FC = () => {
         id="JarroDeAire"
         component={Boiler}
         durationInFrames={Math.ceil(BOILER_DURATION_SEC * FPS)}
+        fps={FPS}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PestanaGarrafon"
+        component={Garrafon}
+        durationInFrames={Math.ceil(GARRAFON_DURATION_SEC * FPS)}
         fps={FPS}
         width={1080}
         height={1920}

@@ -1,0 +1,1565 @@
+{
+  "source": "audio.mp3",
+  "language": "es",
+  "model": "alineación por pausas y sílabas sobre el guion (sin ASR; ElevenLabs sin créditos)",
+  "durationSec": 86.4130625,
+  "cues": {
+    "arrancas": 0.228,
+    "tapa": 1.119,
+    "estas": 4.74,
+    "doble": 5.625,
+    "cocina": 7.248,
+    "cuando": 8.25,
+    "veinte": 8.982,
+    "liquido": 11.37,
+    "aire": 12.847,
+    "creando": 15.0,
+    "piso": 16.35,
+    "despachadores": 17.14,
+    "aguja": 18.905,
+    "caminos": 20.784,
+    "uno": 22.32,
+    "otro": 24.105,
+    "esa": 26.14,
+    "azul": 26.854,
+    "adorno": 27.935,
+    "tapon": 29.375,
+    "aguja2": 31.836,
+    "adentro": 33.061,
+    "sin": 33.521,
+    "pero": 35.54,
+    "problema": 36.95,
+    "pausa": 40.77,
+    "cargar": 43.42,
+    "espalda": 46.081,
+    "like": 47.531,
+    "seguirme": 47.937,
+    "ahora": 49.96,
+    "base": 51.441,
+    "alQuitar": 52.47,
+    "equilibrio": 54.287,
+    "columna": 56.13,
+    "cae": 57.874,
+    "choca": 59.039,
+    "impacto": 61.65,
+    "golpe": 62.956,
+    "ariete": 63.392,
+    "fisurar": 64.843,
+    "ceramica": 65.859,
+    "quebrar": 66.936,
+    "soportes": 67.405,
+    "conLaTapa": 70.0,
+    "cuello": 71.48,
+    "sella": 71.78,
+    "cono": 72.94,
+    "laAguja": 74.34,
+    "empuja": 74.93,
+    "tapon2": 75.5,
+    "agua": 77.21,
+    "silencio": 77.941,
+    "salpicar": 78.81,
+    "deja": 80.19,
+    "unas": 81.278,
+    "dejaTapa": 82.12,
+    "puesta": 82.78,
+    "gravedad": 84.109,
+    "trabajo": 85.26
+  },
+  "segments": [],
+  "words": [
+    {
+      "word": "Si",
+      "startSec": 0.08,
+      "endSec": 0.228,
+      "confidence": 0.5
+    },
+    {
+      "word": "arrancas",
+      "startSec": 0.228,
+      "endSec": 0.674,
+      "confidence": 0.5
+    },
+    {
+      "word": "toda",
+      "startSec": 0.674,
+      "endSec": 0.971,
+      "confidence": 0.5
+    },
+    {
+      "word": "la",
+      "startSec": 0.971,
+      "endSec": 1.119,
+      "confidence": 0.5
+    },
+    {
+      "word": "tapa",
+      "startSec": 1.119,
+      "endSec": 1.416,
+      "confidence": 0.5
+    },
+    {
+      "word": "de",
+      "startSec": 1.416,
+      "endSec": 1.565,
+      "confidence": 0.5
+    },
+    {
+      "word": "plástico",
+      "startSec": 1.565,
+      "endSec": 2.01,
+      "confidence": 0.5
+    },
+    {
+      "word": "antes",
+      "startSec": 2.1,
+      "endSec": 2.407,
+      "confidence": 0.5
+    },
+    {
+      "word": "de",
+      "startSec": 2.407,
+      "endSec": 2.56,
+      "confidence": 0.5
+    },
+    {
+      "word": "poner",
+      "startSec": 2.56,
+      "endSec": 2.867,
+      "confidence": 0.5
+    },
+    {
+      "word": "el",
+      "startSec": 2.867,
+      "endSec": 3.02,
+      "confidence": 0.5
+    },
+    {
+      "word": "garrafón",
+      "startSec": 3.02,
+      "endSec": 3.48,
+      "confidence": 0.5
+    },
+    {
+      "word": "en",
+      "startSec": 3.48,
+      "endSec": 3.633,
+      "confidence": 0.5
+    },
+    {
+      "word": "el",
+      "startSec": 3.633,
+      "endSec": 3.787,
+      "confidence": 0.5
+    },
+    {
+      "word": "dispensador,",
+      "startSec": 3.787,
+      "endSec": 4.4,
+      "confidence": 0.5
+    },
+    {
+      "word": "estás",
+      "startSec": 4.74,
+      "endSec": 5.035,
+      "confidence": 0.5
+    },
+    {
+      "word": "haciendo",
+      "startSec": 5.035,
+      "endSec": 5.478,
+      "confidence": 0.5
+    },
+    {
+      "word": "el",
+      "startSec": 5.478,
+      "endSec": 5.625,
+      "confidence": 0.5
+    },
+    {
+      "word": "doble",
+      "startSec": 5.625,
+      "endSec": 5.92,
+      "confidence": 0.5
+    },
+    {
+      "word": "de",
+      "startSec": 5.92,
+      "endSec": 6.068,
+      "confidence": 0.5
+    },
+    {
+      "word": "fuerza",
+      "startSec": 6.068,
+      "endSec": 6.362,
+      "confidence": 0.5
+    },
+    {
+      "word": "para",
+      "startSec": 6.362,
+      "endSec": 6.658,
+      "confidence": 0.5
+    },
+    {
+      "word": "arruinar",
+      "startSec": 6.658,
+      "endSec": 7.1,
+      "confidence": 0.5
+    },
+    {
+      "word": "tu",
+      "startSec": 7.1,
+      "endSec": 7.248,
+      "confidence": 0.5
+    },
+    {
+      "word": "cocina.",
+      "startSec": 7.248,
+      "endSec": 7.69,
+      "confidence": 0.5
+    },
+    {
+      "word": "Cuando",
+      "startSec": 8.25,
+      "endSec": 8.543,
+      "confidence": 0.5
+    },
+    {
+      "word": "volteas",
+      "startSec": 8.543,
+      "endSec": 8.982,
+      "confidence": 0.5
+    },
+    {
+      "word": "veinte",
+      "startSec": 8.982,
+      "endSec": 9.274,
+      "confidence": 0.5
+    },
+    {
+      "word": "kilos",
+      "startSec": 9.274,
+      "endSec": 9.567,
+      "confidence": 0.5
+    },
+    {
+      "word": "de",
+      "startSec": 9.567,
+      "endSec": 9.713,
+      "confidence": 0.5
+    },
+    {
+      "word": "agua",
+      "startSec": 9.713,
+      "endSec": 10.006,
+      "confidence": 0.5
+    },
+    {
+      "word": "abierta",
+      "startSec": 10.006,
+      "endSec": 10.445,
+      "confidence": 0.5
+    },
+    {
+      "word": "al",
+      "startSec": 10.445,
+      "endSec": 10.591,
+      "confidence": 0.5
+    },
+    {
+      "word": "vacío,",
+      "startSec": 10.591,
+      "endSec": 11.03,
+      "confidence": 0.5
+    },
+    {
+      "word": "el",
+      "startSec": 11.37,
+      "endSec": 11.518,
+      "confidence": 0.5
+    },
+    {
+      "word": "líquido",
+      "startSec": 11.518,
+      "endSec": 11.961,
+      "confidence": 0.5
+    },
+    {
+      "word": "se",
+      "startSec": 11.961,
+      "endSec": 12.109,
+      "confidence": 0.5
+    },
+    {
+      "word": "desborda",
+      "startSec": 12.109,
+      "endSec": 12.552,
+      "confidence": 0.5
+    },
+    {
+      "word": "y",
+      "startSec": 12.552,
+      "endSec": 12.7,
+      "confidence": 0.5
+    },
+    {
+      "word": "el",
+      "startSec": 12.7,
+      "endSec": 12.847,
+      "confidence": 0.5
+    },
+    {
+      "word": "aire",
+      "startSec": 12.847,
+      "endSec": 13.143,
+      "confidence": 0.5
+    },
+    {
+      "word": "intenta",
+      "startSec": 13.143,
+      "endSec": 13.586,
+      "confidence": 0.5
+    },
+    {
+      "word": "entrar",
+      "startSec": 13.586,
+      "endSec": 13.881,
+      "confidence": 0.5
+    },
+    {
+      "word": "al",
+      "startSec": 13.881,
+      "endSec": 14.029,
+      "confidence": 0.5
+    },
+    {
+      "word": "mismo",
+      "startSec": 14.029,
+      "endSec": 14.325,
+      "confidence": 0.5
+    },
+    {
+      "word": "tiempo,",
+      "startSec": 14.325,
+      "endSec": 14.62,
+      "confidence": 0.5
+    },
+    {
+      "word": "creando",
+      "startSec": 15.0,
+      "endSec": 15.45,
+      "confidence": 0.5
+    },
+    {
+      "word": "un",
+      "startSec": 15.45,
+      "endSec": 15.6,
+      "confidence": 0.5
+    },
+    {
+      "word": "desastre",
+      "startSec": 15.6,
+      "endSec": 16.05,
+      "confidence": 0.5
+    },
+    {
+      "word": "en",
+      "startSec": 16.05,
+      "endSec": 16.2,
+      "confidence": 0.5
+    },
+    {
+      "word": "tu",
+      "startSec": 16.2,
+      "endSec": 16.35,
+      "confidence": 0.5
+    },
+    {
+      "word": "piso.",
+      "startSec": 16.35,
+      "endSec": 16.65,
+      "confidence": 0.5
+    },
+    {
+      "word": "Los",
+      "startSec": 17.14,
+      "endSec": 17.316,
+      "confidence": 0.5
+    },
+    {
+      "word": "despachadores",
+      "startSec": 17.316,
+      "endSec": 18.199,
+      "confidence": 0.5
+    },
+    {
+      "word": "tienen",
+      "startSec": 18.199,
+      "endSec": 18.552,
+      "confidence": 0.5
+    },
+    {
+      "word": "una",
+      "startSec": 18.552,
+      "endSec": 18.905,
+      "confidence": 0.5
+    },
+    {
+      "word": "aguja",
+      "startSec": 18.905,
+      "endSec": 19.434,
+      "confidence": 0.5
+    },
+    {
+      "word": "hueca",
+      "startSec": 19.434,
+      "endSec": 19.787,
+      "confidence": 0.5
+    },
+    {
+      "word": "central",
+      "startSec": 19.787,
+      "endSec": 20.14,
+      "confidence": 0.5
+    },
+    {
+      "word": "con",
+      "startSec": 20.46,
+      "endSec": 20.622,
+      "confidence": 0.5
+    },
+    {
+      "word": "dos",
+      "startSec": 20.622,
+      "endSec": 20.784,
+      "confidence": 0.5
+    },
+    {
+      "word": "caminos",
+      "startSec": 20.784,
+      "endSec": 21.271,
+      "confidence": 0.5
+    },
+    {
+      "word": "separados:",
+      "startSec": 21.271,
+      "endSec": 21.92,
+      "confidence": 0.5
+    },
+    {
+      "word": "uno",
+      "startSec": 22.32,
+      "endSec": 22.595,
+      "confidence": 0.5
+    },
+    {
+      "word": "para",
+      "startSec": 22.595,
+      "endSec": 22.87,
+      "confidence": 0.5
+    },
+    {
+      "word": "que",
+      "startSec": 22.87,
+      "endSec": 23.007,
+      "confidence": 0.5
+    },
+    {
+      "word": "baje",
+      "startSec": 23.007,
+      "endSec": 23.282,
+      "confidence": 0.5
+    },
+    {
+      "word": "el",
+      "startSec": 23.282,
+      "endSec": 23.42,
+      "confidence": 0.5
+    },
+    {
+      "word": "agua",
+      "startSec": 23.73,
+      "endSec": 23.98,
+      "confidence": 0.5
+    },
+    {
+      "word": "y",
+      "startSec": 23.98,
+      "endSec": 24.105,
+      "confidence": 0.5
+    },
+    {
+      "word": "otro",
+      "startSec": 24.105,
+      "endSec": 24.355,
+      "confidence": 0.5
+    },
+    {
+      "word": "para",
+      "startSec": 24.355,
+      "endSec": 24.605,
+      "confidence": 0.5
+    },
+    {
+      "word": "que",
+      "startSec": 24.605,
+      "endSec": 24.73,
+      "confidence": 0.5
+    },
+    {
+      "word": "respire",
+      "startSec": 24.73,
+      "endSec": 25.105,
+      "confidence": 0.5
+    },
+    {
+      "word": "el",
+      "startSec": 25.105,
+      "endSec": 25.23,
+      "confidence": 0.5
+    },
+    {
+      "word": "aire.",
+      "startSec": 25.23,
+      "endSec": 25.48,
+      "confidence": 0.5
+    },
+    {
+      "word": "Esa",
+      "startSec": 26.14,
+      "endSec": 26.426,
+      "confidence": 0.5
+    },
+    {
+      "word": "tapita",
+      "startSec": 26.426,
+      "endSec": 26.854,
+      "confidence": 0.5
+    },
+    {
+      "word": "azul",
+      "startSec": 26.854,
+      "endSec": 27.14,
+      "confidence": 0.5
+    },
+    {
+      "word": "no",
+      "startSec": 27.37,
+      "endSec": 27.558,
+      "confidence": 0.5
+    },
+    {
+      "word": "es",
+      "startSec": 27.558,
+      "endSec": 27.747,
+      "confidence": 0.5
+    },
+    {
+      "word": "un",
+      "startSec": 27.747,
+      "endSec": 27.935,
+      "confidence": 0.5
+    },
+    {
+      "word": "adorno.",
+      "startSec": 27.935,
+      "endSec": 28.5,
+      "confidence": 0.5
+    },
+    {
+      "word": "Es",
+      "startSec": 29.06,
+      "endSec": 29.218,
+      "confidence": 0.5
+    },
+    {
+      "word": "un",
+      "startSec": 29.218,
+      "endSec": 29.375,
+      "confidence": 0.5
+    },
+    {
+      "word": "tapón",
+      "startSec": 29.375,
+      "endSec": 29.69,
+      "confidence": 0.5
+    },
+    {
+      "word": "de",
+      "startSec": 29.69,
+      "endSec": 29.847,
+      "confidence": 0.5
+    },
+    {
+      "word": "empuje",
+      "startSec": 29.847,
+      "endSec": 30.32,
+      "confidence": 0.5
+    },
+    {
+      "word": "diseñado",
+      "startSec": 30.61,
+      "endSec": 31.223,
+      "confidence": 0.5
+    },
+    {
+      "word": "para",
+      "startSec": 31.223,
+      "endSec": 31.529,
+      "confidence": 0.5
+    },
+    {
+      "word": "que",
+      "startSec": 31.529,
+      "endSec": 31.682,
+      "confidence": 0.5
+    },
+    {
+      "word": "la",
+      "startSec": 31.682,
+      "endSec": 31.836,
+      "confidence": 0.5
+    },
+    {
+      "word": "aguja",
+      "startSec": 31.836,
+      "endSec": 32.295,
+      "confidence": 0.5
+    },
+    {
+      "word": "lo",
+      "startSec": 32.295,
+      "endSec": 32.449,
+      "confidence": 0.5
+    },
+    {
+      "word": "meta",
+      "startSec": 32.449,
+      "endSec": 32.755,
+      "confidence": 0.5
+    },
+    {
+      "word": "hacia",
+      "startSec": 32.755,
+      "endSec": 33.061,
+      "confidence": 0.5
+    },
+    {
+      "word": "adentro",
+      "startSec": 33.061,
+      "endSec": 33.521,
+      "confidence": 0.5
+    },
+    {
+      "word": "sin",
+      "startSec": 33.521,
+      "endSec": 33.674,
+      "confidence": 0.5
+    },
+    {
+      "word": "quitar",
+      "startSec": 33.674,
+      "endSec": 33.981,
+      "confidence": 0.5
+    },
+    {
+      "word": "la",
+      "startSec": 33.981,
+      "endSec": 34.134,
+      "confidence": 0.5
+    },
+    {
+      "word": "tapa",
+      "startSec": 34.134,
+      "endSec": 34.44,
+      "confidence": 0.5
+    },
+    {
+      "word": "exterior.",
+      "startSec": 34.44,
+      "endSec": 34.9,
+      "confidence": 0.5
+    },
+    {
+      "word": "Pero",
+      "startSec": 35.54,
+      "endSec": 35.863,
+      "confidence": 0.5
+    },
+    {
+      "word": "aquí",
+      "startSec": 35.863,
+      "endSec": 36.186,
+      "confidence": 0.5
+    },
+    {
+      "word": "viene",
+      "startSec": 36.186,
+      "endSec": 36.509,
+      "confidence": 0.5
+    },
+    {
+      "word": "el",
+      "startSec": 36.509,
+      "endSec": 36.67,
+      "confidence": 0.5
+    },
+    {
+      "word": "problema",
+      "startSec": 36.95,
+      "endSec": 37.336,
+      "confidence": 0.5
+    },
+    {
+      "word": "que",
+      "startSec": 37.336,
+      "endSec": 37.465,
+      "confidence": 0.5
+    },
+    {
+      "word": "casi",
+      "startSec": 37.465,
+      "endSec": 37.723,
+      "confidence": 0.5
+    },
+    {
+      "word": "nadie",
+      "startSec": 37.723,
+      "endSec": 37.98,
+      "confidence": 0.5
+    },
+    {
+      "word": "ve",
+      "startSec": 37.98,
+      "endSec": 38.109,
+      "confidence": 0.5
+    },
+    {
+      "word": "en",
+      "startSec": 38.109,
+      "endSec": 38.238,
+      "confidence": 0.5
+    },
+    {
+      "word": "su",
+      "startSec": 38.238,
+      "endSec": 38.367,
+      "confidence": 0.5
+    },
+    {
+      "word": "casa",
+      "startSec": 38.367,
+      "endSec": 38.624,
+      "confidence": 0.5
+    },
+    {
+      "word": "cuando",
+      "startSec": 38.624,
+      "endSec": 38.882,
+      "confidence": 0.5
+    },
+    {
+      "word": "arranca",
+      "startSec": 38.882,
+      "endSec": 39.268,
+      "confidence": 0.5
+    },
+    {
+      "word": "el",
+      "startSec": 39.268,
+      "endSec": 39.397,
+      "confidence": 0.5
+    },
+    {
+      "word": "plástico",
+      "startSec": 39.397,
+      "endSec": 39.784,
+      "confidence": 0.5
+    },
+    {
+      "word": "entero.",
+      "startSec": 39.784,
+      "endSec": 40.17,
+      "confidence": 0.5
+    },
+    {
+      "word": "Pausa",
+      "startSec": 40.77,
+      "endSec": 41.087,
+      "confidence": 0.5
+    },
+    {
+      "word": "rápida",
+      "startSec": 41.087,
+      "endSec": 41.562,
+      "confidence": 0.5
+    },
+    {
+      "word": "antes",
+      "startSec": 41.562,
+      "endSec": 41.879,
+      "confidence": 0.5
+    },
+    {
+      "word": "de",
+      "startSec": 41.879,
+      "endSec": 42.038,
+      "confidence": 0.5
+    },
+    {
+      "word": "ver",
+      "startSec": 42.038,
+      "endSec": 42.196,
+      "confidence": 0.5
+    },
+    {
+      "word": "el",
+      "startSec": 42.196,
+      "endSec": 42.355,
+      "confidence": 0.5
+    },
+    {
+      "word": "desastre.",
+      "startSec": 42.355,
+      "endSec": 42.83,
+      "confidence": 0.5
+    },
+    {
+      "word": "Cargar",
+      "startSec": 43.42,
+      "endSec": 43.733,
+      "confidence": 0.5
+    },
+    {
+      "word": "veinte",
+      "startSec": 43.733,
+      "endSec": 44.046,
+      "confidence": 0.5
+    },
+    {
+      "word": "litros",
+      "startSec": 44.046,
+      "endSec": 44.359,
+      "confidence": 0.5
+    },
+    {
+      "word": "para",
+      "startSec": 44.359,
+      "endSec": 44.672,
+      "confidence": 0.5
+    },
+    {
+      "word": "este",
+      "startSec": 44.672,
+      "endSec": 44.985,
+      "confidence": 0.5
+    },
+    {
+      "word": "video",
+      "startSec": 44.985,
+      "endSec": 45.455,
+      "confidence": 0.5
+    },
+    {
+      "word": "me",
+      "startSec": 45.455,
+      "endSec": 45.611,
+      "confidence": 0.5
+    },
+    {
+      "word": "dejó",
+      "startSec": 45.611,
+      "endSec": 45.924,
+      "confidence": 0.5
+    },
+    {
+      "word": "sin",
+      "startSec": 45.924,
+      "endSec": 46.081,
+      "confidence": 0.5
+    },
+    {
+      "word": "espalda,",
+      "startSec": 46.081,
+      "endSec": 46.55,
+      "confidence": 0.5
+    },
+    {
+      "word": "así",
+      "startSec": 46.99,
+      "endSec": 47.261,
+      "confidence": 0.5
+    },
+    {
+      "word": "que",
+      "startSec": 47.261,
+      "endSec": 47.396,
+      "confidence": 0.5
+    },
+    {
+      "word": "un",
+      "startSec": 47.396,
+      "endSec": 47.531,
+      "confidence": 0.5
+    },
+    {
+      "word": "like",
+      "startSec": 47.531,
+      "endSec": 47.802,
+      "confidence": 0.5
+    },
+    {
+      "word": "y",
+      "startSec": 47.802,
+      "endSec": 47.937,
+      "confidence": 0.5
+    },
+    {
+      "word": "seguirme",
+      "startSec": 47.937,
+      "endSec": 48.343,
+      "confidence": 0.5
+    },
+    {
+      "word": "ayudan",
+      "startSec": 48.343,
+      "endSec": 48.749,
+      "confidence": 0.5
+    },
+    {
+      "word": "muchísimo.",
+      "startSec": 48.749,
+      "endSec": 49.29,
+      "confidence": 0.5
+    },
+    {
+      "word": "Ahora",
+      "startSec": 49.96,
+      "endSec": 50.223,
+      "confidence": 0.5
+    },
+    {
+      "word": "sí,",
+      "startSec": 50.223,
+      "endSec": 50.31,
+      "confidence": 0.5
+    },
+    {
+      "word": "volvamos",
+      "startSec": 50.83,
+      "endSec": 51.197,
+      "confidence": 0.5
+    },
+    {
+      "word": "a",
+      "startSec": 51.197,
+      "endSec": 51.319,
+      "confidence": 0.5
+    },
+    {
+      "word": "la",
+      "startSec": 51.319,
+      "endSec": 51.441,
+      "confidence": 0.5
+    },
+    {
+      "word": "base",
+      "startSec": 51.441,
+      "endSec": 51.686,
+      "confidence": 0.5
+    },
+    {
+      "word": "rota.",
+      "startSec": 51.686,
+      "endSec": 51.93,
+      "confidence": 0.5
+    },
+    {
+      "word": "Al",
+      "startSec": 52.47,
+      "endSec": 52.621,
+      "confidence": 0.5
+    },
+    {
+      "word": "quitar",
+      "startSec": 52.621,
+      "endSec": 52.924,
+      "confidence": 0.5
+    },
+    {
+      "word": "la",
+      "startSec": 52.924,
+      "endSec": 53.076,
+      "confidence": 0.5
+    },
+    {
+      "word": "tapa",
+      "startSec": 53.076,
+      "endSec": 53.379,
+      "confidence": 0.5
+    },
+    {
+      "word": "completa",
+      "startSec": 53.379,
+      "endSec": 53.833,
+      "confidence": 0.5
+    },
+    {
+      "word": "rompes",
+      "startSec": 53.833,
+      "endSec": 54.136,
+      "confidence": 0.5
+    },
+    {
+      "word": "el",
+      "startSec": 54.136,
+      "endSec": 54.287,
+      "confidence": 0.5
+    },
+    {
+      "word": "equilibrio",
+      "startSec": 54.287,
+      "endSec": 54.893,
+      "confidence": 0.5
+    },
+    {
+      "word": "hidrostático.",
+      "startSec": 54.893,
+      "endSec": 55.65,
+      "confidence": 0.5
+    },
+    {
+      "word": "La",
+      "startSec": 56.13,
+      "endSec": 56.275,
+      "confidence": 0.5
+    },
+    {
+      "word": "columna",
+      "startSec": 56.275,
+      "endSec": 56.711,
+      "confidence": 0.5
+    },
+    {
+      "word": "entera",
+      "startSec": 56.711,
+      "endSec": 57.147,
+      "confidence": 0.5
+    },
+    {
+      "word": "de",
+      "startSec": 57.147,
+      "endSec": 57.292,
+      "confidence": 0.5
+    },
+    {
+      "word": "veinte",
+      "startSec": 57.292,
+      "endSec": 57.583,
+      "confidence": 0.5
+    },
+    {
+      "word": "litros",
+      "startSec": 57.583,
+      "endSec": 57.874,
+      "confidence": 0.5
+    },
+    {
+      "word": "cae",
+      "startSec": 57.874,
+      "endSec": 58.164,
+      "confidence": 0.5
+    },
+    {
+      "word": "de",
+      "startSec": 58.164,
+      "endSec": 58.309,
+      "confidence": 0.5
+    },
+    {
+      "word": "golpe",
+      "startSec": 58.309,
+      "endSec": 58.6,
+      "confidence": 0.5
+    },
+    {
+      "word": "y",
+      "startSec": 58.89,
+      "endSec": 59.039,
+      "confidence": 0.5
+    },
+    {
+      "word": "choca",
+      "startSec": 59.039,
+      "endSec": 59.336,
+      "confidence": 0.5
+    },
+    {
+      "word": "contra",
+      "startSec": 59.336,
+      "endSec": 59.633,
+      "confidence": 0.5
+    },
+    {
+      "word": "el",
+      "startSec": 59.633,
+      "endSec": 59.781,
+      "confidence": 0.5
+    },
+    {
+      "word": "fondo",
+      "startSec": 59.781,
+      "endSec": 60.079,
+      "confidence": 0.5
+    },
+    {
+      "word": "sin",
+      "startSec": 60.079,
+      "endSec": 60.227,
+      "confidence": 0.5
+    },
+    {
+      "word": "amortiguación.",
+      "startSec": 60.227,
+      "endSec": 60.97,
+      "confidence": 0.5
+    },
+    {
+      "word": "Ese",
+      "startSec": 61.65,
+      "endSec": 61.94,
+      "confidence": 0.5
+    },
+    {
+      "word": "impacto",
+      "startSec": 61.94,
+      "endSec": 62.376,
+      "confidence": 0.5
+    },
+    {
+      "word": "genera",
+      "startSec": 62.376,
+      "endSec": 62.811,
+      "confidence": 0.5
+    },
+    {
+      "word": "un",
+      "startSec": 62.811,
+      "endSec": 62.956,
+      "confidence": 0.5
+    },
+    {
+      "word": "golpe",
+      "startSec": 62.956,
+      "endSec": 63.247,
+      "confidence": 0.5
+    },
+    {
+      "word": "de",
+      "startSec": 63.247,
+      "endSec": 63.392,
+      "confidence": 0.5
+    },
+    {
+      "word": "ariete",
+      "startSec": 63.392,
+      "endSec": 63.827,
+      "confidence": 0.5
+    },
+    {
+      "word": "miniatura",
+      "startSec": 63.827,
+      "endSec": 64.408,
+      "confidence": 0.5
+    },
+    {
+      "word": "capaz",
+      "startSec": 64.408,
+      "endSec": 64.698,
+      "confidence": 0.5
+    },
+    {
+      "word": "de",
+      "startSec": 64.698,
+      "endSec": 64.843,
+      "confidence": 0.5
+    },
+    {
+      "word": "fisurar",
+      "startSec": 64.843,
+      "endSec": 65.279,
+      "confidence": 0.5
+    },
+    {
+      "word": "los",
+      "startSec": 65.279,
+      "endSec": 65.424,
+      "confidence": 0.5
+    },
+    {
+      "word": "conos",
+      "startSec": 65.424,
+      "endSec": 65.714,
+      "confidence": 0.5
+    },
+    {
+      "word": "de",
+      "startSec": 65.714,
+      "endSec": 65.859,
+      "confidence": 0.5
+    },
+    {
+      "word": "cerámica",
+      "startSec": 65.859,
+      "endSec": 66.44,
+      "confidence": 0.5
+    },
+    {
+      "word": "o",
+      "startSec": 66.78,
+      "endSec": 66.936,
+      "confidence": 0.5
+    },
+    {
+      "word": "quebrar",
+      "startSec": 66.936,
+      "endSec": 67.248,
+      "confidence": 0.5
+    },
+    {
+      "word": "los",
+      "startSec": 67.248,
+      "endSec": 67.405,
+      "confidence": 0.5
+    },
+    {
+      "word": "soportes",
+      "startSec": 67.405,
+      "endSec": 67.873,
+      "confidence": 0.5
+    },
+    {
+      "word": "de",
+      "startSec": 67.873,
+      "endSec": 68.029,
+      "confidence": 0.5
+    },
+    {
+      "word": "plástico",
+      "startSec": 68.029,
+      "endSec": 68.498,
+      "confidence": 0.5
+    },
+    {
+      "word": "con",
+      "startSec": 68.498,
+      "endSec": 68.654,
+      "confidence": 0.5
+    },
+    {
+      "word": "el",
+      "startSec": 68.654,
+      "endSec": 68.81,
+      "confidence": 0.5
+    },
+    {
+      "word": "tiempo.",
+      "startSec": 68.9,
+      "endSec": 69.2,
+      "confidence": 0.5
+    },
+    {
+      "word": "Con",
+      "startSec": 70.0,
+      "endSec": 70.157,
+      "confidence": 0.5
+    },
+    {
+      "word": "la",
+      "startSec": 70.157,
+      "endSec": 70.313,
+      "confidence": 0.5
+    },
+    {
+      "word": "tapa",
+      "startSec": 70.313,
+      "endSec": 70.627,
+      "confidence": 0.5
+    },
+    {
+      "word": "puesta,",
+      "startSec": 70.627,
+      "endSec": 70.94,
+      "confidence": 0.5
+    },
+    {
+      "word": "el",
+      "startSec": 71.28,
+      "endSec": 71.37,
+      "confidence": 0.5
+    },
+    {
+      "word": "cuello",
+      "startSec": 71.48,
+      "endSec": 71.78,
+      "confidence": 0.5
+    },
+    {
+      "word": "sella",
+      "startSec": 71.78,
+      "endSec": 72.08,
+      "confidence": 0.5
+    },
+    {
+      "word": "perfecto",
+      "startSec": 72.17,
+      "endSec": 72.28,
+      "confidence": 0.5
+    },
+    {
+      "word": "contra",
+      "startSec": 72.43,
+      "endSec": 72.5,
+      "confidence": 0.5
+    },
+    {
+      "word": "el",
+      "startSec": 72.64,
+      "endSec": 72.84,
+      "confidence": 0.5
+    },
+    {
+      "word": "cono",
+      "startSec": 72.94,
+      "endSec": 73.308,
+      "confidence": 0.5
+    },
+    {
+      "word": "exterior,",
+      "startSec": 73.308,
+      "endSec": 73.86,
+      "confidence": 0.5
+    },
+    {
+      "word": "la",
+      "startSec": 74.34,
+      "endSec": 74.465,
+      "confidence": 0.5
+    },
+    {
+      "word": "aguja",
+      "startSec": 74.465,
+      "endSec": 74.84,
+      "confidence": 0.5
+    },
+    {
+      "word": "empuja",
+      "startSec": 74.93,
+      "endSec": 75.24,
+      "confidence": 0.5
+    },
+    {
+      "word": "el",
+      "startSec": 75.33,
+      "endSec": 75.39,
+      "confidence": 0.5
+    },
+    {
+      "word": "tapón",
+      "startSec": 75.5,
+      "endSec": 75.743,
+      "confidence": 0.5
+    },
+    {
+      "word": "hacia",
+      "startSec": 75.743,
+      "endSec": 75.986,
+      "confidence": 0.5
+    },
+    {
+      "word": "adentro",
+      "startSec": 75.986,
+      "endSec": 76.35,
+      "confidence": 0.5
+    },
+    {
+      "word": "y",
+      "startSec": 76.69,
+      "endSec": 76.885,
+      "confidence": 0.5
+    },
+    {
+      "word": "el",
+      "startSec": 76.885,
+      "endSec": 77.08,
+      "confidence": 0.5
+    },
+    {
+      "word": "agua",
+      "startSec": 77.21,
+      "endSec": 77.502,
+      "confidence": 0.5
+    },
+    {
+      "word": "fluye",
+      "startSec": 77.502,
+      "endSec": 77.795,
+      "confidence": 0.5
+    },
+    {
+      "word": "en",
+      "startSec": 77.795,
+      "endSec": 77.941,
+      "confidence": 0.5
+    },
+    {
+      "word": "silencio",
+      "startSec": 77.941,
+      "endSec": 78.38,
+      "confidence": 0.5
+    },
+    {
+      "word": "sin",
+      "startSec": 78.48,
+      "endSec": 78.58,
+      "confidence": 0.5
+    },
+    {
+      "word": "salpicar",
+      "startSec": 78.81,
+      "endSec": 79.02,
+      "confidence": 0.5
+    },
+    {
+      "word": "nada.",
+      "startSec": 79.22,
+      "endSec": 79.52,
+      "confidence": 0.5
+    },
+    {
+      "word": "Deja",
+      "startSec": 80.19,
+      "endSec": 80.432,
+      "confidence": 0.5
+    },
+    {
+      "word": "de",
+      "startSec": 80.432,
+      "endSec": 80.553,
+      "confidence": 0.5
+    },
+    {
+      "word": "pelearte",
+      "startSec": 80.553,
+      "endSec": 81.036,
+      "confidence": 0.5
+    },
+    {
+      "word": "con",
+      "startSec": 81.036,
+      "endSec": 81.157,
+      "confidence": 0.5
+    },
+    {
+      "word": "las",
+      "startSec": 81.157,
+      "endSec": 81.278,
+      "confidence": 0.5
+    },
+    {
+      "word": "uñas:",
+      "startSec": 81.278,
+      "endSec": 81.52,
+      "confidence": 0.5
+    },
+    {
+      "word": "deja",
+      "startSec": 82.12,
+      "endSec": 82.332,
+      "confidence": 0.5
+    },
+    {
+      "word": "la",
+      "startSec": 82.332,
+      "endSec": 82.438,
+      "confidence": 0.5
+    },
+    {
+      "word": "tapa",
+      "startSec": 82.438,
+      "endSec": 82.65,
+      "confidence": 0.5
+    },
+    {
+      "word": "puesta",
+      "startSec": 82.78,
+      "endSec": 82.94,
+      "confidence": 0.5
+    },
+    {
+      "word": "y",
+      "startSec": 83.03,
+      "endSec": 83.15,
+      "confidence": 0.5
+    },
+    {
+      "word": "deja",
+      "startSec": 83.46,
+      "endSec": 83.77,
+      "confidence": 0.5
+    },
+    {
+      "word": "que",
+      "startSec": 83.86,
+      "endSec": 83.984,
+      "confidence": 0.5
+    },
+    {
+      "word": "la",
+      "startSec": 83.984,
+      "endSec": 84.109,
+      "confidence": 0.5
+    },
+    {
+      "word": "gravedad",
+      "startSec": 84.109,
+      "endSec": 84.481,
+      "confidence": 0.5
+    },
+    {
+      "word": "haga",
+      "startSec": 84.481,
+      "endSec": 84.73,
+      "confidence": 0.5
+    },
+    {
+      "word": "todo",
+      "startSec": 84.88,
+      "endSec": 85.06,
+      "confidence": 0.5
+    },
+    {
+      "word": "el",
+      "startSec": 85.06,
+      "endSec": 85.15,
+      "confidence": 0.5
+    },
+    {
+      "word": "trabajo",
+      "startSec": 85.26,
+      "endSec": 85.6,
+      "confidence": 0.5
+    },
+    {
+      "word": "por",
+      "startSec": 85.71,
+      "endSec": 85.8,
+      "confidence": 0.5
+    },
+    {
+      "word": "ti.",
+      "startSec": 85.92,
+      "endSec": 85.99,
+      "confidence": 0.5
+    }
+  ]
+}
