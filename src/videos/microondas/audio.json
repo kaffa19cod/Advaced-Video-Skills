@@ -1,178 +1,178 @@
 {
   "source": "audio.mp3",
   "language": "es",
-  "model": "elevenlabs/scribe_v1",
-  "durationSec": 100.85875,
+  "model": "alineado por DTW con la versión anterior (elevenlabs/scribe_v1)",
+  "durationSec": 96.209,
   "cues": {
     "burrito": 0.68,
-    "adentro": 3.78,
-    "enganando": 5.7,
-    "centro": 6.88,
-    "iceberg": 8.32,
-    "orilla": 9.28,
-    "pared": 10.48,
-    "canon": 12.08,
-    "magnetron": 13.96,
-    "dispara": 15.16,
-    "dosMil": 16.74,
-    "segundo": 19.66,
-    "agua": 20.6,
-    "imanes": 22.8,
-    "girar": 23.8,
-    "chocando": 26.6,
-    "concierto": 28.5,
-    "friccion": 30.16,
-    "calor": 31.56,
-    "pierden": 32.46,
-    "densos": 36.18,
-    "unoATres": 39.22,
-    "apagarse": 41.1,
-    "problema": 42.92,
-    "nadie": 45.48,
-    "jamas": 47.76,
-    "pausa": 50.72,
-    "termo": 53.42,
-    "like": 57.14,
-    "seguirme": 57.62,
-    "volvamos": 59.64,
-    "nucleo": 62.14,
-    "pollo": 63.64,
-    "burrito2": 64.44,
-    "conduccion": 66.1,
-    "superficie": 68.5,
-    "tortuga": 71.36,
-    "year": 73.62,
-    "spencer": 75.9,
-    "radar": 77.9,
-    "chocolate": 78.88,
-    "bolsillo": 79.6,
-    "energia": 80.42,
-    "capas": 82.7,
-    "recien": 84.16,
-    "lengua": 86.52,
-    "hielo": 88.16,
-    "fisica": 89.6,
-    "reposar": 91.16,
-    "minuto": 91.78,
-    "camine": 93.02,
-    "cierre": 94.28,
-    "noCocina": 95.02,
-    "soloOrilla": 97.48,
-    "paciencia": 99.26
+    "adentro": 3.92,
+    "enganando": 5.72,
+    "centro": 6.74,
+    "iceberg": 8.07,
+    "orilla": 9.11,
+    "pared": 10.59,
+    "canon": 12.11,
+    "magnetron": 13.59,
+    "dispara": 14.69,
+    "dosMil": 16.255,
+    "segundo": 19.23,
+    "agua": 20.16,
+    "imanes": 22.43,
+    "girar": 23.32,
+    "chocando": 26.09,
+    "concierto": 28.12,
+    "friccion": 29.52,
+    "calor": 31.15,
+    "pierden": 32.0,
+    "densos": 35.47,
+    "unoATres": 38.48,
+    "apagarse": 40.34,
+    "problema": 42.02,
+    "nadie": 43.505,
+    "jamas": 45.59,
+    "pausa": 49.13,
+    "termo": 51.27,
+    "like": 54.77,
+    "seguirme": 55.24,
+    "volvamos": 57.32,
+    "nucleo": 59.44,
+    "pollo": 60.7,
+    "burrito2": 61.54,
+    "conduccion": 63.02,
+    "superficie": 64.975,
+    "tortuga": 67.65,
+    "year": 69.38,
+    "spencer": 71.215,
+    "radar": 73.35,
+    "chocolate": 74.26,
+    "bolsillo": 74.935,
+    "energia": 75.725,
+    "capas": 77.9,
+    "recien": 79.25,
+    "lengua": 81.8,
+    "hielo": 83.5,
+    "fisica": 84.78,
+    "reposar": 86.43,
+    "minuto": 87.22,
+    "camine": 88.52,
+    "cierre": 89.83,
+    "noCocina": 90.64,
+    "soloOrilla": 92.58,
+    "paciencia": 94.69
   },
   "segments": [
     {
-      "startSec": 0.12,
-      "endSec": 6.32,
+      "startSec": 0.115,
+      "endSec": 6.24,
       "text": "Si metes un burrito congelado al microondas esperando que se caliente de adentro hacia afuera, te estás engañando."
     },
     {
-      "startSec": 6.88,
-      "endSec": 9.94,
+      "startSec": 6.74,
+      "endSec": 9.81,
       "text": "El centro sigue siendo un iceberg mientras la orilla hierve."
     },
     {
-      "startSec": 10.48,
-      "endSec": 14.66,
+      "startSec": 10.59,
+      "endSec": 14.2,
       "text": "En la pared del aparato hay un cañón de metal llamado magnetrón."
     },
     {
-      "startSec": 15.16,
-      "endSec": 20.08,
+      "startSec": 14.69,
+      "endSec": 19.66,
       "text": "Dispara ondas invisibles a dos mil cuatrocientos cincuenta millones de veces por segundo."
     },
     {
-      "startSec": 20.6,
-      "endSec": 23.38,
+      "startSec": 20.16,
+      "endSec": 22.86,
       "text": "El agua de tu comida actúa como pequeños imanes."
     },
     {
-      "startSec": 23.8,
-      "endSec": 29.52,
+      "startSec": 23.32,
+      "endSec": 29.07,
       "text": "Las ondas las obligan a girar a toda velocidad, chocando entre ellas como personas en un concierto apretado."
     },
     {
-      "startSec": 30.16,
-      "endSec": 35.72,
+      "startSec": 29.52,
+      "endSec": 35.05,
       "text": "Esa fricción es lo que genera calor, pero las ondas pierden fuerza al entrar a la materia sólida."
     },
     {
-      "startSec": 36.18,
-      "endSec": 42.38,
+      "startSec": 35.47,
+      "endSec": 41.43,
       "text": "En alimentos densos, apenas logran penetrar de uno a tres centímetros antes de apagarse por completo."
     },
     {
-      "startSec": 42.92,
-      "endSec": 47.18,
+      "startSec": 42.02,
+      "endSec": 45.14,
       "text": "Pero aquí viene el problema, el problema que casi nadie ve en su cocina:"
     },
     {
-      "startSec": 47.76,
-      "endSec": 50.08,
+      "startSec": 45.59,
+      "endSec": 48.48,
       "text": "las ondas jamás tocan el centro de tu comida."
     },
     {
-      "startSec": 50.72,
-      "endSec": 52.82,
+      "startSec": 49.13,
+      "endSec": 50.82,
       "text": "Pausa rápida antes de ver qué pasa."
     },
     {
-      "startSec": 53.42,
-      "endSec": 59.1,
+      "startSec": 51.27,
+      "endSec": 56.83,
       "text": "Explicar termodinámica con hambre cuesta trabajo, así que un like y seguirme ayudan muchísimo."
     },
     {
-      "startSec": 59.64,
-      "endSec": 61.48,
+      "startSec": 57.32,
+      "endSec": 58.91,
       "text": "Ahora sí, volvamos al burrito."
     },
     {
-      "startSec": 62.14,
-      "endSec": 67.92,
+      "startSec": 59.44,
+      "endSec": 64.55,
       "text": "El núcleo de tu pechuga de pollo o de tu burrito se calienta por conducción térmica lenta."
     },
     {
-      "startSec": 68.5,
-      "endSec": 72.92,
+      "startSec": 64.975,
+      "endSec": 68.9,
       "text": "El calor de la superficie tiene que viajar a paso de tortuga hacia adentro."
     },
     {
-      "startSec": 73.62,
-      "endSec": 83.62,
+      "startSec": 69.38,
+      "endSec": 78.77,
       "text": "En 1945, Percy Spencer descubrió esto cuando un radar derritió un chocolate en su bolsillo, notando que la energía solo penetra las capas externas."
     },
     {
-      "startSec": 84.16,
-      "endSec": 88.96,
+      "startSec": 79.25,
+      "endSec": 84.315,
       "text": "Si comes la comida recién sacada, te quemas la lengua con la orilla y masticas hielo al centro."
     },
     {
-      "startSec": 89.6,
-      "endSec": 93.7,
+      "startSec": 84.78,
+      "endSec": 89.24,
       "text": "La física te exige dejarlo reposar un minuto para que el calor camine solo."
     },
     {
-      "startSec": 94.28,
-      "endSec": 100.46,
+      "startSec": 89.83,
+      "endSec": 96.02,
       "text": "Tu microondas no cocina de adentro hacia afuera, solo calienta la orilla y espera que la paciencia haga el resto."
     }
   ],
   "words": [
     {
       "word": "Si",
-      "startSec": 0.12,
+      "startSec": 0.115,
       "endSec": 0.18,
       "confidence": 1.0
     },
     {
       "word": "metes",
       "startSec": 0.26,
-      "endSec": 0.52,
+      "endSec": 0.53,
       "confidence": 1.0
     },
     {
       "word": "un",
-      "startSec": 0.56,
+      "startSec": 0.57,
       "endSec": 0.66,
       "confidence": 1.0
     },
@@ -185,1597 +185,1597 @@
     {
       "word": "congelado",
       "startSec": 1.1,
-      "endSec": 1.64,
+      "endSec": 1.61,
       "confidence": 1.0
     },
     {
       "word": "al",
-      "startSec": 1.66,
-      "endSec": 1.72,
+      "startSec": 1.63,
+      "endSec": 1.68,
       "confidence": 1.0
     },
     {
       "word": "microondas",
-      "startSec": 1.78,
-      "endSec": 2.34,
+      "startSec": 1.74,
+      "endSec": 2.405,
       "confidence": 1.0
     },
     {
       "word": "esperando",
-      "startSec": 2.4,
-      "endSec": 2.8,
+      "startSec": 2.53,
+      "endSec": 2.955,
       "confidence": 1.0
     },
     {
       "word": "que",
-      "startSec": 2.86,
-      "endSec": 2.94,
+      "startSec": 3.02,
+      "endSec": 3.09,
       "confidence": 1.0
     },
     {
       "word": "se",
-      "startSec": 2.98,
-      "endSec": 3.08,
+      "startSec": 3.14,
+      "endSec": 3.24,
       "confidence": 1.0
     },
     {
       "word": "caliente",
-      "startSec": 3.12,
-      "endSec": 3.54,
+      "startSec": 3.28,
+      "endSec": 3.72,
       "confidence": 1.0
     },
     {
       "word": "de",
-      "startSec": 3.62,
-      "endSec": 3.7,
+      "startSec": 3.78,
+      "endSec": 3.84,
       "confidence": 1.0
     },
     {
       "word": "adentro",
-      "startSec": 3.78,
-      "endSec": 4.18,
+      "startSec": 3.92,
+      "endSec": 4.31,
       "confidence": 1.0
     },
     {
       "word": "hacia",
-      "startSec": 4.2,
-      "endSec": 4.38,
+      "startSec": 4.345,
+      "endSec": 4.55,
       "confidence": 1.0
     },
     {
       "word": "afuera,",
-      "startSec": 4.42,
-      "endSec": 4.72,
+      "startSec": 4.58,
+      "endSec": 4.94,
       "confidence": 1.0
     },
     {
       "word": "te",
-      "startSec": 5.18,
-      "endSec": 5.24,
+      "startSec": 5.24,
+      "endSec": 5.28,
       "confidence": 1.0
     },
     {
       "word": "estás",
-      "startSec": 5.28,
-      "endSec": 5.64,
+      "startSec": 5.31,
+      "endSec": 5.65,
       "confidence": 1.0
     },
     {
       "word": "engañando.",
-      "startSec": 5.7,
-      "endSec": 6.32,
+      "startSec": 5.72,
+      "endSec": 6.24,
       "confidence": 1.0
     },
     {
       "word": "El",
-      "startSec": 6.88,
-      "endSec": 6.94,
+      "startSec": 6.74,
+      "endSec": 6.79,
       "confidence": 1.0
     },
     {
       "word": "centro",
-      "startSec": 7.0,
-      "endSec": 7.28,
+      "startSec": 6.875,
+      "endSec": 7.22,
       "confidence": 1.0
     },
     {
       "word": "sigue",
-      "startSec": 7.36,
-      "endSec": 7.54,
+      "startSec": 7.31,
+      "endSec": 7.49,
       "confidence": 1.0
     },
     {
       "word": "siendo",
-      "startSec": 7.64,
-      "endSec": 7.98,
+      "startSec": 7.58,
+      "endSec": 7.86,
       "confidence": 1.0
     },
     {
       "word": "un",
-      "startSec": 8.06,
-      "endSec": 8.22,
+      "startSec": 7.88,
+      "endSec": 8.02,
       "confidence": 1.0
     },
     {
       "word": "iceberg",
-      "startSec": 8.32,
-      "endSec": 8.74,
+      "startSec": 8.07,
+      "endSec": 8.58,
       "confidence": 1.0
     },
     {
       "word": "mientras",
-      "startSec": 8.78,
-      "endSec": 9.14,
+      "startSec": 8.61,
+      "endSec": 8.96,
       "confidence": 1.0
     },
     {
       "word": "la",
-      "startSec": 9.18,
-      "endSec": 9.22,
+      "startSec": 9.0,
+      "endSec": 9.045,
       "confidence": 1.0
     },
     {
       "word": "orilla",
-      "startSec": 9.28,
-      "endSec": 9.54,
+      "startSec": 9.11,
+      "endSec": 9.37,
       "confidence": 1.0
     },
     {
       "word": "hierve.",
-      "startSec": 9.6,
-      "endSec": 9.94,
+      "startSec": 9.43,
+      "endSec": 9.81,
       "confidence": 1.0
     },
     {
       "word": "En",
-      "startSec": 10.48,
-      "endSec": 10.54,
-      "confidence": 1.0
-    },
-    {
-      "word": "la",
-      "startSec": 10.58,
+      "startSec": 10.59,
       "endSec": 10.64,
       "confidence": 1.0
     },
     {
+      "word": "la",
+      "startSec": 10.68,
+      "endSec": 10.74,
+      "confidence": 1.0
+    },
+    {
       "word": "pared",
-      "startSec": 10.72,
-      "endSec": 10.92,
+      "startSec": 10.81,
+      "endSec": 10.99,
       "confidence": 1.0
     },
     {
       "word": "del",
-      "startSec": 10.96,
-      "endSec": 11.06,
+      "startSec": 11.03,
+      "endSec": 11.13,
       "confidence": 1.0
     },
     {
       "word": "aparato",
-      "startSec": 11.1,
-      "endSec": 11.58,
+      "startSec": 11.18,
+      "endSec": 11.68,
       "confidence": 1.0
     },
     {
       "word": "hay",
-      "startSec": 11.74,
-      "endSec": 11.88,
+      "startSec": 11.79,
+      "endSec": 11.92,
       "confidence": 1.0
     },
     {
       "word": "un",
-      "startSec": 11.94,
-      "endSec": 12.06,
+      "startSec": 11.98,
+      "endSec": 12.085,
       "confidence": 1.0
     },
     {
       "word": "cañón",
-      "startSec": 12.08,
-      "endSec": 12.42,
+      "startSec": 12.11,
+      "endSec": 12.49,
       "confidence": 1.0
     },
     {
       "word": "de",
-      "startSec": 12.46,
-      "endSec": 12.52,
+      "startSec": 12.52,
+      "endSec": 12.58,
       "confidence": 1.0
     },
     {
       "word": "metal",
-      "startSec": 12.58,
-      "endSec": 12.94,
+      "startSec": 12.64,
+      "endSec": 13.0,
       "confidence": 1.0
     },
     {
       "word": "llamado",
-      "startSec": 12.98,
-      "endSec": 13.4,
+      "startSec": 13.04,
+      "endSec": 13.42,
       "confidence": 1.0
     },
     {
       "word": "magnetrón.",
-      "startSec": 13.96,
-      "endSec": 14.66,
+      "startSec": 13.59,
+      "endSec": 14.2,
       "confidence": 1.0
     },
     {
       "word": "Dispara",
-      "startSec": 15.16,
-      "endSec": 15.62,
+      "startSec": 14.69,
+      "endSec": 15.08,
       "confidence": 1.0
     },
     {
       "word": "ondas",
-      "startSec": 15.68,
-      "endSec": 15.92,
+      "startSec": 15.14,
+      "endSec": 15.37,
       "confidence": 1.0
     },
     {
       "word": "invisibles",
-      "startSec": 15.96,
-      "endSec": 16.6,
+      "startSec": 15.415,
+      "endSec": 16.11,
       "confidence": 1.0
     },
     {
       "word": "a",
-      "startSec": 16.66,
-      "endSec": 16.68,
+      "startSec": 16.17,
+      "endSec": 16.19,
       "confidence": 1.0
     },
     {
       "word": "dos",
-      "startSec": 16.74,
-      "endSec": 16.86,
+      "startSec": 16.255,
+      "endSec": 16.39,
       "confidence": 1.0
     },
     {
       "word": "mil",
-      "startSec": 16.96,
-      "endSec": 17.1,
+      "startSec": 16.5,
+      "endSec": 16.63,
       "confidence": 1.0
     },
     {
       "word": "cuatrocientos",
-      "startSec": 17.2,
-      "endSec": 17.96,
+      "startSec": 16.7,
+      "endSec": 17.35,
       "confidence": 1.0
     },
     {
       "word": "cincuenta",
-      "startSec": 18.0,
-      "endSec": 18.48,
+      "startSec": 17.38,
+      "endSec": 17.87,
       "confidence": 1.0
     },
     {
       "word": "millones",
-      "startSec": 18.56,
-      "endSec": 19.02,
+      "startSec": 17.995,
+      "endSec": 18.56,
       "confidence": 1.0
     },
     {
       "word": "de",
-      "startSec": 19.04,
-      "endSec": 19.12,
+      "startSec": 18.58,
+      "endSec": 18.68,
       "confidence": 1.0
     },
     {
       "word": "veces",
-      "startSec": 19.14,
-      "endSec": 19.46,
+      "startSec": 18.71,
+      "endSec": 19.04,
       "confidence": 1.0
     },
     {
       "word": "por",
-      "startSec": 19.5,
-      "endSec": 19.6,
+      "startSec": 19.07,
+      "endSec": 19.17,
       "confidence": 1.0
     },
     {
       "word": "segundo.",
-      "startSec": 19.66,
-      "endSec": 20.08,
+      "startSec": 19.23,
+      "endSec": 19.66,
       "confidence": 1.0
     },
     {
       "word": "El",
-      "startSec": 20.6,
-      "endSec": 20.68,
+      "startSec": 20.16,
+      "endSec": 20.24,
       "confidence": 1.0
     },
     {
       "word": "agua",
-      "startSec": 20.72,
-      "endSec": 20.86,
+      "startSec": 20.28,
+      "endSec": 20.45,
       "confidence": 1.0
     },
     {
       "word": "de",
-      "startSec": 20.88,
-      "endSec": 20.94,
+      "startSec": 20.47,
+      "endSec": 20.53,
       "confidence": 1.0
     },
     {
       "word": "tu",
-      "startSec": 21.0,
-      "endSec": 21.08,
+      "startSec": 20.59,
+      "endSec": 20.69,
       "confidence": 1.0
     },
     {
       "word": "comida",
-      "startSec": 21.1,
-      "endSec": 21.54,
+      "startSec": 20.71,
+      "endSec": 21.19,
       "confidence": 1.0
     },
     {
       "word": "actúa",
-      "startSec": 21.6,
-      "endSec": 21.88,
+      "startSec": 21.26,
+      "endSec": 21.55,
       "confidence": 1.0
     },
     {
       "word": "como",
-      "startSec": 21.96,
-      "endSec": 22.16,
+      "startSec": 21.63,
+      "endSec": 21.855,
       "confidence": 1.0
     },
     {
       "word": "pequeños",
-      "startSec": 22.18,
-      "endSec": 22.6,
+      "startSec": 21.89,
+      "endSec": 22.34,
       "confidence": 1.0
     },
     {
       "word": "imanes.",
-      "startSec": 22.8,
-      "endSec": 23.38,
+      "startSec": 22.43,
+      "endSec": 22.86,
       "confidence": 1.0
     },
     {
       "word": "Las",
-      "startSec": 23.8,
-      "endSec": 23.94,
+      "startSec": 23.32,
+      "endSec": 23.47,
       "confidence": 1.0
     },
     {
       "word": "ondas",
-      "startSec": 24.0,
-      "endSec": 24.24,
+      "startSec": 23.55,
+      "endSec": 23.89,
       "confidence": 1.0
     },
     {
       "word": "las",
-      "startSec": 24.28,
-      "endSec": 24.38,
+      "startSec": 23.94,
+      "endSec": 24.04,
       "confidence": 1.0
     },
     {
       "word": "obligan",
-      "startSec": 24.44,
-      "endSec": 24.82,
+      "startSec": 24.1,
+      "endSec": 24.4,
       "confidence": 1.0
     },
     {
       "word": "a",
-      "startSec": 24.86,
-      "endSec": 24.88,
+      "startSec": 24.44,
+      "endSec": 24.46,
       "confidence": 1.0
     },
     {
       "word": "girar",
-      "startSec": 24.94,
-      "endSec": 25.18,
+      "startSec": 24.52,
+      "endSec": 24.78,
       "confidence": 1.0
     },
     {
       "word": "a",
-      "startSec": 25.22,
-      "endSec": 25.26,
+      "startSec": 24.82,
+      "endSec": 24.86,
       "confidence": 1.0
     },
     {
       "word": "toda",
-      "startSec": 25.38,
-      "endSec": 25.66,
+      "startSec": 25.03,
+      "endSec": 25.22,
       "confidence": 1.0
     },
     {
       "word": "velocidad,",
-      "startSec": 25.72,
-      "endSec": 26.2,
+      "startSec": 25.28,
+      "endSec": 25.78,
       "confidence": 1.0
     },
     {
       "word": "chocando",
-      "startSec": 26.6,
-      "endSec": 26.96,
+      "startSec": 26.09,
+      "endSec": 26.49,
       "confidence": 1.0
     },
     {
       "word": "entre",
-      "startSec": 26.98,
-      "endSec": 27.22,
+      "startSec": 26.51,
+      "endSec": 26.73,
       "confidence": 1.0
     },
     {
       "word": "ellas",
-      "startSec": 27.26,
-      "endSec": 27.52,
+      "startSec": 26.83,
+      "endSec": 27.13,
       "confidence": 1.0
     },
     {
       "word": "como",
-      "startSec": 27.54,
-      "endSec": 27.74,
+      "startSec": 27.16,
+      "endSec": 27.37,
       "confidence": 1.0
     },
     {
       "word": "personas",
-      "startSec": 27.76,
-      "endSec": 28.18,
+      "startSec": 27.39,
+      "endSec": 27.83,
       "confidence": 1.0
     },
     {
       "word": "en",
-      "startSec": 28.22,
-      "endSec": 28.3,
+      "startSec": 27.87,
+      "endSec": 27.95,
       "confidence": 1.0
     },
     {
       "word": "un",
-      "startSec": 28.36,
-      "endSec": 28.46,
+      "startSec": 28.01,
+      "endSec": 28.09,
       "confidence": 1.0
     },
     {
       "word": "concierto",
-      "startSec": 28.5,
-      "endSec": 28.96,
+      "startSec": 28.12,
+      "endSec": 28.58,
       "confidence": 1.0
     },
     {
       "word": "apretado.",
-      "startSec": 29.0,
-      "endSec": 29.52,
+      "startSec": 28.61,
+      "endSec": 29.07,
       "confidence": 1.0
     },
     {
       "word": "Esa",
-      "startSec": 30.16,
-      "endSec": 30.32,
+      "startSec": 29.52,
+      "endSec": 29.73,
       "confidence": 1.0
     },
     {
       "word": "fricción",
-      "startSec": 30.4,
-      "endSec": 30.86,
+      "startSec": 29.79,
+      "endSec": 30.35,
       "confidence": 1.0
     },
     {
       "word": "es",
-      "startSec": 30.9,
-      "endSec": 30.98,
+      "startSec": 30.415,
+      "endSec": 30.54,
       "confidence": 1.0
     },
     {
       "word": "lo",
-      "startSec": 31.0,
-      "endSec": 31.04,
+      "startSec": 30.56,
+      "endSec": 30.6,
       "confidence": 1.0
     },
     {
       "word": "que",
-      "startSec": 31.12,
-      "endSec": 31.2,
+      "startSec": 30.68,
+      "endSec": 30.76,
       "confidence": 1.0
     },
     {
       "word": "genera",
-      "startSec": 31.24,
-      "endSec": 31.54,
+      "startSec": 30.805,
+      "endSec": 31.13,
       "confidence": 1.0
     },
     {
       "word": "calor,",
-      "startSec": 31.56,
-      "endSec": 31.82,
+      "startSec": 31.15,
+      "endSec": 31.43,
       "confidence": 1.0
     },
     {
       "word": "pero",
-      "startSec": 32.46,
-      "endSec": 32.58,
+      "startSec": 32.0,
+      "endSec": 32.13,
       "confidence": 1.0
     },
     {
       "word": "las",
-      "startSec": 32.619,
-      "endSec": 32.74,
+      "startSec": 32.178,
+      "endSec": 32.32,
       "confidence": 1.0
     },
     {
       "word": "ondas",
-      "startSec": 32.78,
-      "endSec": 33.18,
+      "startSec": 32.37,
+      "endSec": 32.76,
       "confidence": 1.0
     },
     {
       "word": "pierden",
-      "startSec": 33.22,
-      "endSec": 33.52,
+      "startSec": 32.8,
+      "endSec": 33.09,
       "confidence": 1.0
     },
     {
       "word": "fuerza",
-      "startSec": 33.64,
-      "endSec": 34.08,
+      "startSec": 33.23,
+      "endSec": 33.58,
       "confidence": 1.0
     },
     {
       "word": "al",
-      "startSec": 34.14,
-      "endSec": 34.2,
+      "startSec": 33.64,
+      "endSec": 33.7,
       "confidence": 1.0
     },
     {
       "word": "entrar",
-      "startSec": 34.24,
-      "endSec": 34.6,
+      "startSec": 33.74,
+      "endSec": 34.05,
       "confidence": 1.0
     },
     {
       "word": "a",
-      "startSec": 34.64,
-      "endSec": 34.66,
+      "startSec": 34.09,
+      "endSec": 34.11,
       "confidence": 1.0
     },
     {
       "word": "la",
-      "startSec": 34.72,
-      "endSec": 34.76,
+      "startSec": 34.16,
+      "endSec": 34.18,
       "confidence": 1.0
     },
     {
       "word": "materia",
-      "startSec": 34.84,
-      "endSec": 35.18,
+      "startSec": 34.25,
+      "endSec": 34.58,
       "confidence": 1.0
     },
     {
       "word": "sólida.",
-      "startSec": 35.32,
-      "endSec": 35.72,
+      "startSec": 34.67,
+      "endSec": 35.05,
       "confidence": 1.0
     },
     {
       "word": "En",
-      "startSec": 36.18,
-      "endSec": 36.24,
+      "startSec": 35.47,
+      "endSec": 35.54,
       "confidence": 1.0
     },
     {
       "word": "alimentos",
-      "startSec": 36.28,
-      "endSec": 36.76,
+      "startSec": 35.58,
+      "endSec": 36.08,
       "confidence": 1.0
     },
     {
       "word": "densos,",
-      "startSec": 36.78,
-      "endSec": 37.2,
+      "startSec": 36.1,
+      "endSec": 36.51,
       "confidence": 1.0
     },
     {
       "word": "apenas",
-      "startSec": 37.62,
-      "endSec": 37.96,
+      "startSec": 36.84,
+      "endSec": 37.32,
       "confidence": 1.0
     },
     {
       "word": "logran",
-      "startSec": 38.0,
-      "endSec": 38.32,
+      "startSec": 37.36,
+      "endSec": 37.59,
       "confidence": 1.0
     },
     {
       "word": "penetrar",
-      "startSec": 38.44,
-      "endSec": 38.94,
+      "startSec": 37.68,
+      "endSec": 38.11,
       "confidence": 1.0
     },
     {
       "word": "de",
-      "startSec": 39.0,
-      "endSec": 39.06,
+      "startSec": 38.17,
+      "endSec": 38.27,
       "confidence": 1.0
     },
     {
       "word": "uno",
-      "startSec": 39.22,
-      "endSec": 39.38,
+      "startSec": 38.48,
+      "endSec": 38.69,
       "confidence": 1.0
     },
     {
       "word": "a",
-      "startSec": 39.42,
-      "endSec": 39.44,
+      "startSec": 38.745,
+      "endSec": 38.8,
       "confidence": 1.0
     },
     {
       "word": "tres",
-      "startSec": 39.54,
-      "endSec": 39.76,
+      "startSec": 38.94,
+      "endSec": 39.12,
       "confidence": 1.0
     },
     {
       "word": "centímetros",
-      "startSec": 39.9,
-      "endSec": 40.6,
+      "startSec": 39.15,
+      "endSec": 39.8,
       "confidence": 1.0
     },
     {
       "word": "antes",
-      "startSec": 40.76,
-      "endSec": 41.0,
+      "startSec": 40.0,
+      "endSec": 40.23,
       "confidence": 1.0
     },
     {
       "word": "de",
-      "startSec": 41.02,
-      "endSec": 41.06,
+      "startSec": 40.26,
+      "endSec": 40.3,
       "confidence": 1.0
     },
     {
       "word": "apagarse",
-      "startSec": 41.1,
-      "endSec": 41.62,
+      "startSec": 40.34,
+      "endSec": 40.81,
       "confidence": 1.0
     },
     {
       "word": "por",
-      "startSec": 41.66,
-      "endSec": 41.76,
+      "startSec": 40.83,
+      "endSec": 40.93,
       "confidence": 1.0
     },
     {
       "word": "completo.",
-      "startSec": 41.84,
-      "endSec": 42.38,
+      "startSec": 40.98,
+      "endSec": 41.43,
       "confidence": 1.0
     },
     {
       "word": "Pero",
-      "startSec": 42.92,
-      "endSec": 43.08,
+      "startSec": 42.02,
+      "endSec": 42.16,
       "confidence": 1.0
     },
     {
       "word": "aquí",
-      "startSec": 43.12,
-      "endSec": 43.42,
+      "startSec": 42.19,
+      "endSec": 42.26,
       "confidence": 1.0
     },
     {
       "word": "viene",
-      "startSec": 43.76,
-      "endSec": 43.92,
+      "startSec": 42.36,
+      "endSec": 42.42,
       "confidence": 1.0
     },
     {
       "word": "el",
-      "startSec": 43.94,
-      "endSec": 44.0,
+      "startSec": 42.42,
+      "endSec": 42.44,
       "confidence": 1.0
     },
     {
       "word": "problema,",
-      "startSec": 44.08,
-      "endSec": 44.48,
+      "startSec": 42.52,
+      "endSec": 42.7,
       "confidence": 1.0
     },
     {
       "word": "el",
-      "startSec": 44.72,
-      "endSec": 44.78,
+      "startSec": 42.81,
+      "endSec": 42.81,
       "confidence": 1.0
     },
     {
       "word": "problema",
-      "startSec": 44.88,
-      "endSec": 45.26,
+      "startSec": 42.82,
+      "endSec": 43.18,
       "confidence": 1.0
     },
     {
       "word": "que",
-      "startSec": 45.34,
-      "endSec": 45.44,
+      "startSec": 43.28,
+      "endSec": 43.42,
       "confidence": 1.0
     },
     {
       "word": "casi",
-      "startSec": 45.48,
-      "endSec": 45.74,
+      "startSec": 43.505,
+      "endSec": 43.9,
       "confidence": 1.0
     },
     {
       "word": "nadie",
-      "startSec": 45.8,
-      "endSec": 46.16,
+      "startSec": 43.96,
+      "endSec": 44.31,
       "confidence": 1.0
     },
     {
       "word": "ve",
-      "startSec": 46.2,
-      "endSec": 46.44,
+      "startSec": 44.35,
+      "endSec": 44.44,
       "confidence": 1.0
     },
     {
       "word": "en",
-      "startSec": 46.48,
-      "endSec": 46.54,
+      "startSec": 44.47,
+      "endSec": 44.53,
       "confidence": 1.0
     },
     {
       "word": "su",
-      "startSec": 46.62,
-      "endSec": 46.68,
+      "startSec": 44.61,
+      "endSec": 44.66,
       "confidence": 1.0
     },
     {
       "word": "cocina:",
-      "startSec": 46.74,
-      "endSec": 47.18,
+      "startSec": 44.72,
+      "endSec": 45.14,
       "confidence": 1.0
     },
     {
       "word": "las",
-      "startSec": 47.76,
-      "endSec": 47.92,
+      "startSec": 45.59,
+      "endSec": 45.75,
       "confidence": 1.0
     },
     {
       "word": "ondas",
-      "startSec": 48.0,
-      "endSec": 48.34,
+      "startSec": 45.83,
+      "endSec": 46.18,
       "confidence": 1.0
     },
     {
       "word": "jamás",
-      "startSec": 48.38,
-      "endSec": 48.66,
+      "startSec": 46.36,
+      "endSec": 46.885,
       "confidence": 1.0
     },
     {
       "word": "tocan",
-      "startSec": 48.68,
-      "endSec": 48.94,
+      "startSec": 46.92,
+      "endSec": 47.22,
       "confidence": 1.0
     },
     {
       "word": "el",
-      "startSec": 48.98,
-      "endSec": 49.04,
+      "startSec": 47.26,
+      "endSec": 47.33,
       "confidence": 1.0
     },
     {
       "word": "centro",
-      "startSec": 49.12,
-      "endSec": 49.44,
+      "startSec": 47.51,
+      "endSec": 47.84,
       "confidence": 1.0
     },
     {
       "word": "de",
-      "startSec": 49.46,
-      "endSec": 49.52,
+      "startSec": 47.86,
+      "endSec": 47.92,
       "confidence": 1.0
     },
     {
       "word": "tu",
-      "startSec": 49.6,
-      "endSec": 49.64,
+      "startSec": 48.0,
+      "endSec": 48.04,
       "confidence": 1.0
     },
     {
       "word": "comida.",
-      "startSec": 49.72,
-      "endSec": 50.08,
+      "startSec": 48.12,
+      "endSec": 48.48,
       "confidence": 1.0
     },
     {
       "word": "Pausa",
-      "startSec": 50.72,
-      "endSec": 51.04,
+      "startSec": 49.13,
+      "endSec": 49.35,
       "confidence": 1.0
     },
     {
       "word": "rápida",
-      "startSec": 51.16,
-      "endSec": 51.68,
+      "startSec": 49.43,
+      "endSec": 49.86,
       "confidence": 1.0
     },
     {
       "word": "antes",
-      "startSec": 51.76,
-      "endSec": 52.0,
+      "startSec": 49.94,
+      "endSec": 50.16,
       "confidence": 1.0
     },
     {
       "word": "de",
-      "startSec": 52.02,
-      "endSec": 52.1,
+      "startSec": 50.18,
+      "endSec": 50.24,
       "confidence": 1.0
     },
     {
       "word": "ver",
-      "startSec": 52.14,
-      "endSec": 52.26,
+      "startSec": 50.29,
+      "endSec": 50.37,
       "confidence": 1.0
     },
     {
       "word": "qué",
-      "startSec": 52.34,
-      "endSec": 52.48,
+      "startSec": 50.44,
+      "endSec": 50.56,
       "confidence": 1.0
     },
     {
       "word": "pasa.",
-      "startSec": 52.52,
-      "endSec": 52.82,
+      "startSec": 50.6,
+      "endSec": 50.82,
       "confidence": 1.0
     },
     {
       "word": "Explicar",
-      "startSec": 53.42,
-      "endSec": 53.96,
+      "startSec": 51.27,
+      "endSec": 51.66,
       "confidence": 1.0
     },
     {
       "word": "termodinámica",
-      "startSec": 54.04,
-      "endSec": 54.88,
+      "startSec": 51.73,
+      "endSec": 52.47,
       "confidence": 1.0
     },
     {
       "word": "con",
-      "startSec": 54.92,
-      "endSec": 55.06,
+      "startSec": 52.5,
+      "endSec": 52.63,
       "confidence": 1.0
     },
     {
       "word": "hambre",
-      "startSec": 55.16,
-      "endSec": 55.4,
+      "startSec": 52.71,
+      "endSec": 52.94,
       "confidence": 1.0
     },
     {
       "word": "cuesta",
-      "startSec": 55.5,
-      "endSec": 55.78,
+      "startSec": 53.04,
+      "endSec": 53.32,
       "confidence": 1.0
     },
     {
       "word": "trabajo,",
-      "startSec": 55.86,
-      "endSec": 56.32,
+      "startSec": 53.41,
+      "endSec": 53.81,
       "confidence": 1.0
     },
     {
       "word": "así",
-      "startSec": 56.72,
-      "endSec": 56.84,
+      "startSec": 54.12,
+      "endSec": 54.28,
       "confidence": 1.0
     },
     {
       "word": "que",
-      "startSec": 56.9,
-      "endSec": 56.98,
+      "startSec": 54.33,
+      "endSec": 54.48,
       "confidence": 1.0
     },
     {
       "word": "un",
-      "startSec": 57.0,
-      "endSec": 57.1,
+      "startSec": 54.5,
+      "endSec": 54.725,
       "confidence": 1.0
     },
     {
       "word": "like",
-      "startSec": 57.14,
-      "endSec": 57.48,
+      "startSec": 54.77,
+      "endSec": 55.07,
       "confidence": 1.0
     },
     {
       "word": "y",
-      "startSec": 57.5,
-      "endSec": 57.54,
+      "startSec": 55.09,
+      "endSec": 55.15,
       "confidence": 1.0
     },
     {
       "word": "seguirme",
-      "startSec": 57.62,
-      "endSec": 58.14,
+      "startSec": 55.24,
+      "endSec": 55.73,
       "confidence": 1.0
     },
     {
       "word": "ayudan",
-      "startSec": 58.22,
-      "endSec": 58.52,
+      "startSec": 55.81,
+      "endSec": 56.15,
       "confidence": 1.0
     },
     {
       "word": "muchísimo.",
-      "startSec": 58.56,
-      "endSec": 59.1,
+      "startSec": 56.19,
+      "endSec": 56.83,
       "confidence": 1.0
     },
     {
       "word": "Ahora",
-      "startSec": 59.64,
-      "endSec": 59.82,
+      "startSec": 57.32,
+      "endSec": 57.51,
       "confidence": 1.0
     },
     {
       "word": "sí,",
-      "startSec": 59.9,
-      "endSec": 60.0,
+      "startSec": 57.58,
+      "endSec": 57.67,
       "confidence": 1.0
     },
     {
       "word": "volvamos",
-      "startSec": 60.38,
-      "endSec": 60.8,
+      "startSec": 57.99,
+      "endSec": 58.38,
       "confidence": 1.0
     },
     {
       "word": "al",
-      "startSec": 60.86,
-      "endSec": 60.96,
+      "startSec": 58.42,
+      "endSec": 58.47,
       "confidence": 1.0
     },
     {
       "word": "burrito.",
-      "startSec": 61.02,
-      "endSec": 61.48,
+      "startSec": 58.53,
+      "endSec": 58.91,
       "confidence": 1.0
     },
     {
       "word": "El",
-      "startSec": 62.14,
-      "endSec": 62.2,
+      "startSec": 59.44,
+      "endSec": 59.5,
       "confidence": 1.0
     },
     {
       "word": "núcleo",
-      "startSec": 62.28,
-      "endSec": 62.68,
+      "startSec": 59.58,
+      "endSec": 59.74,
       "confidence": 1.0
     },
     {
       "word": "de",
-      "startSec": 62.78,
-      "endSec": 62.84,
+      "startSec": 59.84,
+      "endSec": 59.95,
       "confidence": 1.0
     },
     {
       "word": "tu",
-      "startSec": 62.9,
-      "endSec": 62.96,
+      "startSec": 60.02,
+      "endSec": 60.07,
       "confidence": 1.0
     },
     {
       "word": "pechuga",
-      "startSec": 63.04,
-      "endSec": 63.42,
+      "startSec": 60.15,
+      "endSec": 60.51,
       "confidence": 1.0
     },
     {
       "word": "de",
-      "startSec": 63.46,
-      "endSec": 63.52,
+      "startSec": 60.55,
+      "endSec": 60.61,
       "confidence": 1.0
     },
     {
       "word": "pollo",
-      "startSec": 63.64,
-      "endSec": 64.06,
+      "startSec": 60.7,
+      "endSec": 61.18,
       "confidence": 1.0
     },
     {
       "word": "o",
-      "startSec": 64.08,
-      "endSec": 64.14,
+      "startSec": 61.21,
+      "endSec": 61.27,
       "confidence": 1.0
     },
     {
       "word": "de",
-      "startSec": 64.18,
-      "endSec": 64.22,
+      "startSec": 61.31,
+      "endSec": 61.35,
       "confidence": 1.0
     },
     {
       "word": "tu",
-      "startSec": 64.3,
-      "endSec": 64.379,
+      "startSec": 61.41,
+      "endSec": 61.48,
       "confidence": 1.0
     },
     {
       "word": "burrito",
-      "startSec": 64.44,
-      "endSec": 64.9,
+      "startSec": 61.54,
+      "endSec": 61.98,
       "confidence": 1.0
     },
     {
       "word": "se",
-      "startSec": 65.28,
-      "endSec": 65.4,
+      "startSec": 62.26,
+      "endSec": 62.37,
       "confidence": 1.0
     },
     {
       "word": "calienta",
-      "startSec": 65.42,
-      "endSec": 65.86,
+      "startSec": 62.39,
+      "endSec": 62.76,
       "confidence": 1.0
     },
     {
       "word": "por",
-      "startSec": 65.94,
-      "endSec": 66.08,
+      "startSec": 62.86,
+      "endSec": 63.0,
       "confidence": 1.0
     },
     {
       "word": "conducción",
-      "startSec": 66.1,
-      "endSec": 66.68,
+      "startSec": 63.02,
+      "endSec": 63.59,
       "confidence": 1.0
     },
     {
       "word": "térmica",
-      "startSec": 66.72,
-      "endSec": 67.16,
+      "startSec": 63.63,
+      "endSec": 64.02,
       "confidence": 1.0
     },
     {
       "word": "lenta.",
-      "startSec": 67.54,
-      "endSec": 67.92,
+      "startSec": 64.17,
+      "endSec": 64.55,
       "confidence": 1.0
     },
     {
       "word": "El",
-      "startSec": 68.5,
-      "endSec": 68.6,
+      "startSec": 64.975,
+      "endSec": 65.08,
       "confidence": 1.0
     },
     {
       "word": "calor",
-      "startSec": 68.64,
-      "endSec": 68.86,
+      "startSec": 65.13,
+      "endSec": 65.34,
       "confidence": 1.0
     },
     {
       "word": "de",
-      "startSec": 68.9,
-      "endSec": 68.96,
+      "startSec": 65.38,
+      "endSec": 65.44,
       "confidence": 1.0
     },
     {
       "word": "la",
-      "startSec": 69.0,
-      "endSec": 69.04,
+      "startSec": 65.48,
+      "endSec": 65.51,
       "confidence": 1.0
     },
     {
       "word": "superficie",
-      "startSec": 69.12,
-      "endSec": 69.72,
+      "startSec": 65.59,
+      "endSec": 66.21,
       "confidence": 1.0
     },
     {
       "word": "tiene",
-      "startSec": 70.04,
-      "endSec": 70.26,
+      "startSec": 66.29,
+      "endSec": 66.5,
       "confidence": 1.0
     },
     {
       "word": "que",
-      "startSec": 70.28,
-      "endSec": 70.36,
+      "startSec": 66.52,
+      "endSec": 66.6,
       "confidence": 1.0
     },
     {
       "word": "viajar",
-      "startSec": 70.38,
-      "endSec": 70.76,
+      "startSec": 66.62,
+      "endSec": 66.99,
       "confidence": 1.0
     },
     {
       "word": "a",
-      "startSec": 70.8,
-      "endSec": 70.82,
+      "startSec": 67.03,
+      "endSec": 67.05,
       "confidence": 1.0
     },
     {
       "word": "paso",
-      "startSec": 70.94,
-      "endSec": 71.2,
+      "startSec": 67.2,
+      "endSec": 67.5,
       "confidence": 1.0
     },
     {
       "word": "de",
-      "startSec": 71.22,
-      "endSec": 71.28,
+      "startSec": 67.52,
+      "endSec": 67.58,
       "confidence": 1.0
     },
     {
       "word": "tortuga",
-      "startSec": 71.36,
-      "endSec": 72.0,
+      "startSec": 67.65,
+      "endSec": 68.19,
       "confidence": 1.0
     },
     {
       "word": "hacia",
-      "startSec": 72.02,
-      "endSec": 72.4,
+      "startSec": 68.21,
+      "endSec": 68.47,
       "confidence": 1.0
     },
     {
       "word": "adentro.",
-      "startSec": 72.48,
-      "endSec": 72.92,
+      "startSec": 68.48,
+      "endSec": 68.9,
       "confidence": 1.0
     },
     {
       "word": "En",
-      "startSec": 73.62,
-      "endSec": 73.74,
+      "startSec": 69.38,
+      "endSec": 69.47,
       "confidence": 1.0
     },
     {
       "word": "1945,",
-      "startSec": 73.78,
-      "endSec": 75.42,
+      "startSec": 69.51,
+      "endSec": 70.94,
       "confidence": 1.0
     },
     {
       "word": "Percy",
-      "startSec": 75.9,
-      "endSec": 76.1,
+      "startSec": 71.215,
+      "endSec": 71.43,
       "confidence": 1.0
     },
     {
       "word": "Spencer",
-      "startSec": 76.18,
-      "endSec": 76.6,
+      "startSec": 71.515,
+      "endSec": 71.99,
       "confidence": 1.0
     },
     {
       "word": "descubrió",
-      "startSec": 76.64,
-      "endSec": 77.08,
+      "startSec": 72.04,
+      "endSec": 72.52,
       "confidence": 1.0
     },
     {
       "word": "esto",
-      "startSec": 77.16,
-      "endSec": 77.4,
+      "startSec": 72.6,
+      "endSec": 72.9,
       "confidence": 1.0
     },
     {
       "word": "cuando",
-      "startSec": 77.42,
-      "endSec": 77.66,
+      "startSec": 72.92,
+      "endSec": 73.16,
       "confidence": 1.0
     },
     {
       "word": "un",
-      "startSec": 77.72,
-      "endSec": 77.82,
+      "startSec": 73.22,
+      "endSec": 73.27,
       "confidence": 1.0
     },
     {
       "word": "radar",
-      "startSec": 77.9,
-      "endSec": 78.22,
+      "startSec": 73.35,
+      "endSec": 73.62,
       "confidence": 1.0
     },
     {
       "word": "derritió",
-      "startSec": 78.28,
-      "endSec": 78.72,
+      "startSec": 73.69,
+      "endSec": 74.13,
       "confidence": 1.0
     },
     {
       "word": "un",
-      "startSec": 78.76,
-      "endSec": 78.86,
+      "startSec": 74.15,
+      "endSec": 74.24,
       "confidence": 1.0
     },
     {
       "word": "chocolate",
-      "startSec": 78.88,
-      "endSec": 79.36,
+      "startSec": 74.26,
+      "endSec": 74.71,
       "confidence": 1.0
     },
     {
       "word": "en",
-      "startSec": 79.38,
-      "endSec": 79.44,
+      "startSec": 74.71,
+      "endSec": 74.77,
       "confidence": 1.0
     },
     {
       "word": "su",
-      "startSec": 79.5,
-      "endSec": 79.56,
+      "startSec": 74.83,
+      "endSec": 74.89,
       "confidence": 1.0
     },
     {
       "word": "bolsillo,",
-      "startSec": 79.6,
-      "endSec": 80.04,
+      "startSec": 74.935,
+      "endSec": 75.42,
       "confidence": 1.0
     },
     {
       "word": "notando",
-      "startSec": 80.42,
-      "endSec": 80.72,
+      "startSec": 75.725,
+      "endSec": 76.06,
       "confidence": 1.0
     },
     {
       "word": "que",
-      "startSec": 80.78,
-      "endSec": 80.86,
+      "startSec": 76.12,
+      "endSec": 76.21,
       "confidence": 1.0
     },
     {
       "word": "la",
-      "startSec": 80.88,
-      "endSec": 80.94,
+      "startSec": 76.23,
+      "endSec": 76.29,
       "confidence": 1.0
     },
     {
       "word": "energía",
-      "startSec": 80.96,
-      "endSec": 81.46,
+      "startSec": 76.31,
+      "endSec": 76.76,
       "confidence": 1.0
     },
     {
       "word": "solo",
-      "startSec": 81.62,
-      "endSec": 81.84,
+      "startSec": 76.96,
+      "endSec": 77.18,
       "confidence": 1.0
     },
     {
       "word": "penetra",
-      "startSec": 81.94,
-      "endSec": 82.42,
+      "startSec": 77.29,
+      "endSec": 77.67,
       "confidence": 1.0
     },
     {
       "word": "las",
-      "startSec": 82.46,
-      "endSec": 82.62,
+      "startSec": 77.71,
+      "endSec": 77.83,
       "confidence": 1.0
     },
     {
       "word": "capas",
-      "startSec": 82.7,
-      "endSec": 83.0,
+      "startSec": 77.9,
+      "endSec": 78.16,
       "confidence": 1.0
     },
     {
       "word": "externas.",
-      "startSec": 83.04,
-      "endSec": 83.62,
+      "startSec": 78.2,
+      "endSec": 78.77,
       "confidence": 1.0
     },
     {
       "word": "Si",
-      "startSec": 84.16,
-      "endSec": 84.22,
+      "startSec": 79.25,
+      "endSec": 79.32,
       "confidence": 1.0
     },
     {
       "word": "comes",
-      "startSec": 84.28,
-      "endSec": 84.48,
+      "startSec": 79.39,
+      "endSec": 79.62,
       "confidence": 1.0
     },
     {
       "word": "la",
-      "startSec": 84.5,
-      "endSec": 84.56,
+      "startSec": 79.645,
+      "endSec": 79.71,
       "confidence": 1.0
     },
     {
       "word": "comida",
-      "startSec": 84.62,
-      "endSec": 84.98,
+      "startSec": 79.765,
+      "endSec": 80.11,
       "confidence": 1.0
     },
     {
       "word": "recién",
-      "startSec": 85.04,
-      "endSec": 85.34,
+      "startSec": 80.18,
+      "endSec": 80.5,
       "confidence": 1.0
     },
     {
       "word": "sacada,",
-      "startSec": 85.4,
-      "endSec": 85.84,
+      "startSec": 80.55,
+      "endSec": 80.99,
       "confidence": 1.0
     },
     {
       "word": "te",
-      "startSec": 86.02,
-      "endSec": 86.08,
+      "startSec": 81.26,
+      "endSec": 81.325,
       "confidence": 1.0
     },
     {
       "word": "quemas",
-      "startSec": 86.14,
-      "endSec": 86.36,
+      "startSec": 81.405,
+      "endSec": 81.635,
       "confidence": 1.0
     },
     {
       "word": "la",
-      "startSec": 86.4,
-      "endSec": 86.46,
+      "startSec": 81.68,
+      "endSec": 81.74,
       "confidence": 1.0
     },
     {
       "word": "lengua",
-      "startSec": 86.52,
-      "endSec": 86.82,
+      "startSec": 81.8,
+      "endSec": 82.01,
       "confidence": 1.0
     },
     {
       "word": "con",
-      "startSec": 86.9,
-      "endSec": 87.0,
+      "startSec": 82.08,
+      "endSec": 82.2,
       "confidence": 1.0
     },
     {
       "word": "la",
-      "startSec": 87.04,
-      "endSec": 87.08,
+      "startSec": 82.24,
+      "endSec": 82.27,
       "confidence": 1.0
     },
     {
       "word": "orilla",
-      "startSec": 87.14,
-      "endSec": 87.52,
+      "startSec": 82.32,
+      "endSec": 82.76,
       "confidence": 1.0
     },
     {
       "word": "y",
-      "startSec": 87.56,
-      "endSec": 87.58,
+      "startSec": 82.82,
+      "endSec": 82.84,
       "confidence": 1.0
     },
     {
       "word": "masticas",
-      "startSec": 87.66,
-      "endSec": 88.14,
+      "startSec": 82.92,
+      "endSec": 83.47,
       "confidence": 1.0
     },
     {
       "word": "hielo",
-      "startSec": 88.16,
-      "endSec": 88.44,
+      "startSec": 83.5,
+      "endSec": 83.79,
       "confidence": 1.0
     },
     {
       "word": "al",
-      "startSec": 88.48,
-      "endSec": 88.54,
+      "startSec": 83.84,
+      "endSec": 83.9,
       "confidence": 1.0
     },
     {
       "word": "centro.",
-      "startSec": 88.6,
-      "endSec": 88.96,
+      "startSec": 83.96,
+      "endSec": 84.315,
       "confidence": 1.0
     },
     {
       "word": "La",
-      "startSec": 89.6,
-      "endSec": 89.66,
+      "startSec": 84.78,
+      "endSec": 84.84,
       "confidence": 1.0
     },
     {
       "word": "física",
-      "startSec": 89.76,
-      "endSec": 90.16,
+      "startSec": 84.97,
+      "endSec": 85.38,
       "confidence": 1.0
     },
     {
       "word": "te",
-      "startSec": 90.24,
-      "endSec": 90.3,
+      "startSec": 85.48,
+      "endSec": 85.57,
       "confidence": 1.0
     },
     {
       "word": "exige",
-      "startSec": 90.32,
-      "endSec": 90.74,
+      "startSec": 85.6,
+      "endSec": 85.95,
       "confidence": 1.0
     },
     {
       "word": "dejarlo",
-      "startSec": 90.76,
-      "endSec": 91.12,
+      "startSec": 85.97,
+      "endSec": 86.39,
       "confidence": 1.0
     },
     {
       "word": "reposar",
-      "startSec": 91.16,
-      "endSec": 91.62,
+      "startSec": 86.43,
+      "endSec": 86.9,
       "confidence": 1.0
     },
     {
       "word": "un",
-      "startSec": 91.68,
-      "endSec": 91.74,
+      "startSec": 87.05,
+      "endSec": 87.11,
       "confidence": 1.0
     },
     {
       "word": "minuto",
-      "startSec": 91.78,
-      "endSec": 92.24,
+      "startSec": 87.22,
+      "endSec": 87.7,
       "confidence": 1.0
     },
     {
       "word": "para",
-      "startSec": 92.28,
-      "endSec": 92.4,
+      "startSec": 87.74,
+      "endSec": 87.88,
       "confidence": 1.0
     },
     {
       "word": "que",
-      "startSec": 92.48,
-      "endSec": 92.54,
+      "startSec": 87.94,
+      "endSec": 88.0,
       "confidence": 1.0
     },
     {
       "word": "el",
-      "startSec": 92.58,
-      "endSec": 92.62,
+      "startSec": 88.04,
+      "endSec": 88.08,
       "confidence": 1.0
     },
     {
       "word": "calor",
-      "startSec": 92.7,
-      "endSec": 92.96,
+      "startSec": 88.16,
+      "endSec": 88.45,
       "confidence": 1.0
     },
     {
       "word": "camine",
-      "startSec": 93.02,
-      "endSec": 93.32,
+      "startSec": 88.52,
+      "endSec": 88.85,
       "confidence": 1.0
     },
     {
       "word": "solo.",
-      "startSec": 93.42,
-      "endSec": 93.7,
+      "startSec": 88.96,
+      "endSec": 89.24,
       "confidence": 1.0
     },
     {
       "word": "Tu",
-      "startSec": 94.28,
-      "endSec": 94.34,
+      "startSec": 89.83,
+      "endSec": 89.89,
       "confidence": 1.0
     },
     {
       "word": "microondas",
-      "startSec": 94.38,
-      "endSec": 94.98,
+      "startSec": 89.93,
+      "endSec": 90.52,
       "confidence": 1.0
     },
     {
       "word": "no",
-      "startSec": 95.02,
-      "endSec": 95.12,
+      "startSec": 90.64,
+      "endSec": 90.78,
       "confidence": 1.0
     },
     {
       "word": "cocina",
-      "startSec": 95.14,
-      "endSec": 95.58,
+      "startSec": 90.8,
+      "endSec": 91.235,
       "confidence": 1.0
     },
     {
       "word": "de",
-      "startSec": 95.62,
-      "endSec": 95.66,
+      "startSec": 91.28,
+      "endSec": 91.32,
       "confidence": 1.0
     },
     {
       "word": "adentro",
-      "startSec": 95.7,
-      "endSec": 96.08,
+      "startSec": 91.36,
+      "endSec": 91.72,
       "confidence": 1.0
     },
     {
       "word": "hacia",
-      "startSec": 96.1,
-      "endSec": 96.3,
+      "startSec": 91.73,
+      "endSec": 91.89,
       "confidence": 1.0
     },
     {
       "word": "afuera,",
-      "startSec": 96.32,
-      "endSec": 96.92,
+      "startSec": 91.9,
+      "endSec": 92.25,
       "confidence": 1.0
     },
     {
       "word": "solo",
-      "startSec": 97.48,
-      "endSec": 97.68,
+      "startSec": 92.58,
+      "endSec": 92.9,
       "confidence": 1.0
     },
     {
       "word": "calienta",
-      "startSec": 97.7,
-      "endSec": 98.04,
+      "startSec": 92.92,
+      "endSec": 93.28,
       "confidence": 1.0
     },
     {
       "word": "la",
-      "startSec": 98.1,
-      "endSec": 98.14,
+      "startSec": 93.34,
+      "endSec": 93.38,
       "confidence": 1.0
     },
     {
       "word": "orilla",
-      "startSec": 98.2,
-      "endSec": 98.58,
+      "startSec": 93.44,
+      "endSec": 93.86,
       "confidence": 1.0
     },
     {
       "word": "y",
-      "startSec": 98.62,
-      "endSec": 98.66,
+      "startSec": 93.9,
+      "endSec": 93.97,
       "confidence": 1.0
     },
     {
       "word": "espera",
-      "startSec": 98.7,
-      "endSec": 99.0,
+      "startSec": 94.01,
+      "endSec": 94.42,
       "confidence": 1.0
     },
     {
       "word": "que",
-      "startSec": 99.06,
-      "endSec": 99.12,
+      "startSec": 94.47,
+      "endSec": 94.54,
       "confidence": 1.0
     },
     {
       "word": "la",
-      "startSec": 99.14,
-      "endSec": 99.24,
+      "startSec": 94.565,
+      "endSec": 94.67,
       "confidence": 1.0
     },
     {
       "word": "paciencia",
-      "startSec": 99.26,
-      "endSec": 99.76,
+      "startSec": 94.69,
+      "endSec": 95.31,
       "confidence": 1.0
     },
     {
       "word": "haga",
-      "startSec": 99.78,
-      "endSec": 100.0,
+      "startSec": 95.33,
+      "endSec": 95.55,
       "confidence": 1.0
     },
     {
       "word": "el",
-      "startSec": 100.04,
-      "endSec": 100.1,
+      "startSec": 95.58,
+      "endSec": 95.63,
       "confidence": 1.0
     },
     {
       "word": "resto.",
-      "startSec": 100.16,
-      "endSec": 100.46,
+      "startSec": 95.69,
+      "endSec": 96.02,
       "confidence": 1.0
     }
   ]
