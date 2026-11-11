@@ -1,0 +1,21 @@
+// Paleta del estilo «maqueta de juguete a pleno sol»
+export const M = {
+  grass: "#8fd45a",
+  grass2: "#7cc24a",
+  grassDark: "#5fa838",
+  shadow: "#2f4fc4",
+  body: "#f2b01e",
+  wood: "#c98a4e",
+  metal: "#c9ced6",
+  metalDark: "#3a3d44",
+  wall: "#e8dcc6",
+  line: "#1e1b18",
+  text: "#ffffff",
+  fail: "#e5372b",
+  arrow: "#2f6bff",
+  brick: "#d9683a",
+  brickDark: "#b9502a",
+  mortar: "#d8d2c4",
+  clay: "#c9764a",
+  fire: "#ff8a1e",
+} as const;
