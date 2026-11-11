@@ -1,0 +1,1705 @@
+{
+  "source": "audio.mp3",
+  "language": "es",
+  "model": "deepdml/faster-whisper-large-v3-turbo-ct2",
+  "durationSec": 92.865306,
+  "cues": {},
+  "segments": [
+    {
+      "startSec": 0.0,
+      "endSec": 28.78,
+      "text": "¿Para qué sirven los agujeros de los ladrillos? Si lo haces macizo, se te raja. Y no, no son para meterles varilla. Son demasiado chicos para eso. Mezclas barro y agua y llenas un molde. Ya tienes un bloque. Pero está blando, así que lo dejas secar. Pero la orilla se seca primero y se encoge. El centro sigue mojado y el bloque se agrieta. Entonces le haces huecos de lado a lado. El aire entra y seca el centro. Eso es un ladrillo perforado."
+    },
+    {
+      "startSec": 28.78,
+      "endSec": 58.74,
+      "text": "Ahora toca hornearlo. Un horno de ladrillos pasa de los mil grados. Cinco veces más que el de tu cocina. Pero en un bloque macizo el calor tarda en llegar al centro. Con huecos, se cuece parejo y gasta menos combustible. Y aquí viene lo que nadie nota. Si un ladrillo macizo se raja en el horno, se tira entero. Con huecos, la grieta se queda entre dos agujeros. El ladrillo sigue sirviendo. Además, usas menos barro, así que pesa menos. Y el albañil lo levanta cientos de veces al día. Pero falta el muro."
+    },
+    {
+      "startSec": 58.78,
+      "endSec": 73.82,
+      "text": "Pones una capa de mezcla encima un ladrillo y otra capa. Si alguien lo empuja de lado, las hileras se resbalan como naipes. Entonces el albañil golpea el ladrillo y la mezcla sube por los huecos. Al secar, quedan tapones de cemento que atraviesan las hileras."
+    },
+    {
+      "startSec": 73.82,
+      "endSec": 92.48,
+      "text": "Es como clavar dos tablas. Eso se llama llave del mortero. Por eso los ladrillos tienen agujeros, para que el muro se trabe por dentro. Así que los agujeros no le quitan fuerza. Se la dan. Enhorabuena. Has construido un ladrillo perforado. Mándaselo a quien cree que los agujeros son para ahorrar barro."
+    }
+  ],
+  "words": [
+    {
+      "word": "¿Para",
+      "startSec": 0.0,
+      "endSec": 0.32,
+      "confidence": 0.969
+    },
+    {
+      "word": "qué",
+      "startSec": 0.32,
+      "endSec": 0.44,
+      "confidence": 1.0
+    },
+    {
+      "word": "sirven",
+      "startSec": 0.44,
+      "endSec": 0.72,
+      "confidence": 1.0
+    },
+    {
+      "word": "los",
+      "startSec": 0.72,
+      "endSec": 0.88,
+      "confidence": 1.0
+    },
+    {
+      "word": "agujeros",
+      "startSec": 0.88,
+      "endSec": 1.26,
+      "confidence": 1.0
+    },
+    {
+      "word": "de",
+      "startSec": 1.26,
+      "endSec": 1.38,
+      "confidence": 1.0
+    },
+    {
+      "word": "los",
+      "startSec": 1.38,
+      "endSec": 1.5,
+      "confidence": 0.998
+    },
+    {
+      "word": "ladrillos?",
+      "startSec": 1.5,
+      "endSec": 2.0,
+      "confidence": 1.0
+    },
+    {
+      "word": "Si",
+      "startSec": 2.26,
+      "endSec": 2.6,
+      "confidence": 0.999
+    },
+    {
+      "word": "lo",
+      "startSec": 2.6,
+      "endSec": 2.7,
+      "confidence": 1.0
+    },
+    {
+      "word": "haces",
+      "startSec": 2.7,
+      "endSec": 2.96,
+      "confidence": 1.0
+    },
+    {
+      "word": "macizo,",
+      "startSec": 2.96,
+      "endSec": 3.4,
+      "confidence": 1.0
+    },
+    {
+      "word": "se",
+      "startSec": 3.56,
+      "endSec": 3.66,
+      "confidence": 0.999
+    },
+    {
+      "word": "te",
+      "startSec": 3.66,
+      "endSec": 3.82,
+      "confidence": 0.999
+    },
+    {
+      "word": "raja.",
+      "startSec": 3.82,
+      "endSec": 4.12,
+      "confidence": 0.999
+    },
+    {
+      "word": "Y",
+      "startSec": 4.36,
+      "endSec": 4.64,
+      "confidence": 0.999
+    },
+    {
+      "word": "no,",
+      "startSec": 4.64,
+      "endSec": 4.82,
+      "confidence": 1.0
+    },
+    {
+      "word": "no",
+      "startSec": 5.06,
+      "endSec": 5.36,
+      "confidence": 1.0
+    },
+    {
+      "word": "son",
+      "startSec": 5.36,
+      "endSec": 5.52,
+      "confidence": 1.0
+    },
+    {
+      "word": "para",
+      "startSec": 5.52,
+      "endSec": 5.7,
+      "confidence": 1.0
+    },
+    {
+      "word": "meterles",
+      "startSec": 5.7,
+      "endSec": 6.16,
+      "confidence": 0.998
+    },
+    {
+      "word": "varilla.",
+      "startSec": 6.16,
+      "endSec": 6.54,
+      "confidence": 0.999
+    },
+    {
+      "word": "Son",
+      "startSec": 6.82,
+      "endSec": 7.18,
+      "confidence": 1.0
+    },
+    {
+      "word": "demasiado",
+      "startSec": 7.18,
+      "endSec": 7.6,
+      "confidence": 1.0
+    },
+    {
+      "word": "chicos",
+      "startSec": 7.6,
+      "endSec": 7.94,
+      "confidence": 1.0
+    },
+    {
+      "word": "para",
+      "startSec": 7.94,
+      "endSec": 8.22,
+      "confidence": 1.0
+    },
+    {
+      "word": "eso.",
+      "startSec": 8.22,
+      "endSec": 8.5,
+      "confidence": 1.0
+    },
+    {
+      "word": "Mezclas",
+      "startSec": 8.94,
+      "endSec": 9.42,
+      "confidence": 0.999
+    },
+    {
+      "word": "barro",
+      "startSec": 9.42,
+      "endSec": 9.76,
+      "confidence": 0.999
+    },
+    {
+      "word": "y",
+      "startSec": 9.76,
+      "endSec": 9.88,
+      "confidence": 1.0
+    },
+    {
+      "word": "agua",
+      "startSec": 9.88,
+      "endSec": 10.2,
+      "confidence": 1.0
+    },
+    {
+      "word": "y",
+      "startSec": 10.2,
+      "endSec": 10.68,
+      "confidence": 0.836
+    },
+    {
+      "word": "llenas",
+      "startSec": 10.68,
+      "endSec": 10.94,
+      "confidence": 0.999
+    },
+    {
+      "word": "un",
+      "startSec": 10.94,
+      "endSec": 11.1,
+      "confidence": 1.0
+    },
+    {
+      "word": "molde.",
+      "startSec": 11.1,
+      "endSec": 11.48,
+      "confidence": 1.0
+    },
+    {
+      "word": "Ya",
+      "startSec": 11.66,
+      "endSec": 12.06,
+      "confidence": 0.999
+    },
+    {
+      "word": "tienes",
+      "startSec": 12.06,
+      "endSec": 12.34,
+      "confidence": 1.0
+    },
+    {
+      "word": "un",
+      "startSec": 12.34,
+      "endSec": 12.5,
+      "confidence": 1.0
+    },
+    {
+      "word": "bloque.",
+      "startSec": 12.5,
+      "endSec": 12.8,
+      "confidence": 1.0
+    },
+    {
+      "word": "Pero",
+      "startSec": 13.06,
+      "endSec": 13.38,
+      "confidence": 0.999
+    },
+    {
+      "word": "está",
+      "startSec": 13.38,
+      "endSec": 13.58,
+      "confidence": 1.0
+    },
+    {
+      "word": "blando,",
+      "startSec": 13.58,
+      "endSec": 13.96,
+      "confidence": 0.997
+    },
+    {
+      "word": "así",
+      "startSec": 14.24,
+      "endSec": 14.58,
+      "confidence": 1.0
+    },
+    {
+      "word": "que",
+      "startSec": 14.58,
+      "endSec": 14.7,
+      "confidence": 1.0
+    },
+    {
+      "word": "lo",
+      "startSec": 14.7,
+      "endSec": 14.8,
+      "confidence": 1.0
+    },
+    {
+      "word": "dejas",
+      "startSec": 14.8,
+      "endSec": 15.06,
+      "confidence": 0.993
+    },
+    {
+      "word": "secar.",
+      "startSec": 15.06,
+      "endSec": 15.44,
+      "confidence": 1.0
+    },
+    {
+      "word": "Pero",
+      "startSec": 15.64,
+      "endSec": 16.04,
+      "confidence": 1.0
+    },
+    {
+      "word": "la",
+      "startSec": 16.04,
+      "endSec": 16.18,
+      "confidence": 1.0
+    },
+    {
+      "word": "orilla",
+      "startSec": 16.18,
+      "endSec": 16.48,
+      "confidence": 1.0
+    },
+    {
+      "word": "se",
+      "startSec": 16.48,
+      "endSec": 16.66,
+      "confidence": 1.0
+    },
+    {
+      "word": "seca",
+      "startSec": 16.66,
+      "endSec": 16.88,
+      "confidence": 1.0
+    },
+    {
+      "word": "primero",
+      "startSec": 16.88,
+      "endSec": 17.26,
+      "confidence": 1.0
+    },
+    {
+      "word": "y",
+      "startSec": 17.26,
+      "endSec": 17.42,
+      "confidence": 1.0
+    },
+    {
+      "word": "se",
+      "startSec": 17.42,
+      "endSec": 17.54,
+      "confidence": 1.0
+    },
+    {
+      "word": "encoge.",
+      "startSec": 17.54,
+      "endSec": 17.94,
+      "confidence": 0.997
+    },
+    {
+      "word": "El",
+      "startSec": 18.32,
+      "endSec": 18.88,
+      "confidence": 1.0
+    },
+    {
+      "word": "centro",
+      "startSec": 18.88,
+      "endSec": 19.22,
+      "confidence": 1.0
+    },
+    {
+      "word": "sigue",
+      "startSec": 19.22,
+      "endSec": 19.48,
+      "confidence": 1.0
+    },
+    {
+      "word": "mojado",
+      "startSec": 19.48,
+      "endSec": 20.0,
+      "confidence": 1.0
+    },
+    {
+      "word": "y",
+      "startSec": 20.0,
+      "endSec": 20.44,
+      "confidence": 0.995
+    },
+    {
+      "word": "el",
+      "startSec": 20.44,
+      "endSec": 20.56,
+      "confidence": 1.0
+    },
+    {
+      "word": "bloque",
+      "startSec": 20.56,
+      "endSec": 20.8,
+      "confidence": 1.0
+    },
+    {
+      "word": "se",
+      "startSec": 20.8,
+      "endSec": 21.02,
+      "confidence": 1.0
+    },
+    {
+      "word": "agrieta.",
+      "startSec": 21.02,
+      "endSec": 21.48,
+      "confidence": 0.999
+    },
+    {
+      "word": "Entonces",
+      "startSec": 21.86,
+      "endSec": 22.42,
+      "confidence": 1.0
+    },
+    {
+      "word": "le",
+      "startSec": 22.42,
+      "endSec": 22.64,
+      "confidence": 0.998
+    },
+    {
+      "word": "haces",
+      "startSec": 22.64,
+      "endSec": 22.98,
+      "confidence": 1.0
+    },
+    {
+      "word": "huecos",
+      "startSec": 22.98,
+      "endSec": 23.4,
+      "confidence": 1.0
+    },
+    {
+      "word": "de",
+      "startSec": 23.4,
+      "endSec": 23.56,
+      "confidence": 0.999
+    },
+    {
+      "word": "lado",
+      "startSec": 23.56,
+      "endSec": 23.84,
+      "confidence": 1.0
+    },
+    {
+      "word": "a",
+      "startSec": 23.84,
+      "endSec": 23.98,
+      "confidence": 1.0
+    },
+    {
+      "word": "lado.",
+      "startSec": 23.98,
+      "endSec": 24.22,
+      "confidence": 1.0
+    },
+    {
+      "word": "El",
+      "startSec": 24.46,
+      "endSec": 24.86,
+      "confidence": 1.0
+    },
+    {
+      "word": "aire",
+      "startSec": 24.86,
+      "endSec": 25.06,
+      "confidence": 1.0
+    },
+    {
+      "word": "entra",
+      "startSec": 25.06,
+      "endSec": 25.46,
+      "confidence": 1.0
+    },
+    {
+      "word": "y",
+      "startSec": 25.46,
+      "endSec": 25.7,
+      "confidence": 1.0
+    },
+    {
+      "word": "seca",
+      "startSec": 25.7,
+      "endSec": 26.02,
+      "confidence": 1.0
+    },
+    {
+      "word": "el",
+      "startSec": 26.02,
+      "endSec": 26.16,
+      "confidence": 1.0
+    },
+    {
+      "word": "centro.",
+      "startSec": 26.16,
+      "endSec": 26.52,
+      "confidence": 1.0
+    },
+    {
+      "word": "Eso",
+      "startSec": 26.98,
+      "endSec": 27.38,
+      "confidence": 0.996
+    },
+    {
+      "word": "es",
+      "startSec": 27.38,
+      "endSec": 27.64,
+      "confidence": 1.0
+    },
+    {
+      "word": "un",
+      "startSec": 27.64,
+      "endSec": 27.78,
+      "confidence": 1.0
+    },
+    {
+      "word": "ladrillo",
+      "startSec": 27.78,
+      "endSec": 28.22,
+      "confidence": 1.0
+    },
+    {
+      "word": "perforado.",
+      "startSec": 28.22,
+      "endSec": 28.78,
+      "confidence": 1.0
+    },
+    {
+      "word": "Ahora",
+      "startSec": 28.78,
+      "endSec": 29.48,
+      "confidence": 0.983
+    },
+    {
+      "word": "toca",
+      "startSec": 29.48,
+      "endSec": 29.8,
+      "confidence": 1.0
+    },
+    {
+      "word": "hornearlo.",
+      "startSec": 29.8,
+      "endSec": 30.4,
+      "confidence": 0.999
+    },
+    {
+      "word": "Un",
+      "startSec": 30.7,
+      "endSec": 31.04,
+      "confidence": 0.999
+    },
+    {
+      "word": "horno",
+      "startSec": 31.04,
+      "endSec": 31.28,
+      "confidence": 1.0
+    },
+    {
+      "word": "de",
+      "startSec": 31.28,
+      "endSec": 31.4,
+      "confidence": 1.0
+    },
+    {
+      "word": "ladrillos",
+      "startSec": 31.4,
+      "endSec": 31.9,
+      "confidence": 1.0
+    },
+    {
+      "word": "pasa",
+      "startSec": 31.9,
+      "endSec": 32.2,
+      "confidence": 1.0
+    },
+    {
+      "word": "de",
+      "startSec": 32.2,
+      "endSec": 32.34,
+      "confidence": 1.0
+    },
+    {
+      "word": "los",
+      "startSec": 32.34,
+      "endSec": 32.5,
+      "confidence": 1.0
+    },
+    {
+      "word": "mil",
+      "startSec": 32.5,
+      "endSec": 32.7,
+      "confidence": 0.498
+    },
+    {
+      "word": "grados.",
+      "startSec": 32.7,
+      "endSec": 33.22,
+      "confidence": 1.0
+    },
+    {
+      "word": "Cinco",
+      "startSec": 33.42,
+      "endSec": 33.86,
+      "confidence": 0.988
+    },
+    {
+      "word": "veces",
+      "startSec": 33.86,
+      "endSec": 34.12,
+      "confidence": 0.999
+    },
+    {
+      "word": "más",
+      "startSec": 34.12,
+      "endSec": 34.4,
+      "confidence": 1.0
+    },
+    {
+      "word": "que",
+      "startSec": 34.4,
+      "endSec": 34.6,
+      "confidence": 1.0
+    },
+    {
+      "word": "el",
+      "startSec": 34.6,
+      "endSec": 34.7,
+      "confidence": 1.0
+    },
+    {
+      "word": "de",
+      "startSec": 34.7,
+      "endSec": 34.8,
+      "confidence": 1.0
+    },
+    {
+      "word": "tu",
+      "startSec": 34.8,
+      "endSec": 34.92,
+      "confidence": 1.0
+    },
+    {
+      "word": "cocina.",
+      "startSec": 34.92,
+      "endSec": 35.34,
+      "confidence": 1.0
+    },
+    {
+      "word": "Pero",
+      "startSec": 35.6,
+      "endSec": 35.9,
+      "confidence": 1.0
+    },
+    {
+      "word": "en",
+      "startSec": 35.9,
+      "endSec": 36.04,
+      "confidence": 1.0
+    },
+    {
+      "word": "un",
+      "startSec": 36.04,
+      "endSec": 36.14,
+      "confidence": 1.0
+    },
+    {
+      "word": "bloque",
+      "startSec": 36.14,
+      "endSec": 36.4,
+      "confidence": 1.0
+    },
+    {
+      "word": "macizo",
+      "startSec": 36.4,
+      "endSec": 36.88,
+      "confidence": 0.999
+    },
+    {
+      "word": "el",
+      "startSec": 36.88,
+      "endSec": 37.1,
+      "confidence": 0.63
+    },
+    {
+      "word": "calor",
+      "startSec": 37.1,
+      "endSec": 37.4,
+      "confidence": 1.0
+    },
+    {
+      "word": "tarda",
+      "startSec": 37.4,
+      "endSec": 37.74,
+      "confidence": 1.0
+    },
+    {
+      "word": "en",
+      "startSec": 37.74,
+      "endSec": 37.86,
+      "confidence": 1.0
+    },
+    {
+      "word": "llegar",
+      "startSec": 37.86,
+      "endSec": 38.08,
+      "confidence": 1.0
+    },
+    {
+      "word": "al",
+      "startSec": 38.08,
+      "endSec": 38.26,
+      "confidence": 1.0
+    },
+    {
+      "word": "centro.",
+      "startSec": 38.26,
+      "endSec": 38.6,
+      "confidence": 1.0
+    },
+    {
+      "word": "Con",
+      "startSec": 39.02,
+      "endSec": 39.42,
+      "confidence": 1.0
+    },
+    {
+      "word": "huecos,",
+      "startSec": 39.42,
+      "endSec": 39.84,
+      "confidence": 1.0
+    },
+    {
+      "word": "se",
+      "startSec": 39.98,
+      "endSec": 40.18,
+      "confidence": 0.974
+    },
+    {
+      "word": "cuece",
+      "startSec": 40.18,
+      "endSec": 40.36,
+      "confidence": 0.996
+    },
+    {
+      "word": "parejo",
+      "startSec": 40.36,
+      "endSec": 40.76,
+      "confidence": 1.0
+    },
+    {
+      "word": "y",
+      "startSec": 40.76,
+      "endSec": 40.92,
+      "confidence": 1.0
+    },
+    {
+      "word": "gasta",
+      "startSec": 40.92,
+      "endSec": 41.18,
+      "confidence": 1.0
+    },
+    {
+      "word": "menos",
+      "startSec": 41.18,
+      "endSec": 41.44,
+      "confidence": 1.0
+    },
+    {
+      "word": "combustible.",
+      "startSec": 41.44,
+      "endSec": 42.02,
+      "confidence": 1.0
+    },
+    {
+      "word": "Y",
+      "startSec": 42.24,
+      "endSec": 42.52,
+      "confidence": 1.0
+    },
+    {
+      "word": "aquí",
+      "startSec": 42.52,
+      "endSec": 42.68,
+      "confidence": 1.0
+    },
+    {
+      "word": "viene",
+      "startSec": 42.68,
+      "endSec": 42.92,
+      "confidence": 1.0
+    },
+    {
+      "word": "lo",
+      "startSec": 42.92,
+      "endSec": 43.06,
+      "confidence": 1.0
+    },
+    {
+      "word": "que",
+      "startSec": 43.06,
+      "endSec": 43.18,
+      "confidence": 1.0
+    },
+    {
+      "word": "nadie",
+      "startSec": 43.18,
+      "endSec": 43.42,
+      "confidence": 1.0
+    },
+    {
+      "word": "nota.",
+      "startSec": 43.42,
+      "endSec": 43.72,
+      "confidence": 1.0
+    },
+    {
+      "word": "Si",
+      "startSec": 43.96,
+      "endSec": 44.28,
+      "confidence": 1.0
+    },
+    {
+      "word": "un",
+      "startSec": 44.28,
+      "endSec": 44.4,
+      "confidence": 1.0
+    },
+    {
+      "word": "ladrillo",
+      "startSec": 44.4,
+      "endSec": 44.7,
+      "confidence": 1.0
+    },
+    {
+      "word": "macizo",
+      "startSec": 44.7,
+      "endSec": 45.1,
+      "confidence": 1.0
+    },
+    {
+      "word": "se",
+      "startSec": 45.1,
+      "endSec": 45.32,
+      "confidence": 1.0
+    },
+    {
+      "word": "raja",
+      "startSec": 45.32,
+      "endSec": 45.52,
+      "confidence": 0.999
+    },
+    {
+      "word": "en",
+      "startSec": 45.52,
+      "endSec": 45.64,
+      "confidence": 1.0
+    },
+    {
+      "word": "el",
+      "startSec": 45.64,
+      "endSec": 45.72,
+      "confidence": 1.0
+    },
+    {
+      "word": "horno,",
+      "startSec": 45.72,
+      "endSec": 45.98,
+      "confidence": 1.0
+    },
+    {
+      "word": "se",
+      "startSec": 46.08,
+      "endSec": 46.18,
+      "confidence": 1.0
+    },
+    {
+      "word": "tira",
+      "startSec": 46.18,
+      "endSec": 46.4,
+      "confidence": 1.0
+    },
+    {
+      "word": "entero.",
+      "startSec": 46.4,
+      "endSec": 46.76,
+      "confidence": 1.0
+    },
+    {
+      "word": "Con",
+      "startSec": 46.98,
+      "endSec": 47.36,
+      "confidence": 1.0
+    },
+    {
+      "word": "huecos,",
+      "startSec": 47.36,
+      "endSec": 47.76,
+      "confidence": 1.0
+    },
+    {
+      "word": "la",
+      "startSec": 47.92,
+      "endSec": 48.06,
+      "confidence": 1.0
+    },
+    {
+      "word": "grieta",
+      "startSec": 48.06,
+      "endSec": 48.34,
+      "confidence": 1.0
+    },
+    {
+      "word": "se",
+      "startSec": 48.34,
+      "endSec": 48.5,
+      "confidence": 1.0
+    },
+    {
+      "word": "queda",
+      "startSec": 48.5,
+      "endSec": 48.7,
+      "confidence": 1.0
+    },
+    {
+      "word": "entre",
+      "startSec": 48.7,
+      "endSec": 48.9,
+      "confidence": 1.0
+    },
+    {
+      "word": "dos",
+      "startSec": 48.9,
+      "endSec": 49.12,
+      "confidence": 0.999
+    },
+    {
+      "word": "agujeros.",
+      "startSec": 49.12,
+      "endSec": 49.64,
+      "confidence": 1.0
+    },
+    {
+      "word": "El",
+      "startSec": 49.88,
+      "endSec": 50.24,
+      "confidence": 1.0
+    },
+    {
+      "word": "ladrillo",
+      "startSec": 50.24,
+      "endSec": 50.62,
+      "confidence": 1.0
+    },
+    {
+      "word": "sigue",
+      "startSec": 50.62,
+      "endSec": 50.88,
+      "confidence": 1.0
+    },
+    {
+      "word": "sirviendo.",
+      "startSec": 50.88,
+      "endSec": 51.38,
+      "confidence": 0.999
+    },
+    {
+      "word": "Además,",
+      "startSec": 51.9,
+      "endSec": 52.28,
+      "confidence": 1.0
+    },
+    {
+      "word": "usas",
+      "startSec": 52.5,
+      "endSec": 52.94,
+      "confidence": 0.999
+    },
+    {
+      "word": "menos",
+      "startSec": 52.94,
+      "endSec": 53.16,
+      "confidence": 1.0
+    },
+    {
+      "word": "barro,",
+      "startSec": 53.16,
+      "endSec": 53.52,
+      "confidence": 1.0
+    },
+    {
+      "word": "así",
+      "startSec": 53.66,
+      "endSec": 53.8,
+      "confidence": 1.0
+    },
+    {
+      "word": "que",
+      "startSec": 53.8,
+      "endSec": 53.94,
+      "confidence": 1.0
+    },
+    {
+      "word": "pesa",
+      "startSec": 53.94,
+      "endSec": 54.22,
+      "confidence": 1.0
+    },
+    {
+      "word": "menos.",
+      "startSec": 54.22,
+      "endSec": 54.48,
+      "confidence": 1.0
+    },
+    {
+      "word": "Y",
+      "startSec": 54.78,
+      "endSec": 55.12,
+      "confidence": 1.0
+    },
+    {
+      "word": "el",
+      "startSec": 55.12,
+      "endSec": 55.24,
+      "confidence": 1.0
+    },
+    {
+      "word": "albañil",
+      "startSec": 55.24,
+      "endSec": 55.62,
+      "confidence": 1.0
+    },
+    {
+      "word": "lo",
+      "startSec": 55.62,
+      "endSec": 55.74,
+      "confidence": 1.0
+    },
+    {
+      "word": "levanta",
+      "startSec": 55.74,
+      "endSec": 56.14,
+      "confidence": 0.698
+    },
+    {
+      "word": "cientos",
+      "startSec": 56.14,
+      "endSec": 56.5,
+      "confidence": 0.999
+    },
+    {
+      "word": "de",
+      "startSec": 56.5,
+      "endSec": 56.64,
+      "confidence": 1.0
+    },
+    {
+      "word": "veces",
+      "startSec": 56.64,
+      "endSec": 56.86,
+      "confidence": 1.0
+    },
+    {
+      "word": "al",
+      "startSec": 56.86,
+      "endSec": 57.06,
+      "confidence": 1.0
+    },
+    {
+      "word": "día.",
+      "startSec": 57.06,
+      "endSec": 57.28,
+      "confidence": 1.0
+    },
+    {
+      "word": "Pero",
+      "startSec": 57.72,
+      "endSec": 58.08,
+      "confidence": 0.961
+    },
+    {
+      "word": "falta",
+      "startSec": 58.08,
+      "endSec": 58.34,
+      "confidence": 0.998
+    },
+    {
+      "word": "el",
+      "startSec": 58.34,
+      "endSec": 58.48,
+      "confidence": 1.0
+    },
+    {
+      "word": "muro.",
+      "startSec": 58.48,
+      "endSec": 58.74,
+      "confidence": 1.0
+    },
+    {
+      "word": "Pones",
+      "startSec": 58.78,
+      "endSec": 59.36,
+      "confidence": 0.905
+    },
+    {
+      "word": "una",
+      "startSec": 59.36,
+      "endSec": 59.52,
+      "confidence": 1.0
+    },
+    {
+      "word": "capa",
+      "startSec": 59.52,
+      "endSec": 59.76,
+      "confidence": 1.0
+    },
+    {
+      "word": "de",
+      "startSec": 59.76,
+      "endSec": 59.86,
+      "confidence": 1.0
+    },
+    {
+      "word": "mezcla",
+      "startSec": 59.86,
+      "endSec": 60.24,
+      "confidence": 1.0
+    },
+    {
+      "word": "encima",
+      "startSec": 60.24,
+      "endSec": 60.64,
+      "confidence": 0.997
+    },
+    {
+      "word": "un",
+      "startSec": 60.64,
+      "endSec": 60.84,
+      "confidence": 0.864
+    },
+    {
+      "word": "ladrillo",
+      "startSec": 60.84,
+      "endSec": 61.28,
+      "confidence": 1.0
+    },
+    {
+      "word": "y",
+      "startSec": 61.28,
+      "endSec": 61.74,
+      "confidence": 0.986
+    },
+    {
+      "word": "otra",
+      "startSec": 61.74,
+      "endSec": 61.94,
+      "confidence": 1.0
+    },
+    {
+      "word": "capa.",
+      "startSec": 61.94,
+      "endSec": 62.3,
+      "confidence": 1.0
+    },
+    {
+      "word": "Si",
+      "startSec": 62.54,
+      "endSec": 62.8,
+      "confidence": 1.0
+    },
+    {
+      "word": "alguien",
+      "startSec": 62.8,
+      "endSec": 63.06,
+      "confidence": 1.0
+    },
+    {
+      "word": "lo",
+      "startSec": 63.06,
+      "endSec": 63.18,
+      "confidence": 1.0
+    },
+    {
+      "word": "empuja",
+      "startSec": 63.18,
+      "endSec": 63.48,
+      "confidence": 1.0
+    },
+    {
+      "word": "de",
+      "startSec": 63.48,
+      "endSec": 63.6,
+      "confidence": 0.992
+    },
+    {
+      "word": "lado,",
+      "startSec": 63.6,
+      "endSec": 63.84,
+      "confidence": 1.0
+    },
+    {
+      "word": "las",
+      "startSec": 64.22,
+      "endSec": 64.38,
+      "confidence": 1.0
+    },
+    {
+      "word": "hileras",
+      "startSec": 64.38,
+      "endSec": 64.72,
+      "confidence": 1.0
+    },
+    {
+      "word": "se",
+      "startSec": 64.72,
+      "endSec": 64.86,
+      "confidence": 1.0
+    },
+    {
+      "word": "resbalan",
+      "startSec": 64.86,
+      "endSec": 65.32,
+      "confidence": 1.0
+    },
+    {
+      "word": "como",
+      "startSec": 65.32,
+      "endSec": 65.52,
+      "confidence": 1.0
+    },
+    {
+      "word": "naipes.",
+      "startSec": 65.52,
+      "endSec": 65.9,
+      "confidence": 0.995
+    },
+    {
+      "word": "Entonces",
+      "startSec": 66.22,
+      "endSec": 66.8,
+      "confidence": 1.0
+    },
+    {
+      "word": "el",
+      "startSec": 66.8,
+      "endSec": 67.04,
+      "confidence": 0.977
+    },
+    {
+      "word": "albañil",
+      "startSec": 67.04,
+      "endSec": 67.44,
+      "confidence": 1.0
+    },
+    {
+      "word": "golpea",
+      "startSec": 67.44,
+      "endSec": 67.84,
+      "confidence": 1.0
+    },
+    {
+      "word": "el",
+      "startSec": 67.84,
+      "endSec": 67.94,
+      "confidence": 1.0
+    },
+    {
+      "word": "ladrillo",
+      "startSec": 67.94,
+      "endSec": 68.34,
+      "confidence": 1.0
+    },
+    {
+      "word": "y",
+      "startSec": 68.34,
+      "endSec": 68.46,
+      "confidence": 1.0
+    },
+    {
+      "word": "la",
+      "startSec": 68.46,
+      "endSec": 68.56,
+      "confidence": 1.0
+    },
+    {
+      "word": "mezcla",
+      "startSec": 68.56,
+      "endSec": 68.9,
+      "confidence": 1.0
+    },
+    {
+      "word": "sube",
+      "startSec": 68.9,
+      "endSec": 69.18,
+      "confidence": 1.0
+    },
+    {
+      "word": "por",
+      "startSec": 69.18,
+      "endSec": 69.34,
+      "confidence": 1.0
+    },
+    {
+      "word": "los",
+      "startSec": 69.34,
+      "endSec": 69.5,
+      "confidence": 1.0
+    },
+    {
+      "word": "huecos.",
+      "startSec": 69.5,
+      "endSec": 69.86,
+      "confidence": 1.0
+    },
+    {
+      "word": "Al",
+      "startSec": 70.22,
+      "endSec": 70.62,
+      "confidence": 1.0
+    },
+    {
+      "word": "secar,",
+      "startSec": 70.62,
+      "endSec": 71.02,
+      "confidence": 1.0
+    },
+    {
+      "word": "quedan",
+      "startSec": 71.16,
+      "endSec": 71.66,
+      "confidence": 1.0
+    },
+    {
+      "word": "tapones",
+      "startSec": 71.66,
+      "endSec": 72.02,
+      "confidence": 1.0
+    },
+    {
+      "word": "de",
+      "startSec": 72.02,
+      "endSec": 72.16,
+      "confidence": 1.0
+    },
+    {
+      "word": "cemento",
+      "startSec": 72.16,
+      "endSec": 72.58,
+      "confidence": 1.0
+    },
+    {
+      "word": "que",
+      "startSec": 72.58,
+      "endSec": 72.7,
+      "confidence": 1.0
+    },
+    {
+      "word": "atraviesan",
+      "startSec": 72.7,
+      "endSec": 73.2,
+      "confidence": 1.0
+    },
+    {
+      "word": "las",
+      "startSec": 73.2,
+      "endSec": 73.34,
+      "confidence": 1.0
+    },
+    {
+      "word": "hileras.",
+      "startSec": 73.34,
+      "endSec": 73.82,
+      "confidence": 1.0
+    },
+    {
+      "word": "Es",
+      "startSec": 73.82,
+      "endSec": 74.72,
+      "confidence": 0.964
+    },
+    {
+      "word": "como",
+      "startSec": 74.72,
+      "endSec": 74.92,
+      "confidence": 0.999
+    },
+    {
+      "word": "clavar",
+      "startSec": 74.92,
+      "endSec": 75.3,
+      "confidence": 1.0
+    },
+    {
+      "word": "dos",
+      "startSec": 75.3,
+      "endSec": 75.48,
+      "confidence": 0.999
+    },
+    {
+      "word": "tablas.",
+      "startSec": 75.48,
+      "endSec": 75.94,
+      "confidence": 1.0
+    },
+    {
+      "word": "Eso",
+      "startSec": 76.14,
+      "endSec": 76.54,
+      "confidence": 0.999
+    },
+    {
+      "word": "se",
+      "startSec": 76.54,
+      "endSec": 76.68,
+      "confidence": 1.0
+    },
+    {
+      "word": "llama",
+      "startSec": 76.68,
+      "endSec": 76.98,
+      "confidence": 1.0
+    },
+    {
+      "word": "llave",
+      "startSec": 76.98,
+      "endSec": 77.44,
+      "confidence": 0.997
+    },
+    {
+      "word": "del",
+      "startSec": 77.44,
+      "endSec": 77.62,
+      "confidence": 1.0
+    },
+    {
+      "word": "mortero.",
+      "startSec": 77.62,
+      "endSec": 78.14,
+      "confidence": 0.999
+    },
+    {
+      "word": "Por",
+      "startSec": 78.28,
+      "endSec": 78.58,
+      "confidence": 0.999
+    },
+    {
+      "word": "eso",
+      "startSec": 78.58,
+      "endSec": 78.74,
+      "confidence": 1.0
+    },
+    {
+      "word": "los",
+      "startSec": 78.74,
+      "endSec": 78.92,
+      "confidence": 0.999
+    },
+    {
+      "word": "ladrillos",
+      "startSec": 78.92,
+      "endSec": 79.4,
+      "confidence": 1.0
+    },
+    {
+      "word": "tienen",
+      "startSec": 79.4,
+      "endSec": 79.6,
+      "confidence": 1.0
+    },
+    {
+      "word": "agujeros,",
+      "startSec": 79.6,
+      "endSec": 80.22,
+      "confidence": 1.0
+    },
+    {
+      "word": "para",
+      "startSec": 80.36,
+      "endSec": 80.74,
+      "confidence": 1.0
+    },
+    {
+      "word": "que",
+      "startSec": 80.74,
+      "endSec": 80.9,
+      "confidence": 1.0
+    },
+    {
+      "word": "el",
+      "startSec": 80.9,
+      "endSec": 81.02,
+      "confidence": 1.0
+    },
+    {
+      "word": "muro",
+      "startSec": 81.02,
+      "endSec": 81.24,
+      "confidence": 1.0
+    },
+    {
+      "word": "se",
+      "startSec": 81.24,
+      "endSec": 81.4,
+      "confidence": 1.0
+    },
+    {
+      "word": "trabe",
+      "startSec": 81.4,
+      "endSec": 81.66,
+      "confidence": 0.985
+    },
+    {
+      "word": "por",
+      "startSec": 81.66,
+      "endSec": 81.86,
+      "confidence": 1.0
+    },
+    {
+      "word": "dentro.",
+      "startSec": 81.86,
+      "endSec": 82.16,
+      "confidence": 1.0
+    },
+    {
+      "word": "Así",
+      "startSec": 82.42,
+      "endSec": 82.82,
+      "confidence": 1.0
+    },
+    {
+      "word": "que",
+      "startSec": 82.82,
+      "endSec": 82.96,
+      "confidence": 1.0
+    },
+    {
+      "word": "los",
+      "startSec": 82.96,
+      "endSec": 83.12,
+      "confidence": 1.0
+    },
+    {
+      "word": "agujeros",
+      "startSec": 83.12,
+      "endSec": 83.58,
+      "confidence": 1.0
+    },
+    {
+      "word": "no",
+      "startSec": 83.58,
+      "endSec": 83.76,
+      "confidence": 1.0
+    },
+    {
+      "word": "le",
+      "startSec": 83.76,
+      "endSec": 83.86,
+      "confidence": 1.0
+    },
+    {
+      "word": "quitan",
+      "startSec": 83.86,
+      "endSec": 84.14,
+      "confidence": 1.0
+    },
+    {
+      "word": "fuerza.",
+      "startSec": 84.14,
+      "endSec": 84.54,
+      "confidence": 1.0
+    },
+    {
+      "word": "Se",
+      "startSec": 84.76,
+      "endSec": 85.1,
+      "confidence": 0.515
+    },
+    {
+      "word": "la",
+      "startSec": 85.1,
+      "endSec": 85.26,
+      "confidence": 1.0
+    },
+    {
+      "word": "dan.",
+      "startSec": 85.26,
+      "endSec": 85.5,
+      "confidence": 1.0
+    },
+    {
+      "word": "Enhorabuena.",
+      "startSec": 86.08,
+      "endSec": 86.58,
+      "confidence": 0.965
+    },
+    {
+      "word": "Has",
+      "startSec": 86.84,
+      "endSec": 87.18,
+      "confidence": 0.993
+    },
+    {
+      "word": "construido",
+      "startSec": 87.18,
+      "endSec": 87.78,
+      "confidence": 1.0
+    },
+    {
+      "word": "un",
+      "startSec": 87.78,
+      "endSec": 87.98,
+      "confidence": 1.0
+    },
+    {
+      "word": "ladrillo",
+      "startSec": 87.98,
+      "endSec": 88.38,
+      "confidence": 1.0
+    },
+    {
+      "word": "perforado.",
+      "startSec": 88.38,
+      "endSec": 88.96,
+      "confidence": 1.0
+    },
+    {
+      "word": "Mándaselo",
+      "startSec": 89.48,
+      "endSec": 89.98,
+      "confidence": 0.994
+    },
+    {
+      "word": "a",
+      "startSec": 89.98,
+      "endSec": 90.1,
+      "confidence": 1.0
+    },
+    {
+      "word": "quien",
+      "startSec": 90.1,
+      "endSec": 90.26,
+      "confidence": 0.999
+    },
+    {
+      "word": "cree",
+      "startSec": 90.26,
+      "endSec": 90.5,
+      "confidence": 0.999
+    },
+    {
+      "word": "que",
+      "startSec": 90.5,
+      "endSec": 90.66,
+      "confidence": 1.0
+    },
+    {
+      "word": "los",
+      "startSec": 90.66,
+      "endSec": 90.82,
+      "confidence": 1.0
+    },
+    {
+      "word": "agujeros",
+      "startSec": 90.82,
+      "endSec": 91.28,
+      "confidence": 1.0
+    },
+    {
+      "word": "son",
+      "startSec": 91.28,
+      "endSec": 91.5,
+      "confidence": 1.0
+    },
+    {
+      "word": "para",
+      "startSec": 91.5,
+      "endSec": 91.72,
+      "confidence": 1.0
+    },
+    {
+      "word": "ahorrar",
+      "startSec": 91.72,
+      "endSec": 92.1,
+      "confidence": 1.0
+    },
+    {
+      "word": "barro.",
+      "startSec": 92.1,
+      "endSec": 92.48,
+      "confidence": 1.0
+    }
+  ]
+}
