@@ -16,6 +16,9 @@ import { AUDIO_DURATION_SEC as BOILER_DURATION_SEC } from "./videos/boiler/timin
 import { MainScene as Garrafon } from "./videos/garrafon/MainScene";
 import { AUDIO_DURATION_SEC as GARRAFON_DURATION_SEC } from "./videos/garrafon/timing";
 
+import { MainScene as Huevos } from "./videos/huevos/MainScene";
+import { AUDIO_DURATION_SEC as HUEVOS_DURATION_SEC } from "./videos/huevos/timing";
+
 const FPS = 30;
 
 export const RemotionRoot: React.FC = () => {
@@ -65,6 +68,14 @@ export const RemotionRoot: React.FC = () => {
         id="PestanaGarrafon"
         component={Garrafon}
         durationInFrames={Math.ceil(GARRAFON_DURATION_SEC * FPS)}
+        fps={FPS}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="HuevosRefrigerador"
+        component={Huevos}
+        durationInFrames={Math.round(HUEVOS_DURATION_SEC * FPS)}
         fps={FPS}
         width={1080}
         height={1920}
