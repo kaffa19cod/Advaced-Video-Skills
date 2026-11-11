@@ -15,7 +15,7 @@ const MAX_WIDTH = 648; // 60 % del ancho
 const BASE_SIZE = 132;
 const GLYPH = 0.76; // ancho medio de una mayúscula con su espaciado, en em
 
-const display = (word: string) => word.replace(/[.,;:]/g, "").toUpperCase();
+const display = (word: string) => word.replace(/[.,;:]+$/, "").toUpperCase();
 
 // Una sola palabra en pantalla, la que suena en este fotograma
 export const OneWord: React.FC<Props> = ({
