@@ -1,0 +1,1451 @@
+{
+ "source": "audio.mp3",
+ "language": "es",
+ "model": "deepdml/faster-whisper-large-v3-turbo-ct2",
+ "durationSec": 92.003,
+ "cues": {
+  "open": 0.0,
+  "mexico": 3.2,
+  "mexicoWord": 3.54,
+  "noHeat": 4.46,
+  "noShake": 5.18,
+  "heat": 6.7,
+  "three": 7.36,
+  "threeWord": 8.06,
+  "one": 9.14,
+  "bath": 9.94,
+  "since": 10.56,
+  "fifties": 11.2,
+  "wash": 12.74,
+  "warm": 13.8,
+  "pack": 14.9,
+  "cost": 15.72,
+  "costWord": 16.96,
+  "shell": 17.58,
+  "pores": 19.32,
+  "hen": 19.94,
+  "layer": 21.48,
+  "invisible": 22.24,
+  "covers": 23.4,
+  "coversWord": 23.84,
+  "called": 24.5,
+  "cuticle": 25.12,
+  "washIt": 26.22,
+  "takeOff": 27.04,
+  "raincoat": 27.6,
+  "sendOut": 28.76,
+  "rain": 29.34,
+  "missing": 30.0,
+  "decides": 31.34,
+  "two": 32.4,
+  "bacteria": 33.2,
+  "salmonella": 34.08,
+  "onShell": 35.6,
+  "inside": 36.26,
+  "estimate": 37.4,
+  "oneIn": 39.2,
+  "tenK": 39.78,
+  "carries": 40.68,
+  "perCartons": 41.34,
+  "threeHundred": 42.06,
+  "soIn": 43.4,
+  "y2010": 44.08,
+  "fda": 44.9,
+  "rule": 45.86,
+  "seven": 46.6,
+  "degrees": 47.06,
+  "atMost": 48.0,
+  "h36": 48.84,
+  "laying": 50.28,
+  "coldRoad": 50.92,
+  "coldWord": 51.26,
+  "road": 51.94,
+  "threeN": 52.88,
+  "vaccine": 53.74,
+  "uk": 54.12,
+  "y1998": 56.12,
+  "most": 57.82,
+  "hens": 58.72,
+  "vaccinated": 59.42,
+  "against": 60.26,
+  "eu": 61.0,
+  "forbidden": 62.94,
+  "washEggs": 63.4,
+  "catA": 64.42,
+  "then": 65.68,
+  "stays": 66.48,
+  "stayWord": 67.16,
+  "holds": 67.58,
+  "shelf": 68.98,
+  "trap": 69.76,
+  "trapWord": 70.64,
+  "ifCold": 71.2,
+  "coldEgg": 72.04,
+  "heats": 72.48,
+  "sweats": 73.32,
+  "drop": 73.58,
+  "dropWord": 74.62,
+  "bacterias": 75.68,
+  "enter": 76.28,
+  "poresIn": 76.88,
+  "thats": 77.4,
+  "chill": 78.5,
+  "neverOut": 79.14,
+  "out": 79.6,
+  "recap": 80.46,
+  "recapFridge": 83.34,
+  "because": 83.98,
+  "tookOff": 84.94,
+  "raincoat2": 85.46,
+  "andCold": 86.08,
+  "cold2": 86.68,
+  "coat": 87.5,
+  "left": 88.18,
+  "send": 89.04,
+  "keeps": 89.7,
+  "door": 90.78,
+  "end": 91.26
+ },
+ "words": [
+  {
+   "word": "¿Por",
+   "startSec": 0.0,
+   "endSec": 0.58
+  },
+  {
+   "word": "qué",
+   "startSec": 0.58,
+   "endSec": 0.74
+  },
+  {
+   "word": "en",
+   "startSec": 0.74,
+   "endSec": 0.88
+  },
+  {
+   "word": "Estados",
+   "startSec": 0.88,
+   "endSec": 1.12
+  },
+  {
+   "word": "Unidos",
+   "startSec": 1.12,
+   "endSec": 1.54
+  },
+  {
+   "word": "los",
+   "startSec": 1.54,
+   "endSec": 1.82
+  },
+  {
+   "word": "huevos",
+   "startSec": 1.82,
+   "endSec": 2.14
+  },
+  {
+   "word": "van",
+   "startSec": 2.14,
+   "endSec": 2.36
+  },
+  {
+   "word": "al",
+   "startSec": 2.36,
+   "endSec": 2.5
+  },
+  {
+   "word": "refrigerador",
+   "startSec": 2.5,
+   "endSec": 3.2
+  },
+  {
+   "word": "y",
+   "startSec": 3.2,
+   "endSec": 3.44
+  },
+  {
+   "word": "en",
+   "startSec": 3.44,
+   "endSec": 3.54
+  },
+  {
+   "word": "México",
+   "startSec": 3.54,
+   "endSec": 3.86
+  },
+  {
+   "word": "no?",
+   "startSec": 3.86,
+   "endSec": 4.08
+  },
+  {
+   "word": "Y",
+   "startSec": 4.46,
+   "endSec": 4.78
+  },
+  {
+   "word": "no,",
+   "startSec": 4.78,
+   "endSec": 4.98
+  },
+  {
+   "word": "no",
+   "startSec": 5.18,
+   "endSec": 5.56
+  },
+  {
+   "word": "es",
+   "startSec": 5.56,
+   "endSec": 5.7
+  },
+  {
+   "word": "porque",
+   "startSec": 5.7,
+   "endSec": 5.94
+  },
+  {
+   "word": "allá",
+   "startSec": 5.94,
+   "endSec": 6.2
+  },
+  {
+   "word": "haga",
+   "startSec": 6.2,
+   "endSec": 6.46
+  },
+  {
+   "word": "más",
+   "startSec": 6.46,
+   "endSec": 6.7
+  },
+  {
+   "word": "calor.",
+   "startSec": 6.7,
+   "endSec": 7.02
+  },
+  {
+   "word": "Depende",
+   "startSec": 7.36,
+   "endSec": 7.9
+  },
+  {
+   "word": "de",
+   "startSec": 7.9,
+   "endSec": 8.06
+  },
+  {
+   "word": "tres",
+   "startSec": 8.06,
+   "endSec": 8.26
+  },
+  {
+   "word": "cosas.",
+   "startSec": 8.26,
+   "endSec": 8.68
+  },
+  {
+   "word": "Uno,",
+   "startSec": 9.14,
+   "endSec": 9.46
+  },
+  {
+   "word": "el",
+   "startSec": 9.64,
+   "endSec": 9.94
+  },
+  {
+   "word": "baño.",
+   "startSec": 9.94,
+   "endSec": 10.26
+  },
+  {
+   "word": "Desde",
+   "startSec": 10.56,
+   "endSec": 10.82
+  },
+  {
+   "word": "los",
+   "startSec": 10.82,
+   "endSec": 11.0
+  },
+  {
+   "word": "años",
+   "startSec": 11.0,
+   "endSec": 11.2
+  },
+  {
+   "word": "50",
+   "startSec": 11.2,
+   "endSec": 11.7
+  },
+  {
+   "word": "en",
+   "startSec": 11.7,
+   "endSec": 12.04
+  },
+  {
+   "word": "Estados",
+   "startSec": 12.04,
+   "endSec": 12.3
+  },
+  {
+   "word": "Unidos",
+   "startSec": 12.3,
+   "endSec": 12.74
+  },
+  {
+   "word": "lavan",
+   "startSec": 12.74,
+   "endSec": 13.06
+  },
+  {
+   "word": "cada",
+   "startSec": 13.06,
+   "endSec": 13.32
+  },
+  {
+   "word": "huevo",
+   "startSec": 13.32,
+   "endSec": 13.64
+  },
+  {
+   "word": "con",
+   "startSec": 13.64,
+   "endSec": 13.8
+  },
+  {
+   "word": "agua",
+   "startSec": 13.8,
+   "endSec": 14.02
+  },
+  {
+   "word": "tibia",
+   "startSec": 14.02,
+   "endSec": 14.4
+  },
+  {
+   "word": "antes",
+   "startSec": 14.4,
+   "endSec": 14.74
+  },
+  {
+   "word": "de",
+   "startSec": 14.74,
+   "endSec": 14.9
+  },
+  {
+   "word": "empacarlo.",
+   "startSec": 14.9,
+   "endSec": 15.42
+  },
+  {
+   "word": "Pero",
+   "startSec": 15.72,
+   "endSec": 16.1
+  },
+  {
+   "word": "ese",
+   "startSec": 16.1,
+   "endSec": 16.3
+  },
+  {
+   "word": "baño",
+   "startSec": 16.3,
+   "endSec": 16.58
+  },
+  {
+   "word": "tiene",
+   "startSec": 16.58,
+   "endSec": 16.82
+  },
+  {
+   "word": "un",
+   "startSec": 16.82,
+   "endSec": 16.96
+  },
+  {
+   "word": "costo.",
+   "startSec": 16.96,
+   "endSec": 17.36
+  },
+  {
+   "word": "La",
+   "startSec": 17.58,
+   "endSec": 18.12
+  },
+  {
+   "word": "cáscara",
+   "startSec": 18.12,
+   "endSec": 18.52
+  },
+  {
+   "word": "tiene",
+   "startSec": 18.52,
+   "endSec": 18.78
+  },
+  {
+   "word": "miles",
+   "startSec": 18.78,
+   "endSec": 19.12
+  },
+  {
+   "word": "de",
+   "startSec": 19.12,
+   "endSec": 19.32
+  },
+  {
+   "word": "poros.",
+   "startSec": 19.32,
+   "endSec": 19.74
+  },
+  {
+   "word": "Y",
+   "startSec": 19.94,
+   "endSec": 20.36
+  },
+  {
+   "word": "sale",
+   "startSec": 20.36,
+   "endSec": 20.6
+  },
+  {
+   "word": "de",
+   "startSec": 20.6,
+   "endSec": 20.72
+  },
+  {
+   "word": "la",
+   "startSec": 20.72,
+   "endSec": 20.8
+  },
+  {
+   "word": "gallina",
+   "startSec": 20.8,
+   "endSec": 21.16
+  },
+  {
+   "word": "con",
+   "startSec": 21.16,
+   "endSec": 21.32
+  },
+  {
+   "word": "una",
+   "startSec": 21.32,
+   "endSec": 21.48
+  },
+  {
+   "word": "capa",
+   "startSec": 21.48,
+   "endSec": 21.76
+  },
+  {
+   "word": "fina,",
+   "startSec": 21.76,
+   "endSec": 22.1
+  },
+  {
+   "word": "casi",
+   "startSec": 22.24,
+   "endSec": 22.68
+  },
+  {
+   "word": "invisible,",
+   "startSec": 22.68,
+   "endSec": 23.12
+  },
+  {
+   "word": "que",
+   "startSec": 23.4,
+   "endSec": 23.68
+  },
+  {
+   "word": "los",
+   "startSec": 23.68,
+   "endSec": 23.84
+  },
+  {
+   "word": "tapa.",
+   "startSec": 23.84,
+   "endSec": 24.08
+  },
+  {
+   "word": "Se",
+   "startSec": 24.5,
+   "endSec": 24.86
+  },
+  {
+   "word": "llama",
+   "startSec": 24.86,
+   "endSec": 25.12
+  },
+  {
+   "word": "cutícula.",
+   "startSec": 25.12,
+   "endSec": 25.76
+  },
+  {
+   "word": "Lavarla",
+   "startSec": 26.22,
+   "endSec": 26.7
+  },
+  {
+   "word": "es",
+   "startSec": 26.7,
+   "endSec": 26.86
+  },
+  {
+   "word": "como",
+   "startSec": 26.86,
+   "endSec": 27.04
+  },
+  {
+   "word": "quitarle",
+   "startSec": 27.04,
+   "endSec": 27.48
+  },
+  {
+   "word": "el",
+   "startSec": 27.48,
+   "endSec": 27.6
+  },
+  {
+   "word": "impermeable",
+   "startSec": 27.6,
+   "endSec": 28.1
+  },
+  {
+   "word": "a",
+   "startSec": 28.1,
+   "endSec": 28.24
+  },
+  {
+   "word": "alguien",
+   "startSec": 28.24,
+   "endSec": 28.52
+  },
+  {
+   "word": "y",
+   "startSec": 28.52,
+   "endSec": 28.76
+  },
+  {
+   "word": "mandarlo",
+   "startSec": 28.76,
+   "endSec": 29.16
+  },
+  {
+   "word": "a",
+   "startSec": 29.16,
+   "endSec": 29.26
+  },
+  {
+   "word": "la",
+   "startSec": 29.26,
+   "endSec": 29.34
+  },
+  {
+   "word": "lluvia.",
+   "startSec": 29.34,
+   "endSec": 29.68
+  },
+  {
+   "word": "Pero",
+   "startSec": 30.0,
+   "endSec": 30.34
+  },
+  {
+   "word": "falta",
+   "startSec": 30.34,
+   "endSec": 30.68
+  },
+  {
+   "word": "lo",
+   "startSec": 30.68,
+   "endSec": 30.86
+  },
+  {
+   "word": "que",
+   "startSec": 30.86,
+   "endSec": 30.96
+  },
+  {
+   "word": "de",
+   "startSec": 30.96,
+   "endSec": 31.1
+  },
+  {
+   "word": "verdad",
+   "startSec": 31.1,
+   "endSec": 31.34
+  },
+  {
+   "word": "decide.",
+   "startSec": 31.34,
+   "endSec": 31.76
+  },
+  {
+   "word": "Dos,",
+   "startSec": 32.4,
+   "endSec": 32.64
+  },
+  {
+   "word": "la",
+   "startSec": 33.02,
+   "endSec": 33.2
+  },
+  {
+   "word": "bacteria.",
+   "startSec": 33.2,
+   "endSec": 33.64
+  },
+  {
+   "word": "La",
+   "startSec": 34.08,
+   "endSec": 34.42
+  },
+  {
+   "word": "salmonela",
+   "startSec": 34.42,
+   "endSec": 34.92
+  },
+  {
+   "word": "puede",
+   "startSec": 34.92,
+   "endSec": 35.18
+  },
+  {
+   "word": "ir",
+   "startSec": 35.18,
+   "endSec": 35.38
+  },
+  {
+   "word": "en",
+   "startSec": 35.38,
+   "endSec": 35.5
+  },
+  {
+   "word": "la",
+   "startSec": 35.5,
+   "endSec": 35.6
+  },
+  {
+   "word": "cáscara",
+   "startSec": 35.6,
+   "endSec": 36.04
+  },
+  {
+   "word": "o",
+   "startSec": 36.04,
+   "endSec": 36.26
+  },
+  {
+   "word": "dentro",
+   "startSec": 36.26,
+   "endSec": 36.54
+  },
+  {
+   "word": "del",
+   "startSec": 36.54,
+   "endSec": 36.74
+  },
+  {
+   "word": "huevo.",
+   "startSec": 36.74,
+   "endSec": 37.06
+  },
+  {
+   "word": "En",
+   "startSec": 37.4,
+   "endSec": 37.86
+  },
+  {
+   "word": "Estados",
+   "startSec": 37.86,
+   "endSec": 38.06
+  },
+  {
+   "word": "Unidos",
+   "startSec": 38.06,
+   "endSec": 38.44
+  },
+  {
+   "word": "se",
+   "startSec": 38.44,
+   "endSec": 38.66
+  },
+  {
+   "word": "calcula",
+   "startSec": 38.66,
+   "endSec": 39.06
+  },
+  {
+   "word": "que",
+   "startSec": 39.06,
+   "endSec": 39.2
+  },
+  {
+   "word": "uno",
+   "startSec": 39.2,
+   "endSec": 39.42
+  },
+  {
+   "word": "de",
+   "startSec": 39.42,
+   "endSec": 39.56
+  },
+  {
+   "word": "cada",
+   "startSec": 39.56,
+   "endSec": 39.78
+  },
+  {
+   "word": "10.000",
+   "startSec": 39.78,
+   "endSec": 40.22
+  },
+  {
+   "word": "huevos",
+   "startSec": 40.22,
+   "endSec": 40.54
+  },
+  {
+   "word": "la",
+   "startSec": 40.54,
+   "endSec": 40.68
+  },
+  {
+   "word": "trae,",
+   "startSec": 40.68,
+   "endSec": 41.02
+  },
+  {
+   "word": "uno",
+   "startSec": 41.34,
+   "endSec": 41.66
+  },
+  {
+   "word": "por",
+   "startSec": 41.66,
+   "endSec": 41.84
+  },
+  {
+   "word": "cada",
+   "startSec": 41.84,
+   "endSec": 42.06
+  },
+  {
+   "word": "300",
+   "startSec": 42.06,
+   "endSec": 42.46
+  },
+  {
+   "word": "cartones.",
+   "startSec": 42.46,
+   "endSec": 43.04
+  },
+  {
+   "word": "Así",
+   "startSec": 43.4,
+   "endSec": 43.78
+  },
+  {
+   "word": "que",
+   "startSec": 43.78,
+   "endSec": 43.94
+  },
+  {
+   "word": "en",
+   "startSec": 43.94,
+   "endSec": 44.08
+  },
+  {
+   "word": "2010",
+   "startSec": 44.08,
+   "endSec": 44.58
+  },
+  {
+   "word": "la",
+   "startSec": 44.58,
+   "endSec": 44.9
+  },
+  {
+   "word": "FDA",
+   "startSec": 44.9,
+   "endSec": 45.18
+  },
+  {
+   "word": "puso",
+   "startSec": 45.18,
+   "endSec": 45.66
+  },
+  {
+   "word": "una",
+   "startSec": 45.66,
+   "endSec": 45.86
+  },
+  {
+   "word": "regla.",
+   "startSec": 45.86,
+   "endSec": 46.26
+  },
+  {
+   "word": "Siete",
+   "startSec": 46.6,
+   "endSec": 47.06
+  },
+  {
+   "word": "grados",
+   "startSec": 47.06,
+   "endSec": 47.4
+  },
+  {
+   "word": "o",
+   "startSec": 47.4,
+   "endSec": 47.54
+  },
+  {
+   "word": "menos,",
+   "startSec": 47.54,
+   "endSec": 47.8
+  },
+  {
+   "word": "a",
+   "startSec": 48.0,
+   "endSec": 48.38
+  },
+  {
+   "word": "más",
+   "startSec": 48.38,
+   "endSec": 48.5
+  },
+  {
+   "word": "tardar",
+   "startSec": 48.5,
+   "endSec": 48.84
+  },
+  {
+   "word": "36",
+   "startSec": 48.84,
+   "endSec": 49.36
+  },
+  {
+   "word": "horas",
+   "startSec": 49.36,
+   "endSec": 49.7
+  },
+  {
+   "word": "después",
+   "startSec": 49.7,
+   "endSec": 50.04
+  },
+  {
+   "word": "de",
+   "startSec": 50.04,
+   "endSec": 50.2
+  },
+  {
+   "word": "la",
+   "startSec": 50.2,
+   "endSec": 50.28
+  },
+  {
+   "word": "puesta.",
+   "startSec": 50.28,
+   "endSec": 50.66
+  },
+  {
+   "word": "Y",
+   "startSec": 50.92,
+   "endSec": 51.26
+  },
+  {
+   "word": "frío",
+   "startSec": 51.26,
+   "endSec": 51.56
+  },
+  {
+   "word": "todo",
+   "startSec": 51.56,
+   "endSec": 51.8
+  },
+  {
+   "word": "el",
+   "startSec": 51.8,
+   "endSec": 51.94
+  },
+  {
+   "word": "camino.",
+   "startSec": 51.94,
+   "endSec": 52.26
+  },
+  {
+   "word": "Tres,",
+   "startSec": 52.88,
+   "endSec": 53.2
+  },
+  {
+   "word": "la",
+   "startSec": 53.52,
+   "endSec": 53.74
+  },
+  {
+   "word": "vacuna.",
+   "startSec": 53.74,
+   "endSec": 54.12
+  },
+  {
+   "word": "En",
+   "startSec": 54.12,
+   "endSec": 54.96
+  },
+  {
+   "word": "Reino",
+   "startSec": 54.96,
+   "endSec": 55.24
+  },
+  {
+   "word": "Unido,",
+   "startSec": 55.24,
+   "endSec": 55.62
+  },
+  {
+   "word": "desde",
+   "startSec": 55.82,
+   "endSec": 56.12
+  },
+  {
+   "word": "1998,",
+   "startSec": 56.12,
+   "endSec": 57.12
+  },
+  {
+   "word": "la",
+   "startSec": 57.82,
+   "endSec": 58.04
+  },
+  {
+   "word": "mayoría",
+   "startSec": 58.04,
+   "endSec": 58.36
+  },
+  {
+   "word": "de",
+   "startSec": 58.36,
+   "endSec": 58.56
+  },
+  {
+   "word": "las",
+   "startSec": 58.56,
+   "endSec": 58.72
+  },
+  {
+   "word": "gallinas",
+   "startSec": 58.72,
+   "endSec": 59.14
+  },
+  {
+   "word": "se",
+   "startSec": 59.14,
+   "endSec": 59.42
+  },
+  {
+   "word": "vacuna",
+   "startSec": 59.42,
+   "endSec": 59.8
+  },
+  {
+   "word": "contra",
+   "startSec": 59.8,
+   "endSec": 60.08
+  },
+  {
+   "word": "la",
+   "startSec": 60.08,
+   "endSec": 60.26
+  },
+  {
+   "word": "salmonela.",
+   "startSec": 60.26,
+   "endSec": 60.8
+  },
+  {
+   "word": "Y",
+   "startSec": 61.0,
+   "endSec": 61.4
+  },
+  {
+   "word": "en",
+   "startSec": 61.4,
+   "endSec": 61.5
+  },
+  {
+   "word": "la",
+   "startSec": 61.5,
+   "endSec": 61.6
+  },
+  {
+   "word": "Unión",
+   "startSec": 61.6,
+   "endSec": 61.9
+  },
+  {
+   "word": "Europea",
+   "startSec": 61.9,
+   "endSec": 62.46
+  },
+  {
+   "word": "está",
+   "startSec": 62.46,
+   "endSec": 62.94
+  },
+  {
+   "word": "prohibido",
+   "startSec": 62.94,
+   "endSec": 63.4
+  },
+  {
+   "word": "lavar",
+   "startSec": 63.4,
+   "endSec": 63.7
+  },
+  {
+   "word": "los",
+   "startSec": 63.7,
+   "endSec": 63.9
+  },
+  {
+   "word": "huevos",
+   "startSec": 63.9,
+   "endSec": 64.2
+  },
+  {
+   "word": "de",
+   "startSec": 64.2,
+   "endSec": 64.32
+  },
+  {
+   "word": "la",
+   "startSec": 64.32,
+   "endSec": 64.42
+  },
+  {
+   "word": "categoría",
+   "startSec": 64.42,
+   "endSec": 65.02
+  },
+  {
+   "word": "A.",
+   "startSec": 65.02,
+   "endSec": 65.32
+  },
+  {
+   "word": "Entonces",
+   "startSec": 65.68,
+   "endSec": 66.24
+  },
+  {
+   "word": "la",
+   "startSec": 66.24,
+   "endSec": 66.48
+  },
+  {
+   "word": "cutícula",
+   "startSec": 66.48,
+   "endSec": 67.0
+  },
+  {
+   "word": "se",
+   "startSec": 67.0,
+   "endSec": 67.16
+  },
+  {
+   "word": "queda.",
+   "startSec": 67.16,
+   "endSec": 67.42
+  },
+  {
+   "word": "Y",
+   "startSec": 67.58,
+   "endSec": 67.98
+  },
+  {
+   "word": "el",
+   "startSec": 67.98,
+   "endSec": 68.08
+  },
+  {
+   "word": "huevo",
+   "startSec": 68.08,
+   "endSec": 68.34
+  },
+  {
+   "word": "aguanta",
+   "startSec": 68.34,
+   "endSec": 68.74
+  },
+  {
+   "word": "en",
+   "startSec": 68.74,
+   "endSec": 68.88
+  },
+  {
+   "word": "el",
+   "startSec": 68.88,
+   "endSec": 68.98
+  },
+  {
+   "word": "estante.",
+   "startSec": 68.98,
+   "endSec": 69.42
+  },
+  {
+   "word": "Y",
+   "startSec": 69.76,
+   "endSec": 70.02
+  },
+  {
+   "word": "aquí",
+   "startSec": 70.02,
+   "endSec": 70.24
+  },
+  {
+   "word": "está",
+   "startSec": 70.24,
+   "endSec": 70.48
+  },
+  {
+   "word": "la",
+   "startSec": 70.48,
+   "endSec": 70.64
+  },
+  {
+   "word": "trampa.",
+   "startSec": 70.64,
+   "endSec": 70.96
+  },
+  {
+   "word": "Si",
+   "startSec": 71.2,
+   "endSec": 71.6
+  },
+  {
+   "word": "un",
+   "startSec": 71.6,
+   "endSec": 71.78
+  },
+  {
+   "word": "huevo",
+   "startSec": 71.78,
+   "endSec": 72.04
+  },
+  {
+   "word": "frío",
+   "startSec": 72.04,
+   "endSec": 72.32
+  },
+  {
+   "word": "se",
+   "startSec": 72.32,
+   "endSec": 72.48
+  },
+  {
+   "word": "calienta,",
+   "startSec": 72.48,
+   "endSec": 73.0
+  },
+  {
+   "word": "suda.",
+   "startSec": 73.32,
+   "endSec": 73.58
+  },
+  {
+   "word": "Y",
+   "startSec": 73.58,
+   "endSec": 74.38
+  },
+  {
+   "word": "esa",
+   "startSec": 74.38,
+   "endSec": 74.62
+  },
+  {
+   "word": "gota",
+   "startSec": 74.62,
+   "endSec": 74.98
+  },
+  {
+   "word": "ayuda",
+   "startSec": 74.98,
+   "endSec": 75.36
+  },
+  {
+   "word": "a",
+   "startSec": 75.36,
+   "endSec": 75.54
+  },
+  {
+   "word": "las",
+   "startSec": 75.54,
+   "endSec": 75.68
+  },
+  {
+   "word": "bacterias",
+   "startSec": 75.68,
+   "endSec": 76.16
+  },
+  {
+   "word": "a",
+   "startSec": 76.16,
+   "endSec": 76.28
+  },
+  {
+   "word": "entrar",
+   "startSec": 76.28,
+   "endSec": 76.48
+  },
+  {
+   "word": "por",
+   "startSec": 76.48,
+   "endSec": 76.7
+  },
+  {
+   "word": "los",
+   "startSec": 76.7,
+   "endSec": 76.88
+  },
+  {
+   "word": "poros.",
+   "startSec": 76.88,
+   "endSec": 77.28
+  },
+  {
+   "word": "Por",
+   "startSec": 77.4,
+   "endSec": 77.84
+  },
+  {
+   "word": "eso,",
+   "startSec": 77.84,
+   "endSec": 78.1
+  },
+  {
+   "word": "si",
+   "startSec": 78.26,
+   "endSec": 78.4
+  },
+  {
+   "word": "lo",
+   "startSec": 78.4,
+   "endSec": 78.5
+  },
+  {
+   "word": "enfrías,",
+   "startSec": 78.5,
+   "endSec": 78.96
+  },
+  {
+   "word": "ya",
+   "startSec": 79.14,
+   "endSec": 79.38
+  },
+  {
+   "word": "no",
+   "startSec": 79.38,
+   "endSec": 79.48
+  },
+  {
+   "word": "lo",
+   "startSec": 79.48,
+   "endSec": 79.6
+  },
+  {
+   "word": "sacas.",
+   "startSec": 79.6,
+   "endSec": 80.04
+  },
+  {
+   "word": "Entonces,",
+   "startSec": 80.46,
+   "endSec": 80.94
+  },
+  {
+   "word": "¿por",
+   "startSec": 81.2,
+   "endSec": 81.62
+  },
+  {
+   "word": "qué",
+   "startSec": 81.62,
+   "endSec": 81.74
+  },
+  {
+   "word": "en",
+   "startSec": 81.74,
+   "endSec": 81.86
+  },
+  {
+   "word": "Estados",
+   "startSec": 81.86,
+   "endSec": 82.1
+  },
+  {
+   "word": "Unidos",
+   "startSec": 82.1,
+   "endSec": 82.46
+  },
+  {
+   "word": "los",
+   "startSec": 82.46,
+   "endSec": 82.72
+  },
+  {
+   "word": "huevos",
+   "startSec": 82.72,
+   "endSec": 83.04
+  },
+  {
+   "word": "van",
+   "startSec": 83.04,
+   "endSec": 83.2
+  },
+  {
+   "word": "al",
+   "startSec": 83.2,
+   "endSec": 83.34
+  },
+  {
+   "word": "refrigerador?",
+   "startSec": 83.34,
+   "endSec": 83.98
+  },
+  {
+   "word": "Porque",
+   "startSec": 83.98,
+   "endSec": 84.76
+  },
+  {
+   "word": "les",
+   "startSec": 84.76,
+   "endSec": 84.94
+  },
+  {
+   "word": "quitaron",
+   "startSec": 84.94,
+   "endSec": 85.36
+  },
+  {
+   "word": "el",
+   "startSec": 85.36,
+   "endSec": 85.46
+  },
+  {
+   "word": "impermeable",
+   "startSec": 85.46,
+   "endSec": 86.08
+  },
+  {
+   "word": "y",
+   "startSec": 86.08,
+   "endSec": 86.54
+  },
+  {
+   "word": "el",
+   "startSec": 86.54,
+   "endSec": 86.68
+  },
+  {
+   "word": "frío",
+   "startSec": 86.68,
+   "endSec": 86.96
+  },
+  {
+   "word": "es",
+   "startSec": 86.96,
+   "endSec": 87.14
+  },
+  {
+   "word": "el",
+   "startSec": 87.14,
+   "endSec": 87.28
+  },
+  {
+   "word": "único",
+   "startSec": 87.28,
+   "endSec": 87.5
+  },
+  {
+   "word": "abrigo",
+   "startSec": 87.5,
+   "endSec": 87.92
+  },
+  {
+   "word": "que",
+   "startSec": 87.92,
+   "endSec": 88.02
+  },
+  {
+   "word": "les",
+   "startSec": 88.02,
+   "endSec": 88.18
+  },
+  {
+   "word": "queda.",
+   "startSec": 88.18,
+   "endSec": 88.46
+  },
+  {
+   "word": "Mándaselo",
+   "startSec": 89.04,
+   "endSec": 89.46
+  },
+  {
+   "word": "a",
+   "startSec": 89.46,
+   "endSec": 89.6
+  },
+  {
+   "word": "quien",
+   "startSec": 89.6,
+   "endSec": 89.7
+  },
+  {
+   "word": "guarda",
+   "startSec": 89.7,
+   "endSec": 90.08
+  },
+  {
+   "word": "los",
+   "startSec": 90.08,
+   "endSec": 90.24
+  },
+  {
+   "word": "huevos",
+   "startSec": 90.24,
+   "endSec": 90.54
+  },
+  {
+   "word": "en",
+   "startSec": 90.54,
+   "endSec": 90.68
+  },
+  {
+   "word": "la",
+   "startSec": 90.68,
+   "endSec": 90.78
+  },
+  {
+   "word": "puerta",
+   "startSec": 90.78,
+   "endSec": 91.06
+  },
+  {
+   "word": "del",
+   "startSec": 91.06,
+   "endSec": 91.26
+  },
+  {
+   "word": "refri.",
+   "startSec": 91.26,
+   "endSec": 91.62
+  }
+ ]
+}
