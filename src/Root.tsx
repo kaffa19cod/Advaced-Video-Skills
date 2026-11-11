@@ -16,6 +16,9 @@ import { AUDIO_DURATION_SEC as BOILER_DURATION_SEC } from "./videos/boiler/timin
 import { MainScene as Garrafon } from "./videos/garrafon/MainScene";
 import { AUDIO_DURATION_SEC as GARRAFON_DURATION_SEC } from "./videos/garrafon/timing";
 
+import { MainScene as Tortuga } from "./videos/tortuga/MainScene";
+import { AUDIO_DURATION_SEC as TORTUGA_DURATION_SEC } from "./videos/tortuga/timing";
+
 const FPS = 30;
 
 export const RemotionRoot: React.FC = () => {
@@ -65,6 +68,14 @@ export const RemotionRoot: React.FC = () => {
         id="PestanaGarrafon"
         component={Garrafon}
         durationInFrames={Math.ceil(GARRAFON_DURATION_SEC * FPS)}
+        fps={FPS}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="TortugaFernanda"
+        component={Tortuga}
+        durationInFrames={Math.ceil(TORTUGA_DURATION_SEC * FPS)}
         fps={FPS}
         width={1080}
         height={1920}

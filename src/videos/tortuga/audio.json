@@ -1,0 +1,1623 @@
+{
+  "source": "audio.mp3",
+  "language": "es",
+  "model": "deepdml/faster-whisper-large-v3-turbo-ct2",
+  "durationSec": 98.507755,
+  "cues": {
+    "open": 0.0,
+    "n113": 1.16,
+    "roca": 4.16,
+    "quieta": 6.08,
+    "isla": 8.98,
+    "volcan": 12.14,
+    "lava": 13.02,
+    "y1906": 14.2,
+    "explorador": 16.18,
+    "sube": 17.7,
+    "encuentra": 19.72,
+    "macho": 20.58,
+    "caparazon": 22.2,
+    "silla": 23.76,
+    "llevan": 24.92,
+    "museo": 26.48,
+    "seis": 27.54,
+    "hundiera": 29.4,
+    "titanic": 29.86,
+    "despues": 30.7,
+    "nada": 31.52,
+    "ni": 32.46,
+    "lavaCubre": 34.02,
+    "una": 35.44,
+    "otra": 35.88,
+    "libros": 36.62,
+    "extinta": 39.02,
+    "pero": 39.82,
+    "algo": 41.32,
+    "y2019": 42.0,
+    "guardaparques": 43.8,
+    "machetes": 45.8,
+    "arbustos": 46.68,
+    "mueve": 48.62,
+    "hembra": 49.62,
+    "pequena": 50.98,
+    "cincuenta": 52.62,
+    "fernanda": 54.14,
+    "yNo": 55.4,
+    "no": 55.92,
+    "flotando": 57.06,
+    "muchos": 59.68,
+    "sangre": 60.52,
+    "genoma": 63.94,
+    "comparan": 65.46,
+    "n1906b": 67.38,
+    "llave": 68.92,
+    "cerradura": 70.9,
+    "gira": 73.36,
+    "linaje": 73.96,
+    "trece": 76.78,
+    "hoy": 78.46,
+    "crianza": 80.26,
+    "unica": 82.56,
+    "peroVolcan": 84.98,
+    "huellas": 86.74,
+    "dos": 88.6,
+    "entonces": 89.74,
+    "arriba": 91.8,
+    "mordiendo": 92.58,
+    "siglo": 94.16,
+    "porque": 96.76
+  },
+  "segments": [
+    {
+      "startSec": 0.0,
+      "endSec": 27.54,
+      "text": "Esta tortuga llevaba 113 años extinta y seguía viva. Parecía una roca más, quieta entre cactus, en la ladera de un volcán. Es la isla Fernandina, en Galápagos, y ese volcán sigue escupiendo lava. En 1906, un explorador llamado Rollo Beck sube por la Roca Negra. Encuentra un macho gigante, con el caparazón levantado como una silla de montar. Se lo llevan disecado a un museo de California."
+    },
+    {
+      "startSec": 27.54,
+      "endSec": 55.4,
+      "text": "6 años antes de que se hundiera el Titanic. Después, nada. Ni una tortuga más. La lava cubre la isla una y otra vez. Así que la especie entra en los libros como extinta. Pero el volcán guardaba algo. En 2019, unos guardaparques suben abriéndose paso con machetes. Entre los arbustos, algo se mueve despacio. Es una hembra. Pequeña, pero con más de 50 años encima. La llaman Fernanda."
+    },
+    {
+      "startSec": 55.4,
+      "endSec": 78.46,
+      "text": "Y no. No llegó flotando desde otra isla, como sospechaban muchos. Lo demuestra su sangre, y aquí viene lo mejor. Leen su genoma completo y lo comparan con el del macho disecado de 1906. Es como probar una llave nueva en una cerradura de hace un siglo. Y la llave gira. Son del mismo linaje y distintos de los otros 13 linajes de Galápagos."
+    },
+    {
+      "startSec": 78.46,
+      "endSec": 89.74,
+      "text": "Hoy Fernanda vive en un centro de crianza en la isla Santa Cruz. Es la única de su especie que conocemos. Pero en el volcán aparecieron huellas y excrementos de al menos dos tortugas más."
+    },
+    {
+      "startSec": 89.74,
+      "endSec": 98.06,
+      "text": "Entonces, alguien sigue ahí arriba, mordiendo cactus. Durante un siglo nadie subió a buscarla. Porque en los libros."
+    }
+  ],
+  "words": [
+    {
+      "word": "Esta",
+      "startSec": 0.0,
+      "endSec": 0.36,
+      "confidence": 0.944
+    },
+    {
+      "word": "tortuga",
+      "startSec": 0.36,
+      "endSec": 0.78,
+      "confidence": 1.0
+    },
+    {
+      "word": "llevaba",
+      "startSec": 0.78,
+      "endSec": 1.16,
+      "confidence": 1.0
+    },
+    {
+      "word": "113",
+      "startSec": 1.16,
+      "endSec": 1.74,
+      "confidence": 0.997
+    },
+    {
+      "word": "años",
+      "startSec": 1.74,
+      "endSec": 2.08,
+      "confidence": 1.0
+    },
+    {
+      "word": "extinta",
+      "startSec": 2.08,
+      "endSec": 2.62,
+      "confidence": 1.0
+    },
+    {
+      "word": "y",
+      "startSec": 2.62,
+      "endSec": 3.16,
+      "confidence": 0.781
+    },
+    {
+      "word": "seguía",
+      "startSec": 3.16,
+      "endSec": 3.52,
+      "confidence": 1.0
+    },
+    {
+      "word": "viva.",
+      "startSec": 3.52,
+      "endSec": 3.84,
+      "confidence": 1.0
+    },
+    {
+      "word": "Parecía",
+      "startSec": 4.16,
+      "endSec": 4.78,
+      "confidence": 0.999
+    },
+    {
+      "word": "una",
+      "startSec": 4.78,
+      "endSec": 4.96,
+      "confidence": 1.0
+    },
+    {
+      "word": "roca",
+      "startSec": 4.96,
+      "endSec": 5.22,
+      "confidence": 1.0
+    },
+    {
+      "word": "más,",
+      "startSec": 5.22,
+      "endSec": 5.58,
+      "confidence": 0.997
+    },
+    {
+      "word": "quieta",
+      "startSec": 6.08,
+      "endSec": 6.42,
+      "confidence": 1.0
+    },
+    {
+      "word": "entre",
+      "startSec": 6.42,
+      "endSec": 6.58,
+      "confidence": 1.0
+    },
+    {
+      "word": "cactus,",
+      "startSec": 6.58,
+      "endSec": 7.0,
+      "confidence": 0.993
+    },
+    {
+      "word": "en",
+      "startSec": 7.36,
+      "endSec": 7.64,
+      "confidence": 1.0
+    },
+    {
+      "word": "la",
+      "startSec": 7.64,
+      "endSec": 7.74,
+      "confidence": 1.0
+    },
+    {
+      "word": "ladera",
+      "startSec": 7.74,
+      "endSec": 8.04,
+      "confidence": 0.999
+    },
+    {
+      "word": "de",
+      "startSec": 8.04,
+      "endSec": 8.16,
+      "confidence": 1.0
+    },
+    {
+      "word": "un",
+      "startSec": 8.16,
+      "endSec": 8.28,
+      "confidence": 1.0
+    },
+    {
+      "word": "volcán.",
+      "startSec": 8.28,
+      "endSec": 8.72,
+      "confidence": 1.0
+    },
+    {
+      "word": "Es",
+      "startSec": 8.98,
+      "endSec": 9.38,
+      "confidence": 1.0
+    },
+    {
+      "word": "la",
+      "startSec": 9.38,
+      "endSec": 9.52,
+      "confidence": 1.0
+    },
+    {
+      "word": "isla",
+      "startSec": 9.52,
+      "endSec": 9.78,
+      "confidence": 0.787
+    },
+    {
+      "word": "Fernandina,",
+      "startSec": 9.78,
+      "endSec": 10.44,
+      "confidence": 0.961
+    },
+    {
+      "word": "en",
+      "startSec": 10.6,
+      "endSec": 10.94,
+      "confidence": 0.999
+    },
+    {
+      "word": "Galápagos,",
+      "startSec": 10.94,
+      "endSec": 11.54,
+      "confidence": 0.998
+    },
+    {
+      "word": "y",
+      "startSec": 11.62,
+      "endSec": 12.14,
+      "confidence": 1.0
+    },
+    {
+      "word": "ese",
+      "startSec": 12.14,
+      "endSec": 12.32,
+      "confidence": 1.0
+    },
+    {
+      "word": "volcán",
+      "startSec": 12.32,
+      "endSec": 12.7,
+      "confidence": 1.0
+    },
+    {
+      "word": "sigue",
+      "startSec": 12.7,
+      "endSec": 13.02,
+      "confidence": 1.0
+    },
+    {
+      "word": "escupiendo",
+      "startSec": 13.02,
+      "endSec": 13.54,
+      "confidence": 1.0
+    },
+    {
+      "word": "lava.",
+      "startSec": 13.54,
+      "endSec": 13.82,
+      "confidence": 1.0
+    },
+    {
+      "word": "En",
+      "startSec": 14.2,
+      "endSec": 14.56,
+      "confidence": 1.0
+    },
+    {
+      "word": "1906,",
+      "startSec": 14.56,
+      "endSec": 15.54,
+      "confidence": 0.999
+    },
+    {
+      "word": "un",
+      "startSec": 15.8,
+      "endSec": 16.18,
+      "confidence": 1.0
+    },
+    {
+      "word": "explorador",
+      "startSec": 16.18,
+      "endSec": 16.74,
+      "confidence": 1.0
+    },
+    {
+      "word": "llamado",
+      "startSec": 16.74,
+      "endSec": 17.1,
+      "confidence": 1.0
+    },
+    {
+      "word": "Rollo",
+      "startSec": 17.1,
+      "endSec": 17.44,
+      "confidence": 0.888
+    },
+    {
+      "word": "Beck",
+      "startSec": 17.44,
+      "endSec": 17.7,
+      "confidence": 0.824
+    },
+    {
+      "word": "sube",
+      "startSec": 17.7,
+      "endSec": 18.32,
+      "confidence": 0.997
+    },
+    {
+      "word": "por",
+      "startSec": 18.32,
+      "endSec": 18.5,
+      "confidence": 1.0
+    },
+    {
+      "word": "la",
+      "startSec": 18.5,
+      "endSec": 18.62,
+      "confidence": 0.999
+    },
+    {
+      "word": "Roca",
+      "startSec": 18.62,
+      "endSec": 18.88,
+      "confidence": 0.755
+    },
+    {
+      "word": "Negra.",
+      "startSec": 18.88,
+      "endSec": 19.26,
+      "confidence": 0.999
+    },
+    {
+      "word": "Encuentra",
+      "startSec": 19.72,
+      "endSec": 20.4,
+      "confidence": 0.999
+    },
+    {
+      "word": "un",
+      "startSec": 20.4,
+      "endSec": 20.58,
+      "confidence": 0.894
+    },
+    {
+      "word": "macho",
+      "startSec": 20.58,
+      "endSec": 20.94,
+      "confidence": 1.0
+    },
+    {
+      "word": "gigante,",
+      "startSec": 20.94,
+      "endSec": 21.46,
+      "confidence": 1.0
+    },
+    {
+      "word": "con",
+      "startSec": 21.7,
+      "endSec": 22.08,
+      "confidence": 1.0
+    },
+    {
+      "word": "el",
+      "startSec": 22.08,
+      "endSec": 22.2,
+      "confidence": 1.0
+    },
+    {
+      "word": "caparazón",
+      "startSec": 22.2,
+      "endSec": 22.7,
+      "confidence": 0.999
+    },
+    {
+      "word": "levantado",
+      "startSec": 22.7,
+      "endSec": 23.28,
+      "confidence": 1.0
+    },
+    {
+      "word": "como",
+      "startSec": 23.28,
+      "endSec": 23.52,
+      "confidence": 1.0
+    },
+    {
+      "word": "una",
+      "startSec": 23.52,
+      "endSec": 23.76,
+      "confidence": 1.0
+    },
+    {
+      "word": "silla",
+      "startSec": 23.76,
+      "endSec": 24.06,
+      "confidence": 1.0
+    },
+    {
+      "word": "de",
+      "startSec": 24.06,
+      "endSec": 24.18,
+      "confidence": 1.0
+    },
+    {
+      "word": "montar.",
+      "startSec": 24.18,
+      "endSec": 24.64,
+      "confidence": 1.0
+    },
+    {
+      "word": "Se",
+      "startSec": 24.92,
+      "endSec": 25.24,
+      "confidence": 1.0
+    },
+    {
+      "word": "lo",
+      "startSec": 25.24,
+      "endSec": 25.36,
+      "confidence": 1.0
+    },
+    {
+      "word": "llevan",
+      "startSec": 25.36,
+      "endSec": 25.62,
+      "confidence": 0.999
+    },
+    {
+      "word": "disecado",
+      "startSec": 25.62,
+      "endSec": 26.18,
+      "confidence": 0.999
+    },
+    {
+      "word": "a",
+      "startSec": 26.18,
+      "endSec": 26.34,
+      "confidence": 1.0
+    },
+    {
+      "word": "un",
+      "startSec": 26.34,
+      "endSec": 26.48,
+      "confidence": 1.0
+    },
+    {
+      "word": "museo",
+      "startSec": 26.48,
+      "endSec": 26.9,
+      "confidence": 0.995
+    },
+    {
+      "word": "de",
+      "startSec": 26.9,
+      "endSec": 27.0,
+      "confidence": 1.0
+    },
+    {
+      "word": "California.",
+      "startSec": 27.0,
+      "endSec": 27.54,
+      "confidence": 0.998
+    },
+    {
+      "word": "6",
+      "startSec": 27.54,
+      "endSec": 28.3,
+      "confidence": 0.132
+    },
+    {
+      "word": "años",
+      "startSec": 28.3,
+      "endSec": 28.62,
+      "confidence": 0.999
+    },
+    {
+      "word": "antes",
+      "startSec": 28.62,
+      "endSec": 28.96,
+      "confidence": 0.998
+    },
+    {
+      "word": "de",
+      "startSec": 28.96,
+      "endSec": 29.14,
+      "confidence": 0.999
+    },
+    {
+      "word": "que",
+      "startSec": 29.14,
+      "endSec": 29.26,
+      "confidence": 1.0
+    },
+    {
+      "word": "se",
+      "startSec": 29.26,
+      "endSec": 29.4,
+      "confidence": 1.0
+    },
+    {
+      "word": "hundiera",
+      "startSec": 29.4,
+      "endSec": 29.74,
+      "confidence": 1.0
+    },
+    {
+      "word": "el",
+      "startSec": 29.74,
+      "endSec": 29.86,
+      "confidence": 0.999
+    },
+    {
+      "word": "Titanic.",
+      "startSec": 29.86,
+      "endSec": 30.22,
+      "confidence": 0.98
+    },
+    {
+      "word": "Después,",
+      "startSec": 30.7,
+      "endSec": 31.18,
+      "confidence": 0.998
+    },
+    {
+      "word": "nada.",
+      "startSec": 31.52,
+      "endSec": 32.08,
+      "confidence": 0.999
+    },
+    {
+      "word": "Ni",
+      "startSec": 32.46,
+      "endSec": 32.78,
+      "confidence": 0.999
+    },
+    {
+      "word": "una",
+      "startSec": 32.78,
+      "endSec": 33.0,
+      "confidence": 1.0
+    },
+    {
+      "word": "tortuga",
+      "startSec": 33.0,
+      "endSec": 33.42,
+      "confidence": 1.0
+    },
+    {
+      "word": "más.",
+      "startSec": 33.42,
+      "endSec": 33.74,
+      "confidence": 1.0
+    },
+    {
+      "word": "La",
+      "startSec": 34.02,
+      "endSec": 34.38,
+      "confidence": 1.0
+    },
+    {
+      "word": "lava",
+      "startSec": 34.38,
+      "endSec": 34.64,
+      "confidence": 0.999
+    },
+    {
+      "word": "cubre",
+      "startSec": 34.64,
+      "endSec": 34.98,
+      "confidence": 1.0
+    },
+    {
+      "word": "la",
+      "startSec": 34.98,
+      "endSec": 35.12,
+      "confidence": 1.0
+    },
+    {
+      "word": "isla",
+      "startSec": 35.12,
+      "endSec": 35.44,
+      "confidence": 1.0
+    },
+    {
+      "word": "una",
+      "startSec": 35.44,
+      "endSec": 35.72,
+      "confidence": 1.0
+    },
+    {
+      "word": "y",
+      "startSec": 35.72,
+      "endSec": 35.88,
+      "confidence": 1.0
+    },
+    {
+      "word": "otra",
+      "startSec": 35.88,
+      "endSec": 36.08,
+      "confidence": 1.0
+    },
+    {
+      "word": "vez.",
+      "startSec": 36.08,
+      "endSec": 36.36,
+      "confidence": 1.0
+    },
+    {
+      "word": "Así",
+      "startSec": 36.62,
+      "endSec": 37.12,
+      "confidence": 1.0
+    },
+    {
+      "word": "que",
+      "startSec": 37.12,
+      "endSec": 37.26,
+      "confidence": 1.0
+    },
+    {
+      "word": "la",
+      "startSec": 37.26,
+      "endSec": 37.38,
+      "confidence": 1.0
+    },
+    {
+      "word": "especie",
+      "startSec": 37.38,
+      "endSec": 37.78,
+      "confidence": 1.0
+    },
+    {
+      "word": "entra",
+      "startSec": 37.78,
+      "endSec": 38.12,
+      "confidence": 1.0
+    },
+    {
+      "word": "en",
+      "startSec": 38.12,
+      "endSec": 38.26,
+      "confidence": 1.0
+    },
+    {
+      "word": "los",
+      "startSec": 38.26,
+      "endSec": 38.42,
+      "confidence": 1.0
+    },
+    {
+      "word": "libros",
+      "startSec": 38.42,
+      "endSec": 38.78,
+      "confidence": 1.0
+    },
+    {
+      "word": "como",
+      "startSec": 38.78,
+      "endSec": 39.02,
+      "confidence": 1.0
+    },
+    {
+      "word": "extinta.",
+      "startSec": 39.02,
+      "endSec": 39.6,
+      "confidence": 0.999
+    },
+    {
+      "word": "Pero",
+      "startSec": 39.82,
+      "endSec": 40.32,
+      "confidence": 0.999
+    },
+    {
+      "word": "el",
+      "startSec": 40.32,
+      "endSec": 40.44,
+      "confidence": 1.0
+    },
+    {
+      "word": "volcán",
+      "startSec": 40.44,
+      "endSec": 40.86,
+      "confidence": 1.0
+    },
+    {
+      "word": "guardaba",
+      "startSec": 40.86,
+      "endSec": 41.32,
+      "confidence": 1.0
+    },
+    {
+      "word": "algo.",
+      "startSec": 41.32,
+      "endSec": 41.66,
+      "confidence": 1.0
+    },
+    {
+      "word": "En",
+      "startSec": 42.0,
+      "endSec": 42.24,
+      "confidence": 0.999
+    },
+    {
+      "word": "2019,",
+      "startSec": 42.24,
+      "endSec": 42.94,
+      "confidence": 0.999
+    },
+    {
+      "word": "unos",
+      "startSec": 43.38,
+      "endSec": 43.8,
+      "confidence": 1.0
+    },
+    {
+      "word": "guardaparques",
+      "startSec": 43.8,
+      "endSec": 44.46,
+      "confidence": 1.0
+    },
+    {
+      "word": "suben",
+      "startSec": 44.46,
+      "endSec": 44.82,
+      "confidence": 1.0
+    },
+    {
+      "word": "abriéndose",
+      "startSec": 44.82,
+      "endSec": 45.32,
+      "confidence": 0.999
+    },
+    {
+      "word": "paso",
+      "startSec": 45.32,
+      "endSec": 45.6,
+      "confidence": 1.0
+    },
+    {
+      "word": "con",
+      "startSec": 45.6,
+      "endSec": 45.8,
+      "confidence": 1.0
+    },
+    {
+      "word": "machetes.",
+      "startSec": 45.8,
+      "endSec": 46.28,
+      "confidence": 0.999
+    },
+    {
+      "word": "Entre",
+      "startSec": 46.68,
+      "endSec": 47.04,
+      "confidence": 0.999
+    },
+    {
+      "word": "los",
+      "startSec": 47.04,
+      "endSec": 47.24,
+      "confidence": 1.0
+    },
+    {
+      "word": "arbustos,",
+      "startSec": 47.24,
+      "endSec": 47.82,
+      "confidence": 1.0
+    },
+    {
+      "word": "algo",
+      "startSec": 47.94,
+      "endSec": 48.44,
+      "confidence": 1.0
+    },
+    {
+      "word": "se",
+      "startSec": 48.44,
+      "endSec": 48.62,
+      "confidence": 1.0
+    },
+    {
+      "word": "mueve",
+      "startSec": 48.62,
+      "endSec": 48.86,
+      "confidence": 1.0
+    },
+    {
+      "word": "despacio.",
+      "startSec": 48.86,
+      "endSec": 49.4,
+      "confidence": 0.999
+    },
+    {
+      "word": "Es",
+      "startSec": 49.62,
+      "endSec": 50.06,
+      "confidence": 0.999
+    },
+    {
+      "word": "una",
+      "startSec": 50.06,
+      "endSec": 50.26,
+      "confidence": 1.0
+    },
+    {
+      "word": "hembra.",
+      "startSec": 50.26,
+      "endSec": 50.62,
+      "confidence": 0.999
+    },
+    {
+      "word": "Pequeña,",
+      "startSec": 50.98,
+      "endSec": 51.58,
+      "confidence": 0.999
+    },
+    {
+      "word": "pero",
+      "startSec": 51.78,
+      "endSec": 52.1,
+      "confidence": 1.0
+    },
+    {
+      "word": "con",
+      "startSec": 52.1,
+      "endSec": 52.3,
+      "confidence": 1.0
+    },
+    {
+      "word": "más",
+      "startSec": 52.3,
+      "endSec": 52.5,
+      "confidence": 1.0
+    },
+    {
+      "word": "de",
+      "startSec": 52.5,
+      "endSec": 52.62,
+      "confidence": 1.0
+    },
+    {
+      "word": "50",
+      "startSec": 52.62,
+      "endSec": 52.92,
+      "confidence": 0.999
+    },
+    {
+      "word": "años",
+      "startSec": 52.92,
+      "endSec": 53.4,
+      "confidence": 1.0
+    },
+    {
+      "word": "encima.",
+      "startSec": 53.4,
+      "endSec": 53.82,
+      "confidence": 1.0
+    },
+    {
+      "word": "La",
+      "startSec": 54.14,
+      "endSec": 54.52,
+      "confidence": 0.999
+    },
+    {
+      "word": "llaman",
+      "startSec": 54.52,
+      "endSec": 54.84,
+      "confidence": 1.0
+    },
+    {
+      "word": "Fernanda.",
+      "startSec": 54.84,
+      "endSec": 55.4,
+      "confidence": 0.999
+    },
+    {
+      "word": "Y",
+      "startSec": 55.4,
+      "endSec": 55.92,
+      "confidence": 0.976
+    },
+    {
+      "word": "no.",
+      "startSec": 55.92,
+      "endSec": 56.12,
+      "confidence": 1.0
+    },
+    {
+      "word": "No",
+      "startSec": 56.32,
+      "endSec": 56.8,
+      "confidence": 1.0
+    },
+    {
+      "word": "llegó",
+      "startSec": 56.8,
+      "endSec": 57.06,
+      "confidence": 1.0
+    },
+    {
+      "word": "flotando",
+      "startSec": 57.06,
+      "endSec": 57.54,
+      "confidence": 1.0
+    },
+    {
+      "word": "desde",
+      "startSec": 57.54,
+      "endSec": 57.78,
+      "confidence": 1.0
+    },
+    {
+      "word": "otra",
+      "startSec": 57.78,
+      "endSec": 58.1,
+      "confidence": 1.0
+    },
+    {
+      "word": "isla,",
+      "startSec": 58.1,
+      "endSec": 58.48,
+      "confidence": 1.0
+    },
+    {
+      "word": "como",
+      "startSec": 58.76,
+      "endSec": 59.06,
+      "confidence": 1.0
+    },
+    {
+      "word": "sospechaban",
+      "startSec": 59.06,
+      "endSec": 59.68,
+      "confidence": 1.0
+    },
+    {
+      "word": "muchos.",
+      "startSec": 59.68,
+      "endSec": 60.0,
+      "confidence": 1.0
+    },
+    {
+      "word": "Lo",
+      "startSec": 60.52,
+      "endSec": 60.88,
+      "confidence": 1.0
+    },
+    {
+      "word": "demuestra",
+      "startSec": 60.88,
+      "endSec": 61.32,
+      "confidence": 1.0
+    },
+    {
+      "word": "su",
+      "startSec": 61.32,
+      "endSec": 61.48,
+      "confidence": 1.0
+    },
+    {
+      "word": "sangre,",
+      "startSec": 61.48,
+      "endSec": 61.84,
+      "confidence": 1.0
+    },
+    {
+      "word": "y",
+      "startSec": 62.02,
+      "endSec": 62.36,
+      "confidence": 1.0
+    },
+    {
+      "word": "aquí",
+      "startSec": 62.36,
+      "endSec": 62.58,
+      "confidence": 1.0
+    },
+    {
+      "word": "viene",
+      "startSec": 62.58,
+      "endSec": 62.86,
+      "confidence": 1.0
+    },
+    {
+      "word": "lo",
+      "startSec": 62.86,
+      "endSec": 63.0,
+      "confidence": 1.0
+    },
+    {
+      "word": "mejor.",
+      "startSec": 63.0,
+      "endSec": 63.32,
+      "confidence": 1.0
+    },
+    {
+      "word": "Leen",
+      "startSec": 63.94,
+      "endSec": 64.16,
+      "confidence": 0.967
+    },
+    {
+      "word": "su",
+      "startSec": 64.16,
+      "endSec": 64.32,
+      "confidence": 1.0
+    },
+    {
+      "word": "genoma",
+      "startSec": 64.32,
+      "endSec": 64.66,
+      "confidence": 1.0
+    },
+    {
+      "word": "completo",
+      "startSec": 64.66,
+      "endSec": 65.14,
+      "confidence": 1.0
+    },
+    {
+      "word": "y",
+      "startSec": 65.14,
+      "endSec": 65.36,
+      "confidence": 1.0
+    },
+    {
+      "word": "lo",
+      "startSec": 65.36,
+      "endSec": 65.46,
+      "confidence": 1.0
+    },
+    {
+      "word": "comparan",
+      "startSec": 65.46,
+      "endSec": 65.92,
+      "confidence": 1.0
+    },
+    {
+      "word": "con",
+      "startSec": 65.92,
+      "endSec": 66.06,
+      "confidence": 1.0
+    },
+    {
+      "word": "el",
+      "startSec": 66.06,
+      "endSec": 66.2,
+      "confidence": 1.0
+    },
+    {
+      "word": "del",
+      "startSec": 66.2,
+      "endSec": 66.34,
+      "confidence": 1.0
+    },
+    {
+      "word": "macho",
+      "startSec": 66.34,
+      "endSec": 66.68,
+      "confidence": 0.961
+    },
+    {
+      "word": "disecado",
+      "startSec": 66.68,
+      "endSec": 67.22,
+      "confidence": 0.999
+    },
+    {
+      "word": "de",
+      "startSec": 67.22,
+      "endSec": 67.38,
+      "confidence": 1.0
+    },
+    {
+      "word": "1906.",
+      "startSec": 67.38,
+      "endSec": 68.46,
+      "confidence": 0.997
+    },
+    {
+      "word": "Es",
+      "startSec": 68.92,
+      "endSec": 69.3,
+      "confidence": 1.0
+    },
+    {
+      "word": "como",
+      "startSec": 69.3,
+      "endSec": 69.5,
+      "confidence": 1.0
+    },
+    {
+      "word": "probar",
+      "startSec": 69.5,
+      "endSec": 69.84,
+      "confidence": 1.0
+    },
+    {
+      "word": "una",
+      "startSec": 69.84,
+      "endSec": 70.0,
+      "confidence": 1.0
+    },
+    {
+      "word": "llave",
+      "startSec": 70.0,
+      "endSec": 70.24,
+      "confidence": 1.0
+    },
+    {
+      "word": "nueva",
+      "startSec": 70.24,
+      "endSec": 70.54,
+      "confidence": 1.0
+    },
+    {
+      "word": "en",
+      "startSec": 70.54,
+      "endSec": 70.74,
+      "confidence": 1.0
+    },
+    {
+      "word": "una",
+      "startSec": 70.74,
+      "endSec": 70.9,
+      "confidence": 1.0
+    },
+    {
+      "word": "cerradura",
+      "startSec": 70.9,
+      "endSec": 71.38,
+      "confidence": 0.999
+    },
+    {
+      "word": "de",
+      "startSec": 71.38,
+      "endSec": 71.54,
+      "confidence": 1.0
+    },
+    {
+      "word": "hace",
+      "startSec": 71.54,
+      "endSec": 71.76,
+      "confidence": 1.0
+    },
+    {
+      "word": "un",
+      "startSec": 71.76,
+      "endSec": 71.94,
+      "confidence": 1.0
+    },
+    {
+      "word": "siglo.",
+      "startSec": 71.94,
+      "endSec": 72.3,
+      "confidence": 1.0
+    },
+    {
+      "word": "Y",
+      "startSec": 72.56,
+      "endSec": 72.98,
+      "confidence": 1.0
+    },
+    {
+      "word": "la",
+      "startSec": 72.98,
+      "endSec": 73.08,
+      "confidence": 1.0
+    },
+    {
+      "word": "llave",
+      "startSec": 73.08,
+      "endSec": 73.36,
+      "confidence": 1.0
+    },
+    {
+      "word": "gira.",
+      "startSec": 73.36,
+      "endSec": 73.72,
+      "confidence": 1.0
+    },
+    {
+      "word": "Son",
+      "startSec": 73.96,
+      "endSec": 74.42,
+      "confidence": 1.0
+    },
+    {
+      "word": "del",
+      "startSec": 74.42,
+      "endSec": 74.58,
+      "confidence": 1.0
+    },
+    {
+      "word": "mismo",
+      "startSec": 74.58,
+      "endSec": 74.86,
+      "confidence": 1.0
+    },
+    {
+      "word": "linaje",
+      "startSec": 74.86,
+      "endSec": 75.34,
+      "confidence": 1.0
+    },
+    {
+      "word": "y",
+      "startSec": 75.34,
+      "endSec": 75.74,
+      "confidence": 0.934
+    },
+    {
+      "word": "distintos",
+      "startSec": 75.74,
+      "endSec": 76.16,
+      "confidence": 1.0
+    },
+    {
+      "word": "de",
+      "startSec": 76.16,
+      "endSec": 76.38,
+      "confidence": 1.0
+    },
+    {
+      "word": "los",
+      "startSec": 76.38,
+      "endSec": 76.52,
+      "confidence": 1.0
+    },
+    {
+      "word": "otros",
+      "startSec": 76.52,
+      "endSec": 76.78,
+      "confidence": 1.0
+    },
+    {
+      "word": "13",
+      "startSec": 76.78,
+      "endSec": 77.14,
+      "confidence": 0.457
+    },
+    {
+      "word": "linajes",
+      "startSec": 77.14,
+      "endSec": 77.68,
+      "confidence": 1.0
+    },
+    {
+      "word": "de",
+      "startSec": 77.68,
+      "endSec": 77.8,
+      "confidence": 1.0
+    },
+    {
+      "word": "Galápagos.",
+      "startSec": 77.8,
+      "endSec": 78.46,
+      "confidence": 0.996
+    },
+    {
+      "word": "Hoy",
+      "startSec": 78.46,
+      "endSec": 79.26,
+      "confidence": 0.982
+    },
+    {
+      "word": "Fernanda",
+      "startSec": 79.26,
+      "endSec": 79.74,
+      "confidence": 0.998
+    },
+    {
+      "word": "vive",
+      "startSec": 79.74,
+      "endSec": 79.96,
+      "confidence": 1.0
+    },
+    {
+      "word": "en",
+      "startSec": 79.96,
+      "endSec": 80.14,
+      "confidence": 1.0
+    },
+    {
+      "word": "un",
+      "startSec": 80.14,
+      "endSec": 80.26,
+      "confidence": 1.0
+    },
+    {
+      "word": "centro",
+      "startSec": 80.26,
+      "endSec": 80.54,
+      "confidence": 1.0
+    },
+    {
+      "word": "de",
+      "startSec": 80.54,
+      "endSec": 80.68,
+      "confidence": 0.999
+    },
+    {
+      "word": "crianza",
+      "startSec": 80.68,
+      "endSec": 81.14,
+      "confidence": 1.0
+    },
+    {
+      "word": "en",
+      "startSec": 81.14,
+      "endSec": 81.34,
+      "confidence": 0.983
+    },
+    {
+      "word": "la",
+      "startSec": 81.34,
+      "endSec": 81.44,
+      "confidence": 1.0
+    },
+    {
+      "word": "isla",
+      "startSec": 81.44,
+      "endSec": 81.74,
+      "confidence": 0.912
+    },
+    {
+      "word": "Santa",
+      "startSec": 81.74,
+      "endSec": 81.96,
+      "confidence": 0.999
+    },
+    {
+      "word": "Cruz.",
+      "startSec": 81.96,
+      "endSec": 82.3,
+      "confidence": 1.0
+    },
+    {
+      "word": "Es",
+      "startSec": 82.56,
+      "endSec": 82.96,
+      "confidence": 1.0
+    },
+    {
+      "word": "la",
+      "startSec": 82.96,
+      "endSec": 83.08,
+      "confidence": 1.0
+    },
+    {
+      "word": "única",
+      "startSec": 83.08,
+      "endSec": 83.36,
+      "confidence": 1.0
+    },
+    {
+      "word": "de",
+      "startSec": 83.36,
+      "endSec": 83.52,
+      "confidence": 1.0
+    },
+    {
+      "word": "su",
+      "startSec": 83.52,
+      "endSec": 83.66,
+      "confidence": 1.0
+    },
+    {
+      "word": "especie",
+      "startSec": 83.66,
+      "endSec": 84.0,
+      "confidence": 1.0
+    },
+    {
+      "word": "que",
+      "startSec": 84.0,
+      "endSec": 84.18,
+      "confidence": 0.999
+    },
+    {
+      "word": "conocemos.",
+      "startSec": 84.18,
+      "endSec": 84.78,
+      "confidence": 1.0
+    },
+    {
+      "word": "Pero",
+      "startSec": 84.98,
+      "endSec": 85.44,
+      "confidence": 1.0
+    },
+    {
+      "word": "en",
+      "startSec": 85.44,
+      "endSec": 85.58,
+      "confidence": 1.0
+    },
+    {
+      "word": "el",
+      "startSec": 85.58,
+      "endSec": 85.68,
+      "confidence": 1.0
+    },
+    {
+      "word": "volcán",
+      "startSec": 85.68,
+      "endSec": 86.08,
+      "confidence": 1.0
+    },
+    {
+      "word": "aparecieron",
+      "startSec": 86.08,
+      "endSec": 86.74,
+      "confidence": 1.0
+    },
+    {
+      "word": "huellas",
+      "startSec": 86.74,
+      "endSec": 87.2,
+      "confidence": 1.0
+    },
+    {
+      "word": "y",
+      "startSec": 87.2,
+      "endSec": 87.34,
+      "confidence": 1.0
+    },
+    {
+      "word": "excrementos",
+      "startSec": 87.34,
+      "endSec": 88.04,
+      "confidence": 1.0
+    },
+    {
+      "word": "de",
+      "startSec": 88.04,
+      "endSec": 88.22,
+      "confidence": 1.0
+    },
+    {
+      "word": "al",
+      "startSec": 88.22,
+      "endSec": 88.34,
+      "confidence": 1.0
+    },
+    {
+      "word": "menos",
+      "startSec": 88.34,
+      "endSec": 88.6,
+      "confidence": 1.0
+    },
+    {
+      "word": "dos",
+      "startSec": 88.6,
+      "endSec": 88.9,
+      "confidence": 0.998
+    },
+    {
+      "word": "tortugas",
+      "startSec": 88.9,
+      "endSec": 89.48,
+      "confidence": 1.0
+    },
+    {
+      "word": "más.",
+      "startSec": 89.48,
+      "endSec": 89.74,
+      "confidence": 1.0
+    },
+    {
+      "word": "Entonces,",
+      "startSec": 89.74,
+      "endSec": 90.72,
+      "confidence": 0.95
+    },
+    {
+      "word": "alguien",
+      "startSec": 91.04,
+      "endSec": 91.52,
+      "confidence": 0.965
+    },
+    {
+      "word": "sigue",
+      "startSec": 91.52,
+      "endSec": 91.8,
+      "confidence": 1.0
+    },
+    {
+      "word": "ahí",
+      "startSec": 91.8,
+      "endSec": 91.98,
+      "confidence": 0.997
+    },
+    {
+      "word": "arriba,",
+      "startSec": 91.98,
+      "endSec": 92.34,
+      "confidence": 1.0
+    },
+    {
+      "word": "mordiendo",
+      "startSec": 92.58,
+      "endSec": 93.4,
+      "confidence": 1.0
+    },
+    {
+      "word": "cactus.",
+      "startSec": 93.4,
+      "endSec": 93.74,
+      "confidence": 0.995
+    },
+    {
+      "word": "Durante",
+      "startSec": 94.16,
+      "endSec": 94.78,
+      "confidence": 1.0
+    },
+    {
+      "word": "un",
+      "startSec": 94.78,
+      "endSec": 94.96,
+      "confidence": 1.0
+    },
+    {
+      "word": "siglo",
+      "startSec": 94.96,
+      "endSec": 95.28,
+      "confidence": 1.0
+    },
+    {
+      "word": "nadie",
+      "startSec": 95.28,
+      "endSec": 95.6,
+      "confidence": 0.65
+    },
+    {
+      "word": "subió",
+      "startSec": 95.6,
+      "endSec": 96.0,
+      "confidence": 1.0
+    },
+    {
+      "word": "a",
+      "startSec": 96.0,
+      "endSec": 96.12,
+      "confidence": 1.0
+    },
+    {
+      "word": "buscarla.",
+      "startSec": 96.12,
+      "endSec": 96.62,
+      "confidence": 1.0
+    },
+    {
+      "word": "Porque",
+      "startSec": 96.76,
+      "endSec": 97.26,
+      "confidence": 0.867
+    },
+    {
+      "word": "en",
+      "startSec": 97.26,
+      "endSec": 97.42,
+      "confidence": 1.0
+    },
+    {
+      "word": "los",
+      "startSec": 97.42,
+      "endSec": 97.58,
+      "confidence": 1.0
+    },
+    {
+      "word": "libros.",
+      "startSec": 97.58,
+      "endSec": 98.06,
+      "confidence": 1.0
+    }
+  ]
+}
