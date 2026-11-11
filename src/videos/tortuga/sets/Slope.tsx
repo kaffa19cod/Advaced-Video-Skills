@@ -68,7 +68,7 @@ const LavaWave: React.FC<{ sec: number; at: number; y: number; reach: number }> 
 };
 
 const Footprints: React.FC<{ sec: number }> = ({ sec }) => {
-  const mat = dioramaMat("#1a120c", { rim: 0, emissive: "#f4a340", emissiveIntensity: 0.35 });
+  const mat = dioramaMat("#120c08", { rim: 0, emissive: "#b8733a", emissiveIntensity: 0.12 });
   const prints: [number, number][] = [];
   for (let i = 0; i < 10; i++) {
     const t = i / 9;

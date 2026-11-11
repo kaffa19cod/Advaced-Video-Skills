@@ -118,7 +118,7 @@ export const Tortoise: React.FC<TortoiseProps> = ({
             <meshBasicMaterial
               color={glowColor}
               transparent
-              opacity={glow * 0.55}
+              opacity={glow * 0.32}
               depthWrite={false}
               blending={THREE.AdditiveBlending}
             />
