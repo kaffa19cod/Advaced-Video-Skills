@@ -44,7 +44,7 @@ export const P = {
   trunk: "#8a5a3a",
   hill: "#b8dc95",
   hill2: "#a5d184",
-  milk: "#fffaf0",
+  milk: "#fbf3df",
   gas: "#f2a93b",
   gasCab: "#d9442f",
   skin: "#e9c49b",
@@ -245,11 +245,20 @@ export const TankDecal: React.FC<{
   const geo = useMemo(() => {
     return { args: [r, r, len, 24, 1, true, -arc / 2, arc] as [number, number, number, number, number, boolean, number, number] };
   }, [r, len, arc]);
+  // el texto corre a lo largo del tanque: se gira la textura 90°
+  const rtex = useMemo(() => {
+    const t = tex.clone();
+    t.center.set(0.5, 0.5);
+    t.rotation = -Math.PI / 2;
+    t.flipY = false;
+    t.needsUpdate = true;
+    return t;
+  }, [tex]);
   // el cilindro va a lo largo de X; theta 0 apunta a +Z en la geometría base (Y arriba)
   return (
     <mesh position={[x, y, 0]} rotation={[side === 1 ? 0 : Math.PI, 0, Math.PI / 2]} scale={[1, -1, 1]}>
       <cylinderGeometry args={geo.args} />
-      <meshBasicMaterial map={tex} transparent side={DoubleSide} toneMapped={false} />
+      <meshBasicMaterial map={rtex} transparent side={DoubleSide} toneMapped={false} />
     </mesh>
   );
 };

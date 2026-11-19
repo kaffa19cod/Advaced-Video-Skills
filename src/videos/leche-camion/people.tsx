@@ -75,7 +75,9 @@ export const Driver: React.FC<{
   seed?: number;
   arms?: "wheel" | "rest" | "fold";
   gaze?: [number, number];
-}> = ({ p = [0, 0, 0], ry = Math.PI / 2, look, mood = "calm", sec, seed = 0, arms = "rest", gaze = [0, 0] }) => {
+  scale?: number;
+  headOnly?: boolean;
+}> = ({ p = [0, 0, 0], ry = Math.PI / 2, look, mood = "calm", sec, seed = 0, arms = "rest", gaze = [0, 0], scale = 1, headOnly }) => {
   const blinkPhase = (sec * 0.6 + seed * 0.37) % 3.2;
   const blink = blinkPhase < 0.1 ? 1 : 0;
   const lid = mood === "sleep" ? 1 : mood === "half" ? 0.55 : blink ? 0.95 : 0;
@@ -83,9 +85,9 @@ export const Driver: React.FC<{
   const breathe = mood === "sleep" ? Math.sin(sec * 2.2 + seed) * 0.015 : Math.sin(sec * 1.5 + seed) * 0.006;
   const nod = mood === "sleep" ? 0.12 + Math.sin(sec * 1.1 + seed) * 0.04 : 0;
   return (
-    <group position={p} rotation={[0, ry, 0]}>
+    <group position={p} rotation={[0, ry, 0]} scale={scale}>
       {/* torso */}
-      <group position={[0, 0.42 + breathe, 0]}>
+      <group position={[0, 0.42 + breathe, 0]} visible={!headOnly}>
         <mesh castShadow>
           <cylinderGeometry args={[0.27, 0.3, 0.62, 20]} />
           <Toon color={look.shirt} />
@@ -102,6 +104,7 @@ export const Driver: React.FC<{
         {look.badge ? <Sign p={[0.12, 0.05, 0.29]} r={[0, 0.2, 0]} w={0.2} h={0.2} tex={badgeTex()} transparent /> : null}
       </group>
       {/* piernas (sentado) */}
+      {headOnly ? null : <>
       <Box p={[-0.11, 0.1, 0.22]} s={[0.16, 0.16, 0.5]} c={P.navy} ink={0.012} />
       <Box p={[0.11, 0.1, 0.22]} s={[0.16, 0.16, 0.5]} c={P.navy} ink={0.012} />
       {/* brazos */}
@@ -120,6 +123,7 @@ export const Driver: React.FC<{
           <Box p={[0.33, 0.35, 0.05]} r={[0.2, 0, -0.1]} s={[0.12, 0.42, 0.12]} c={look.shirt} ink={0.012} />
         </>
       )}
+      </>}
       {/* cabeza cubo */}
       <group position={[0, 1.0 + breathe, 0]} rotation={[nod, 0, mood === "sleep" ? 0.1 : 0]}>
         <mesh castShadow>

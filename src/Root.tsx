@@ -1,4 +1,6 @@
 import { Composition } from "remotion";
+import { MainScene as LecheCamion } from "./videos/leche-camion/MainScene";
+import { AUDIO_DURATION_SEC as LECHE_DURATION_SEC } from "./videos/leche-camion/timing";
 import { MainScene as Braess } from "./videos/braess/MainScene";
 import { AUDIO_DURATION_SEC as BRAESS_DURATION_SEC } from "./videos/braess/timing";
 import { MainScene as Candado } from "./videos/candado/MainScene";
@@ -54,6 +56,14 @@ export const RemotionRoot: React.FC = () => {
         id="JarroDeAire"
         component={Boiler}
         durationInFrames={Math.ceil(BOILER_DURATION_SEC * FPS)}
+        fps={FPS}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="LecheCamion"
+        component={LecheCamion}
+        durationInFrames={Math.ceil(LECHE_DURATION_SEC * FPS)}
         fps={FPS}
         width={1080}
         height={1920}

@@ -30,8 +30,8 @@ export const Title: React.FC<{ sec: number; from: number; until: number }> = ({ 
         transform: `translateY(${(1 - k) * -30}px)`,
       }}
     >
-      <div style={{ fontSize: 84, color: P.white, textShadow: `${outline(7)}, 0 10px 0 ${P.ink}` }}>¿LECHE MÁS PELIGROSA</div>
-      <div style={{ fontSize: 96, color: P.yellow, textShadow: `${outline(8)}, 0 11px 0 ${P.ink}` }}>QUE GASOLINA?</div>
+      <div style={{ fontSize: 70, color: P.white, textShadow: `${outline(7)}, 0 10px 0 ${P.ink}` }}>¿LECHE MÁS PELIGROSA</div>
+      <div style={{ fontSize: 92, color: P.yellow, textShadow: `${outline(8)}, 0 11px 0 ${P.ink}` }}>QUE GASOLINA?</div>
     </div>
   );
 };
@@ -267,6 +267,31 @@ export const Bubble: React.FC<{ sec: number; from: number; until: number; text: 
       }}
     >
       {text}
+    </div>
+  );
+};
+
+// Calcomanía de la defensa en grande (se lee)
+export const StickerCard: React.FC<{ sec: number; from: number }> = ({ sec, from }) => {
+  if (sec < from) return null;
+  const k = ramp(sec, from, 0.3);
+  return (
+    <div
+      style={{
+        position: "absolute",
+        top: 470,
+        left: 0,
+        right: 0,
+        display: "flex",
+        justifyContent: "center",
+        opacity: k,
+        transform: `rotate(-4deg) scale(${0.6 + 0.4 * k})`,
+      }}
+    >
+      <div style={{ background: "#fffdf4", border: `9px solid ${P.blue}`, borderRadius: 18, padding: "14px 34px", textAlign: "center", boxShadow: `0 10px 0 ${P.ink}` }}>
+        <div style={{ fontSize: 64, fontWeight: 900, color: P.blue, lineHeight: 1 }}>YO FRENO</div>
+        <div style={{ fontSize: 56, fontWeight: 900, color: P.red, lineHeight: 1.1 }}>POR LAS VACAS 🐄</div>
+      </div>
     </div>
   );
 };

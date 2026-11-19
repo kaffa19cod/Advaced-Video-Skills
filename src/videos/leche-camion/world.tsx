@@ -292,7 +292,7 @@ export const Ramp: React.FC = () => {
         <Toon color="#b4b9c4" side={DoubleSide} />
       </mesh>
       {/* letrero 25 */}
-      <group position={[RAMP_R + 7, 0, -4]} rotation={[0, Math.PI / 2 + 0.3, 0]}>
+      <group position={[RAMP_R + 7, 0, -4]} rotation={[0, -Math.PI / 2 + 0.3, 0]}>
         <Cyl p={[0, 1.6, 0]} r1={0.07} h={3.2} c="#6a6f7c" ink={0.012} />
         <Sign p={[0, 3.4, 0.08]} w={1.4} h={1.82} tex={rampTex()} />
       </group>

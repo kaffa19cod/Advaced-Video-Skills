@@ -44,7 +44,7 @@ export type CabProps = {
   trim: string;
   sec: number;
   spin: number;
-  people?: { left?: Mood; right?: Mood; leftLook?: "anita" | "novato"; rightLook?: "anita" | "novato"; wheel?: number };
+  people?: { left?: Mood; right?: Mood; leftLook?: "anita" | "novato"; rightLook?: "anita" | "novato"; wheel?: number; noGlass?: boolean; leftGaze?: [number, number]; rightGaze?: [number, number] };
   lights?: boolean;
 };
 
@@ -101,10 +101,12 @@ export const Tractor: React.FC<CabProps> = ({ color, trim, sec, spin, people, li
         <Ink t={0.025} />
       </mesh>
       {/* vidrios */}
-      <mesh position={[-2.26, 2.95, 0]} rotation={[0, Math.PI / 2, 0]}>
-        <planeGeometry args={[2.3, 1.15]} />
-        <Toon color={glass} opacity={0.28} side={DoubleSide} />
-      </mesh>
+      {people?.noGlass ? null : (
+        <mesh position={[-2.26, 2.95, 0]} rotation={[0, Math.PI / 2, 0]}>
+          <planeGeometry args={[2.3, 1.15]} />
+          <Toon color={glass} opacity={0.22} side={DoubleSide} />
+        </mesh>
+      )}
       {[1.19, -1.19].map((z) => (
         <mesh key={z} position={[-3.35, 2.95, z]}>
           <planeGeometry args={[2.1, 1.15]} />
@@ -125,6 +127,7 @@ export const Tractor: React.FC<CabProps> = ({ color, trim, sec, spin, people, li
             sec={sec}
             seed={1}
             arms="wheel"
+            gaze={people.leftGaze}
           />
           <Driver
             p={[-3.65, 1.62, 0.55]}
@@ -133,6 +136,7 @@ export const Tractor: React.FC<CabProps> = ({ color, trim, sec, spin, people, li
             sec={sec}
             seed={2}
             arms="fold"
+            gaze={people.rightGaze}
           />
         </>
       ) : null}
@@ -236,7 +240,7 @@ export const Tanker: React.FC<TankProps> = ({
   const { r, y } = TANK;
   const cx = TANK_CX;
   const len = TANK_LEN;
-  const shellOpacity = 1 - cutaway * 0.78;
+  const shellOpacity = 1 - cutaway * 0.7;
   const level = levelFor(fill, r * 0.96);
   const bafflesX: number[] = [];
   for (let i = 1; i <= baffles; i++) bafflesX.push(-len / 2 + (i * len) / (baffles + 1));
@@ -267,14 +271,14 @@ export const Tanker: React.FC<TankProps> = ({
       <group position={[cx, y, 0]}>
         <mesh rotation={[0, 0, Math.PI / 2]} castShadow={cutaway < 0.5} receiveShadow>
           <cylinderGeometry args={[r, r, len, 40, 1, true]} />
-          <Toon color={steel} emissive="#ffffff" emissiveIntensity={0.06} opacity={shellOpacity} side={DoubleSide} />
+          <Toon color={cutaway > 0.5 ? "#b9d6ec" : steel} emissive="#ffffff" emissiveIntensity={0.06} opacity={shellOpacity} side={DoubleSide} />
           {cutaway < 0.5 ? <Ink t={0.035} /> : null}
         </mesh>
         {/* tapas redondeadas */}
         {[len / 2, -len / 2].map((x) => (
           <mesh key={x} position={[x, 0, 0]} scale={[0.32, 1, 1]} castShadow={cutaway < 0.5}>
             <sphereGeometry args={[r, 32, 20, x > 0 ? 0 : Math.PI, Math.PI]} />
-            <Toon color={steel} opacity={shellOpacity} side={DoubleSide} />
+            <Toon color={cutaway > 0.5 ? "#b9d6ec" : steel} opacity={shellOpacity} side={DoubleSide} />
             {cutaway < 0.5 ? <Ink t={0.03} /> : null}
           </mesh>
         ))}
@@ -282,7 +286,7 @@ export const Tanker: React.FC<TankProps> = ({
         {[-len / 2 + 0.3, -len / 4, 0, len / 4, len / 2 - 0.3].map((x) => (
           <mesh key={x} position={[x, 0, 0]} rotation={[0, Math.PI / 2, 0]}>
             <torusGeometry args={[r + 0.01, 0.035, 8, 40]} />
-            <Toon color={P.steel2} opacity={Math.max(0.35, shellOpacity)} />
+            <Toon color={cutaway > 0.5 ? "#5d7a96" : P.steel2} opacity={cutaway > 0.5 ? 0.9 : 1} />
           </mesh>
         ))}
         {/* franja */}
@@ -307,20 +311,20 @@ export const Tanker: React.FC<TankProps> = ({
           </>
         ) : null}
         {/* líquido */}
-        {cutaway > 0.01 ? <Liquid len={len - 0.1} r={r * 0.96} surf={surf} color={liquid} opacity={liquid === P.gas ? 0.92 : 1} /> : null}
+        {cutaway > 0.01 ? <Liquid len={len - 0.1} r={r * 0.96} surf={surf} color={liquid} glow={0.02} opacity={liquid === P.gas ? 0.92 : 1} /> : null}
         {bafflesX.map((x) => (
           <Baffle key={x} x={x - 0.025} r={r * 0.97} opacity={cutaway > 0.5 ? 0.92 : 1} />
         ))}
         {/* domos de las escotillas */}
-        {[-3.5, 0, 3.5].map((x) => (
+        {(cutaway > 0.5 ? [] : [-3.5, 0, 3.5]).map((x) => (
           <group key={x} position={[x, r, 0]}>
             <Cyl p={[0, 0.06, 0]} r1={0.36} h={0.16} c={P.steel2} ink={0.02} />
             <Cyl p={[0, 0.17, 0]} r1={0.3} r2={0.22} h={0.08} c={P.steel} ink={0.015} />
           </group>
         ))}
-        {/* pasarela y barandal */}
-        <Box p={[0, r + 0.2, 0]} s={[len - 1, 0.06, 0.7]} c="#8c95a3" ink={0.015} />
-        {[-0.42, 0.42].map((z) => (
+        {/* pasarela y barandal (se quitan en el corte para ver la leche) */}
+        {cutaway > 0.5 ? null : <Box p={[0, r + 0.2, 0]} s={[len - 1, 0.06, 0.7]} c="#8c95a3" ink={0.015} />}
+        {(cutaway > 0.5 ? [] : [-0.42, 0.42]).map((z) => (
           <group key={z}>
             <Box p={[0, r + 0.82, z]} s={[len - 1.2, 0.05, 0.05]} c="#5d6573" ink={0.01} />
             <Box p={[0, r + 0.52, z]} s={[len - 1.2, 0.04, 0.04]} c="#5d6573" ink={0} />
@@ -445,7 +449,9 @@ export const Hatchback: React.FC<{ p?: V3; ry?: number; color?: string; sticker?
 
 // Lancha de remos sobre agua
 export const Rowboat: React.FC<{ sec: number; rock: number }> = ({ sec, rock }) => (
-  <group rotation={[Math.sin(sec * 3) * 0.12 * rock, 0, Math.sin(sec * 2.2) * 0.06 * rock]} position={[0, Math.sin(sec * 3) * 0.05, 0]}>
+  <group rotation={[Math.sin(sec * 3) * 0.12 * rock, 0, Math.sin(sec * 2.2) * 0.06 * rock]} position={[0, 0.35 + Math.sin(sec * 3) * 0.05, 0]}>
+    <Driver p={[0.75, 0.0, 0]} look={NOVATO} mood="worried" sec={sec} seed={1} scale={0.8} />
+    <Driver p={[-0.75, 0.0, 0]} ry={-Math.PI / 2} look={ANITA} mood="sleep" sec={sec} seed={2} scale={0.8} />
     <mesh scale={[1.8, 0.5, 0.75]} position={[0, 0.15, 0]} castShadow>
       <sphereGeometry args={[1, 24, 12, 0, Math.PI * 2, Math.PI / 2, Math.PI / 2]} />
       <Toon color="#c8743f" side={DoubleSide} />
