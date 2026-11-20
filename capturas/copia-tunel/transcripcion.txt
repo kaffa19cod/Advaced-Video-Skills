@@ -1,0 +1,258 @@
+Transcripción (Whisper large-v3-turbo local) — voz recortada (silencios >0,3 s → 0,16 s) y atempo 1,07: 74.8 s
+
+Si tiendes vías de tren a través de las montañas, tienes una línea ferroviaria, pero el tren no puede subir las pendientes empinadas, así que haces que las vías zigzagueen montaña arriba Pero ahora, el viaje toma horas, así que excavas un túnel recto a través de la roca Pero la montaña es tan gruesa que excavar a mano tomaría siglos, así que traes una máquina gigante con una cabeza giratoria de acero que tritura la roca sólida Esta es una tuneladora, pero entre más profundo excavas, más calor hace Y los trabajadores apenas pueden respirar, así que bombeas aire fresco a través de enormes tuberías de ventilación Pero el agua empieza a filtrarse por las grietas de la roca, así que instalas un revestimiento impermeable y tuberías de drenaje debajo de las vías Pero ahora, los trenes que viajan en direcciones opuestas podrían chocar, así que excavas un segundo túnel junto al primero, dándole a cada dirección su propia vía Pero si un tren se descompone, los pasajeros podrían quedar atrapados a kilómetros bajo tierra, así que conectas los túneles con pasajes de emergencia cada pocos cientos de metros Pero excavar desde un solo lado seguiría tomando décadas, así que empiezas a excavar desde ambos extremos y desde varios puntos intermedios Y cuando las máquinas finalmente se encuentran, están alineadas casi a la perfección Acabas de excavar dos túneles que se extienden por 56 kilómetros debajo de los Alpes suizos, con más de un kilómetro y medio de montaña sólida por encima
+
+Palabras con tiempos (s):
+  0    0.00  Si
+  1    0.32  tiendes
+  2    0.64  vías
+  3    0.88  de
+  4    1.00  tren
+  5    1.20  a
+  6    1.32  través
+  7    1.54  de
+  8    1.66  las
+  9    1.78  montañas,
+ 10    2.56  tienes
+ 11    2.80  una
+ 12    3.00  línea
+ 13    3.22  ferroviaria,
+ 14    4.02  pero
+ 15    4.16  el
+ 16    4.28  tren
+ 17    4.46  no
+ 18    4.68  puede
+ 19    4.90  subir
+ 20    5.14  las
+ 21    5.34  pendientes
+ 22    5.76  empinadas,
+ 23    6.60  así
+ 24    6.86  que
+ 25    6.98  haces
+ 26    7.24  que
+ 27    7.34  las
+ 28    7.50  vías
+ 29    7.82  zigzagueen
+ 30    8.58  montaña
+ 31    9.02  arriba
+ 32    9.34  Pero
+ 33    9.68  ahora,
+ 34   10.16  el
+ 35   10.34  viaje
+ 36   10.56  toma
+ 37   10.80  horas,
+ 38   11.40  así
+ 39   11.52  que
+ 40   11.64  excavas
+ 41   12.02  un
+ 42   12.20  túnel
+ 43   12.44  recto
+ 44   12.76  a
+ 45   12.88  través
+ 46   13.08  de
+ 47   13.20  la
+ 48   13.30  roca
+ 49   13.58  Pero
+ 50   13.86  la
+ 51   14.00  montaña
+ 52   14.38  es
+ 53   14.56  tan
+ 54   14.64  gruesa
+ 55   15.02  que
+ 56   15.18  excavar
+ 57   15.62  a
+ 58   15.70  mano
+ 59   15.86  tomaría
+ 60   16.26  siglos,
+ 61   16.98  así
+ 62   17.12  que
+ 63   17.24  traes
+ 64   17.50  una
+ 65   17.66  máquina
+ 66   17.94  gigante
+ 67   18.42  con
+ 68   18.62  una
+ 69   18.80  cabeza
+ 70   19.10  giratoria
+ 71   19.62  de
+ 72   19.72  acero
+ 73   20.02  que
+ 74   20.18  tritura
+ 75   20.58  la
+ 76   20.72  roca
+ 77   20.96  sólida
+ 78   21.36  Esta
+ 79   21.78  es
+ 80   21.96  una
+ 81   22.12  tuneladora,
+ 82   22.86  pero
+ 83   22.98  entre
+ 84   23.18  más
+ 85   23.38  profundo
+ 86   23.76  excavas,
+ 87   24.50  más
+ 88   24.66  calor
+ 89   24.90  hace
+ 90   25.20  Y
+ 91   25.46  los
+ 92   25.60  trabajadores
+ 93   26.08  apenas
+ 94   26.40  pueden
+ 95   26.76  respirar,
+ 96   27.52  así
+ 97   27.64  que
+ 98   27.76  bombeas
+ 99   28.18  aire
+100   28.38  fresco
+101   28.78  a
+102   28.88  través
+103   29.10  de
+104   29.28  enormes
+105   29.70  tuberías
+106   30.14  de
+107   30.26  ventilación
+108   30.86  Pero
+109   31.18  el
+110   31.34  agua
+111   31.52  empieza
+112   31.88  a
+113   32.04  filtrarse
+114   32.50  por
+115   32.66  las
+116   32.84  grietas
+117   33.18  de
+118   33.30  la
+119   33.40  roca,
+120   33.98  así
+121   34.08  que
+122   34.22  instalas
+123   34.66  un
+124   34.78  revestimiento
+125   35.38  impermeable
+126   36.02  y
+127   36.24  tuberías
+128   36.70  de
+129   36.80  drenaje
+130   37.24  debajo
+131   37.60  de
+132   37.70  las
+133   37.86  vías
+134   38.22  Pero
+135   38.54  ahora,
+136   39.00  los
+137   39.16  trenes
+138   39.44  que
+139   39.56  viajan
+140   39.88  en
+141   39.98  direcciones
+142   40.36  opuestas
+143   40.84  podrían
+144   41.32  chocar,
+145   41.96  así
+146   42.08  que
+147   42.22  excavas
+148   42.64  un
+149   42.78  segundo
+150   43.12  túnel
+151   43.42  junto
+152   43.68  al
+153   43.84  primero,
+154   44.48  dándole
+155   44.76  a
+156   44.90  cada
+157   45.04  dirección
+158   45.48  su
+159   45.70  propia
+160   45.98  vía
+161   46.24  Pero
+162   46.54  si
+163   46.70  un
+164   46.84  tren
+165   47.00  se
+166   47.18  descompone,
+167   48.00  los
+168   48.18  pasajeros
+169   48.66  podrían
+170   49.06  quedar
+171   49.30  atrapados
+172   49.82  a
+173   49.96  kilómetros
+174   50.38  bajo
+175   50.62  tierra,
+176   51.24  así
+177   51.40  que
+178   51.54  conectas
+179   52.00  los
+180   52.18  túneles
+181   52.58  con
+182   52.74  pasajes
+183   53.12  de
+184   53.26  emergencia
+185   53.76  cada
+186   54.02  pocos
+187   54.38  cientos
+188   54.64  de
+189   54.80  metros
+190   55.06  Pero
+191   55.52  excavar
+192   55.98  desde
+193   56.14  un
+194   56.30  solo
+195   56.52  lado
+196   56.76  seguiría
+197   57.22  tomando
+198   57.56  décadas,
+199   58.12  así
+200   58.36  que
+201   58.48  empiezas
+202   58.90  a
+203   58.98  excavar
+204   59.36  desde
+205   59.56  ambos
+206   59.84  extremos
+207   60.44  y
+208   60.74  desde
+209   60.92  varios
+210   61.26  puntos
+211   61.56  intermedios
+212   62.28  Y
+213   62.64  cuando
+214   62.86  las
+215   63.04  máquinas
+216   63.40  finalmente
+217   63.78  se
+218   64.04  encuentran,
+219   64.68  están
+220   64.88  alineadas
+221   65.38  casi
+222   65.68  a
+223   65.78  la
+224   65.86  perfección
+225   66.40  Acabas
+226   66.96  de
+227   67.04  excavar
+228   67.46  dos
+229   67.68  túneles
+230   68.10  que
+231   68.20  se
+232   68.34  extienden
+233   68.74  por
+234   68.90  56
+235   69.54  kilómetros
+236   70.12  debajo
+237   70.54  de
+238   70.66  los
+239   70.80  Alpes
+240   71.10  suizos,
+241   71.66  con
+242   71.82  más
+243   72.00  de
+244   72.12  un
+245   72.24  kilómetro
+246   72.70  y
+247   72.82  medio
+248   73.04  de
+249   73.16  montaña
+250   73.58  sólida
+251   73.96  por
+252   74.12  encima
